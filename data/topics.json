@@ -1,0 +1,95 @@
+{
+ "model": {
+  "AROGYA-CARE": {
+   "2.4": "not_a_hospital",
+   "2.9": "short_stay",
+   "3.1": "amount_limit",
+   "4.1": "pre_existing",
+   "4.2": "waiting_list",
+   "4.3": "first_days",
+   "4.7": "tests_only",
+   "4.11": "excluded_treatment",
+   "4.15": "items",
+   "6.2": "papers",
+   "6.5": "late_notice",
+   "7.3": "not_told",
+   "7.8": "not_in_force"
+  },
+  "SURAKSHA-PLUS": {
+   "1.6": "short_stay",
+   "1.12": "not_necessary",
+   "B.2": "amount_limit",
+   "B.5": "place",
+   "C.1": "pre_existing",
+   "C.3": "waiting_list",
+   "C.8": "excluded_treatment",
+   "C.10": "excluded_treatment",
+   "C.14": "unproven",
+   "C.17": "excluded_treatment",
+   "D.4": "items",
+   "E.1": "amount_limit",
+   "E.6": "not_in_force"
+  },
+  "JEEVAN-HEALTH": {
+   "Section 2(a)": "amount_limit",
+   "Section 2(f)": "short_stay",
+   "Section 3(b)": "excluded_treatment",
+   "Section 3(d)": "excluded_treatment",
+   "Section 3(g)": "waiting_list",
+   "Section 3(k)": "excluded_treatment",
+   "Section 3(m)": "place",
+   "Section 3(p)": "place",
+   "Section 4(a)": "first_days",
+   "Section 4(c)": "pre_existing",
+   "Section 5(b)": "papers",
+   "Section 5(e)": "two_insurers"
+  }
+ },
+ "model_score": "35/38",
+ "reviewed": {
+  "AROGYA-CARE": {
+   "2.4": "not_a_hospital",
+   "2.9": "short_stay",
+   "3.1": "amount_limit",
+   "4.1": "pre_existing",
+   "4.2": "waiting_list",
+   "4.3": "first_days",
+   "4.7": "tests_only",
+   "4.11": "excluded_treatment",
+   "4.15": "items",
+   "6.2": "papers",
+   "6.5": "late_notice",
+   "7.3": "not_told",
+   "7.8": "not_in_force"
+  },
+  "SURAKSHA-PLUS": {
+   "1.6": "short_stay",
+   "1.12": "not_necessary",
+   "B.2": "amount_limit",
+   "B.5": "place",
+   "C.1": "pre_existing",
+   "C.3": "waiting_list",
+   "C.8": "excluded_treatment",
+   "C.10": "excluded_treatment",
+   "C.14": "unproven",
+   "C.17": "excluded_treatment",
+   "D.4": "items",
+   "E.1": "amount_limit",
+   "E.6": "not_in_force"
+  },
+  "JEEVAN-HEALTH": {
+   "Section 2(a)": "amount_limit",
+   "Section 2(f)": "place",
+   "Section 3(b)": "excluded_treatment",
+   "Section 3(d)": "excluded_treatment",
+   "Section 3(g)": "excluded_treatment",
+   "Section 3(k)": "excluded_treatment",
+   "Section 3(m)": "excluded_treatment",
+   "Section 3(p)": "place",
+   "Section 4(a)": "first_days",
+   "Section 4(c)": "pre_existing",
+   "Section 5(b)": "papers",
+   "Section 5(e)": "two_insurers"
+  }
+ }
+}

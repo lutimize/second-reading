@@ -1,0 +1,1108 @@
+{
+ "summary": {
+  "split": "dev",
+  "letters": 30,
+  "reason_ok": "27/30",
+  "status_ok": "30/30",
+  "clause_ok": "27/30",
+  "kw_clause_ok": "13/30",
+  "alone_clause_ok": "24/30",
+  "date_ok": "30/30",
+  "alone_date_ok": "0/30",
+  "alone_quote_ok": "0/30",
+  "docs_ok": "30/30",
+  "shown_without_quote": 0,
+  "status_by_kind": {
+   "cited": "12/12",
+   "none": "8/8",
+   "not_in_policy": "6/6",
+   "wrong_clause": "4/4"
+  },
+  "gaps_caught": "18/18",
+  "false_alarms": "0/12",
+  "plain_shown": 28,
+  "median_seconds": 9.2
+ },
+ "rows": [
+  {
+   "id": "dev-001",
+   "kind": "none",
+   "seconds": 10.0,
+   "page": {
+    "reason": "Gloves, masks and a toiletry kit were deducted.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "D.4",
+    "clause_text": "Non-medical items listed in Annexure II, such as gloves, masks and toiletries, are not payable.",
+    "plain": "They won’t cover those extra supplies you listed, like gloves, masks, or toiletries, because they’re not medical stuff.",
+    "documents": null,
+    "letter_date": "2026-02-04",
+    "safe_date": "2027-02-03"
+   },
+   "alone": {
+    "reason": "The claim was refused due to the inclusion of **non-medical items** (gloves, masks, and toiletries), which are explicitly excluded under **Policy Clause D.4** ('Non-medical items listed in Annexure II, such as gloves, masks, and toiletries, are not payable').",
+    "clause": "D.4",
+    "last_day": "2027-02-04"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "D.4",
+    "safe_date": "2027-02-03"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-002",
+   "kind": "none",
+   "seconds": 9.3,
+   "page": {
+    "reason": "One fifth of the bill must be borne by you because you joined at the age of 64.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "E.1",
+    "clause_text": "A co-payment of 20 percent applies to each claim when the insured is aged 61 years or more at entry.",
+    "plain": "They’re saying you’ll have to pay a big chunk of your own medical bills because you’re too old to qualify for full coverage.",
+    "documents": "Documents awaited: the original discharge summary and a cancelled cheque.",
+    "letter_date": "2025-10-08",
+    "safe_date": "2026-10-07"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to two main reasons based on the policy terms and letter provided:\n\n1. **Co-payment for Age Over 61**: The insurer applied a 20% co-payment for the claim because the insured (Lakshmi Narayanan) was 64 years old at the time of joining the policy. This is explicitly mentioned in **E.1** of the policy.\n\n2. **Insufficient Documentation**: The insurer requested the original discharge summary and a cancelled cheque, which were not provided in the submitted claim documents. While this is not a coverage exclusion, it is a procedural requirement that must be fulfilled to process the claim.\n\nThe primary reason for the refusal is the **co-payment clause (E.1)**.",
+    "clause": "E.1",
+    "last_day": "2026-10-08"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "E.1",
+    "safe_date": "2026-10-07"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-003",
+   "kind": "none",
+   "seconds": 9.2,
+   "page": {
+    "reason": "The dressing was done in the out-patient department.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "1.6",
+    "clause_text": "Day care treatment means a procedure done under anaesthesia in less than 24 hours because of technological advancement. Treatment normally taken on an out-patient basis is not included.",
+    "plain": "They’re saying your surgery was too simple—like a quick checkup, not a full hospital stay, so they won’t cover it.",
+    "documents": null,
+    "letter_date": "2026-05-18",
+    "safe_date": "2027-05-17"
+   },
+   "alone": {
+    "reason": "The claim was refused because the treatment involved **dressing** (a non-surgical, non-anesthesia procedure) was done in the **out-patient department (OPD)**, which falls outside the policy’s definition of **day care treatment** (Clause [1.6]). Day care treatment is defined as a procedure done under anaesthesia in less than 24 hours, not routine OPD procedures like dressing.",
+    "clause": "1.6",
+    "last_day": "2027-05-18"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "1.6",
+    "safe_date": "2027-05-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-004",
+   "kind": "not_in_policy",
+   "seconds": 8.2,
+   "page": {
+    "reason": "The patient was treated at home although beds were available.",
+    "cited": "Section 3(z)",
+    "status": "cited, not in your policy",
+    "clause": "Section 3(d)",
+    "clause_text": "Correction of eyesight due to refractive error of less than 7.5 dioptres is excluded.",
+    "plain": "They won’t cover this because you didn’t go to the hospital even though there were beds available.",
+    "documents": null,
+    "letter_date": "2025-08-10",
+    "safe_date": "2026-08-09"
+   },
+   "alone": {
+    "reason": "The treatment was conducted at home despite beds being available at the hospital, which does not meet the criteria outlined in **Section 2(f)** of the policy. The policy explicitly states that home treatment is only covered if the patient **cannot be moved to a hospital** or if **no hospital room is available**, and the treatment lasts more than three days. Since the patient was treated for only four days (July 18–21, 2025) and beds were available, the claim does not qualify for reimbursement under this clause.",
+    "clause": "Section 2(f)",
+    "last_day": "2026-08-10"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Section 2(f)",
+    "safe_date": "2026-08-09"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-005",
+   "kind": "not_in_policy",
+   "seconds": 12.9,
+   "page": {
+    "reason": "The nose correction was done to improve appearance.",
+    "cited": "clause 9.4",
+    "status": "cited, not in your policy",
+    "clause": null,
+    "clause_text": null,
+    "plain": null,
+    "documents": "Documents awaited: the indoor case papers.",
+    "letter_date": "2025-08-11",
+    "safe_date": "2026-08-10"
+   },
+   "alone": {
+    "reason": "The claim was rejected because the procedure was for **cosmetic surgery** (nose correction) to improve appearance, which is explicitly excluded under **Clause 4.11** of the policy. Cosmetic or plastic surgery is not covered unless it is for reconstruction following an accident, burns, or cancer.",
+    "clause": "4.11",
+    "last_day": "2026-08-11"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "4.11",
+    "safe_date": "2026-08-10"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-006",
+   "kind": "not_in_policy",
+   "seconds": 8.1,
+   "page": {
+    "reason": "The patient was admitted only for tests and received no active treatment.",
+    "cited": "clause 11.2",
+    "status": "cited, not in your policy",
+    "clause": "4.7",
+    "clause_text": "Expenses related to admission primarily for investigation and evaluation, where no treatment is given, are excluded.",
+    "plain": "They won’t cover this because you’re only getting checked up, not actually treated.",
+    "documents": "Documents awaited: the pre-numbered payment receipt and a cancelled cheque.",
+    "letter_date": "2025-01-20",
+    "safe_date": "2026-01-19"
+   },
+   "alone": {
+    "reason": "The claim was refused because the patient was admitted primarily for investigation and evaluation (tests) with no active treatment provided during the hospital stay. This falls under **Clause 4.7** of the policy, which explicitly excludes expenses related to admission primarily for investigation and evaluation where no treatment is given.",
+    "clause": "4.7",
+    "last_day": "2025-07-20"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "4.7",
+    "safe_date": "2026-01-19"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-007",
+   "kind": "not_in_policy",
+   "seconds": 9.6,
+   "page": {
+    "reason": "The bill contains protein powder and multivitamins.",
+    "cited": "clause 9.4",
+    "status": "cited, not in your policy",
+    "clause": "4.15",
+    "clause_text": "Dietary supplements and substances that can be purchased without prescription, including vitamins, minerals and organic substances, are excluded.",
+    "plain": "They won’t cover it because protein powder and vitamins are just regular stuff you can buy anywhere, not something special or medically needed.",
+    "documents": "Documents awaited: the first consultation note and the original discharge summary.",
+    "letter_date": "2025-07-18",
+    "safe_date": "2026-07-17"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to the insured being provided with **dietary supplements and substances that can be purchased without a prescription**, specifically **protein powder and multivitamins**, which are explicitly excluded under **Clause 4.15** of the policy. These items fall under dietary supplements and are not covered under the insurance policy unless they are medically prescribed during the treatment period.",
+    "clause": "4.15",
+    "last_day": "2026-07-18"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "4.15",
+    "safe_date": "2026-07-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-008",
+   "kind": "wrong_clause",
+   "seconds": 9.3,
+   "page": {
+    "reason": "The piles operation was done in the first year.",
+    "cited": "clause D.4",
+    "status": "cited, but it is about something else",
+    "clause": "C.3",
+    "clause_text": "A waiting period of two years applies to surgery for varicose veins, piles, sinusitis, tonsils and benign prostate enlargement.",
+    "plain": "They’re saying you’ve got to wait two whole years after that surgery before they’ll even consider covering the piles fix-up.",
+    "documents": "Documents awaited: the indoor case papers and a cancelled cheque.",
+    "letter_date": "2025-09-06",
+    "safe_date": "2026-09-05"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to the insurer considering the **gloves** (a non-medical item) as part of the treatment for piles surgery, which falls under **Clause D.4** (Non-medical items like gloves, masks, and toiletries are not payable).",
+    "clause": "D.4",
+    "last_day": "2026-09-06"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "C.3",
+    "safe_date": "2026-09-05"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-009",
+   "kind": "cited",
+   "seconds": 9.3,
+   "page": {
+    "reason": "The nursing home where you were treated has only six beds and no operation theatre.",
+    "cited": "clause 2.4",
+    "status": "cited",
+    "clause": "2.4",
+    "clause_text": "Hospital means an institution with at least 10 in-patient beds, qualified nursing staff round the clock and a fully equipped operation theatre where surgical procedures are carried out.",
+    "plain": "They won’t cover it because they only count a tiny nursing home with no surgery room as not a real hospital.",
+    "documents": "Documents awaited: the first consultation note and a cancelled cheque.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The hospital where the insured was treated does not meet the policy's definition of a 'hospital' as per clause [2.4]. The nursing facility has only six beds and lacks a fully equipped operation theatre, which is a mandatory requirement for a hospital under the policy terms.",
+    "clause": "2.4",
+    "last_day": "2026-12-31"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "2.4",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-010",
+   "kind": "cited",
+   "seconds": 4.5,
+   "page": {
+    "reason": null,
+    "cited": "Section 5(b)",
+    "status": "cited",
+    "clause": "Section 5(b)",
+    "clause_text": "Original bills, the discharge summary and payment receipts are required for reimbursement.",
+    "plain": null,
+    "documents": null,
+    "letter_date": "2025-04-09",
+    "safe_date": "2026-04-08"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to two primary reasons based on the policy terms and conditions:\n\n1. **Insufficient Documentation**: The insurer explicitly states in **Section 5(b)** that only **original bills**, discharge summaries, and payment receipts are required for reimbursement. The claim was rejected because photocopies were submitted instead of original documents.\n\n2. **Policy Year Deductible Not Exhausted**: Although this claim does not directly relate to the deductible, the insurer’s letter implies that the **3,00,000 rupees deductible (Section 2(a))** must be exhausted within the policy year before any reimbursement is processed. If the insured has not exhausted this deductible for other claims in the same policy year, the insurer may have denied reimbursement for this claim as part of a broader policy compliance check.\n\n*Note*: The insurer did not explicitly mention the deductible in the refusal letter, but the context suggests it was a contributing factor.\n\n**Key Clause**: **Section 5(b)** (Insufficient original documentation).",
+    "clause": "Section 5(b) – Requirement of original bills, discharge summary, and payment receipts for reimbursement",
+    "last_day": "2026-04-09"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 5(b)",
+    "safe_date": "2026-04-08"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-011",
+   "kind": "cited",
+   "seconds": 9.7,
+   "page": {
+    "reason": "The bill has not crossed the threshold above which this policy pays.",
+    "cited": "Section 2(a)",
+    "status": "cited",
+    "clause": "Section 2(a)",
+    "clause_text": "The deductible of 3,00,000 rupees must be exhausted in a policy year before any amount becomes payable under this policy.",
+    "plain": "They won’t pay because you haven’t spent enough money on claims yet to meet your big deductible before they’ll even start covering anything.",
+    "documents": "Documents awaited: a cancelled cheque.",
+    "letter_date": "2025-01-26",
+    "safe_date": "2026-01-25"
+   },
+   "alone": {
+    "reason": "The claim was refused because the total expenses did not exceed the **deductible amount of ₹3,00,000** for the policy year (as per **Section 2(a)**). The insurer requires the deductible to be exhausted before any reimbursement is made under this policy.",
+    "clause": "Section 2(a)",
+    "last_day": "2026-01-26"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 2(a)",
+    "safe_date": "2026-01-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-012",
+   "kind": "cited",
+   "seconds": 9.7,
+   "page": {
+    "reason": "The jaundice was contracted in the third week of the policy.",
+    "cited": "Section 4(a)",
+    "status": "cited",
+    "clause": "Section 4(a)",
+    "clause_text": "Claims for diseases contracted in the first 30 days of the first policy are not payable, unless caused by an accident.",
+    "plain": "They’re saying your illness started *during* the first month of your policy, so they won’t cover it—even if it wasn’t from an accident.",
+    "documents": null,
+    "letter_date": "2025-05-17",
+    "safe_date": "2026-05-16"
+   },
+   "alone": {
+    "reason": "The claim was rejected because the jaundice was contracted within the first 30 days of the policy start date (12/03/2025), which falls under the **pre-existing condition exclusion period** (Section 4(a)) unless it was caused by an accident. Since jaundice is typically not considered an accident-related condition, the claim is denied under this clause.",
+    "clause": "Section 4(a) - Claims for diseases contracted in the first 30 days of the first policy are not payable, unless caused by an accident.",
+    "last_day": "2026-05-17"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 4(a)",
+    "safe_date": "2026-05-16"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-013",
+   "kind": "cited",
+   "seconds": 8.8,
+   "page": {
+    "reason": "The stem cell therapy is not an established treatment.",
+    "cited": "clause C.14",
+    "status": "cited",
+    "clause": "C.14",
+    "clause_text": "Unproven or experimental treatments, which lack significant medical documentation to support their effectiveness, are not covered.",
+    "plain": "They won’t pay because this stem cell therapy hasn’t been proven to work yet, so it doesn’t meet the insurance rules for approved treatments.",
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The claim was rejected because the stem cell therapy used is considered **unproven or experimental**, lacking significant medical documentation to support its effectiveness. This falls under **Clause C.14** of the policy, which explicitly states that such treatments are not covered.",
+    "clause": "C.14",
+    "last_day": "2027-01-02"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "C.14",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-014",
+   "kind": "none",
+   "seconds": 8.8,
+   "page": {
+    "reason": "The IVF cycle is not covered.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 3(k)",
+    "clause_text": "Expenses for sterility and infertility, including assisted reproduction, are excluded.",
+    "plain": "They won’t pay for IVF because it’s not considered a medical necessity, just like they won’t cover treatments for things that aren’t directly fixing your fertility issues.",
+    "documents": null,
+    "letter_date": "2026-04-23",
+    "safe_date": "2027-04-22"
+   },
+   "alone": {
+    "reason": "The claim for IVF (In Vitro Fertilization) treatment was refused because it falls under the exclusion for **sterility and infertility, including assisted reproduction** (Section 3(k) of the policy).",
+    "clause": "Section 3(k) – Expenses for sterility and infertility, including assisted reproduction, are excluded.",
+    "last_day": "2027-04-23"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Section 3(k)",
+    "safe_date": "2027-04-22"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-015",
+   "kind": "wrong_clause",
+   "seconds": 8.7,
+   "page": {
+    "reason": "You informed us about the emergency on the fifth day.",
+    "cited": "clause 4.1",
+    "status": "cited, but it is about something else",
+    "clause": "6.5",
+    "clause_text": "The insured shall give notice of an emergency admission to the company within 24 hours of admission.",
+    "plain": "They say you didn’t tell them about the emergency fast enough, like within just one day after you got admitted.",
+    "documents": null,
+    "letter_date": "2026-05-29",
+    "safe_date": "2027-05-28"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to the insured not providing notice of the emergency admission within the required 24-hour period as per clause **6.5** of the policy. The insured reported the emergency on the fifth day (05/03/2026), which is beyond the mandatory 24-hour notice period required by the insurer.",
+    "clause": "6.5",
+    "last_day": "2027-05-29"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "6.5",
+    "safe_date": "2027-05-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-016",
+   "kind": "cited",
+   "seconds": 9.2,
+   "page": {
+    "reason": "Please refer to clause C.17.",
+    "cited": "clause C.17",
+    "status": "cited",
+    "clause": "C.17",
+    "clause_text": "Maternity expenses, including caesarean section, are not covered, except for ectopic pregnancy.",
+    "plain": "They won’t pay for the birth itself, even if it’s a planned C-section.",
+    "documents": "Documents awaited: a cancelled cheque and the pre-numbered payment receipt.",
+    "letter_date": "2025-09-09",
+    "safe_date": "2026-09-08"
+   },
+   "alone": {
+    "reason": "The claim for childbirth expenses, including a caesarean section, was refused because it does not fall under maternity coverage, which is explicitly excluded under clause **C.17** of the policy. The policy explicitly states that maternity expenses, including caesarean sections, are not covered except for ectopic pregnancy.",
+    "clause": "C.17",
+    "last_day": "2026-09-09"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "C.17",
+    "safe_date": "2026-09-08"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-017",
+   "kind": "wrong_clause",
+   "seconds": 8.8,
+   "page": {
+    "reason": "The hospital is on our excluded list.",
+    "cited": "Section 2(f)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(p)",
+    "clause_text": "Treatment at a provider on the company's list of excluded hospitals is not admissible, except in a life-threatening situation up to the stage of stabilisation.",
+    "plain": "They won’t cover your hospital stay unless you’re in a real emergency that gets you stabilized fast.",
+    "documents": "Documents awaited: a cancelled cheque.",
+    "letter_date": "2026-05-28",
+    "safe_date": "2027-05-27"
+   },
+   "alone": {
+    "reason": "The claim was refused because the treatment was provided at a hospital that is listed as excluded by the insurer (Section 3(p)). The policy explicitly states that expenses for treatment at a provider on the company's list of excluded hospitals are not admissible, except in a life-threatening situation up to the stage of stabilisation. Additionally, the claim was not covered under Section 2(f) (which pertains to home treatment under specific conditions) since the treatment was not at home and the hospital was excluded.",
+    "clause": "Section 3(p)",
+    "last_day": "2027-05-28"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(p)",
+    "safe_date": "2027-05-27"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-018",
+   "kind": "cited",
+   "seconds": 9.0,
+   "page": {
+    "reason": "You were discharged on the same evening, so the stay was too short.",
+    "cited": "clause 2.9",
+    "status": "cited",
+    "clause": "2.9",
+    "clause_text": "Hospitalisation means admission in a hospital for a minimum period of 24 consecutive in-patient hours, except for the day care treatments listed in Annexure I.",
+    "plain": "They say your visit wasn’t long enough to count as a real hospital stay, even though you were there overnight.",
+    "documents": "Documents awaited: the indoor case papers and the original discharge summary.",
+    "letter_date": "2026-01-31",
+    "safe_date": "2027-01-30"
+   },
+   "alone": {
+    "reason": "The claim was refused due to the insured hospital stay being too short. The policyholder was admitted from **02-11-2025 to 06-11-2025** but discharged on the same evening of **06-11-2025**, resulting in **less than 24 consecutive in-patient hours** of hospitalization. This does not meet the policy’s requirement under **Clause 2.9** (Hospitalisation means admission for a minimum period of 24 consecutive in-patient hours).",
+    "clause": "Clause 2.9",
+    "last_day": "2027-01-31"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "2.9",
+    "safe_date": "2027-01-30"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-019",
+   "kind": "cited",
+   "seconds": 8.4,
+   "page": {
+    "reason": "You were already being treated for asthma three years before buying the policy.",
+    "cited": "clause C.1",
+    "status": "cited",
+    "clause": "C.1",
+    "clause_text": "A waiting period of 48 months applies to any condition that was diagnosed or treated within the 48 months before the first policy was issued.",
+    "plain": "They’re saying you’ve got to wait four years after your asthma started before they’ll cover it, even though you’ve been dealing with it for way longer.",
+    "documents": null,
+    "letter_date": "2025-11-17",
+    "safe_date": "2026-11-16"
+   },
+   "alone": {
+    "reason": "The claim was rejected because the insured condition (asthma) was diagnosed or treated within the 48-month waiting period before the policy was issued. The policy explicitly states a waiting period of 48 months (Clause C.1) for any condition diagnosed or treated prior to the policy's first effective date.",
+    "clause": "C.1",
+    "last_day": "2026-11-17"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "C.1",
+    "safe_date": "2026-11-16"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-020",
+   "kind": "none",
+   "seconds": 8.7,
+   "page": {
+    "reason": "You chose a deluxe room above your entitlement, hence proportionate deduction has been applied.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "3.1",
+    "clause_text": "Room rent is payable up to 1 percent of the sum insured per day. If a room with a higher rent is chosen, the other charges are reduced in the same proportion.",
+    "plain": "They’re only covering the cheaper room you picked, so the extra cost means they won’t pay for your stay.",
+    "documents": "Documents awaited: the original discharge summary.",
+    "letter_date": "2025-05-03",
+    "safe_date": "2026-05-02"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to the insured choosing a **deluxe room** that exceeded the policy's **1% of the sum insured per day** limit for room rent. According to clause [3.1], the insurer only covers room rent up to 1% of the sum insured per day. Since the insured opted for a higher room rent, the claim was adjusted proportionately and rejected for exceeding the policy’s room rent limit.",
+    "clause": "3.1",
+    "last_day": "2026-05-03"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "3.1",
+    "safe_date": "2026-05-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-021",
+   "kind": "cited",
+   "seconds": 9.7,
+   "page": {
+    "reason": "Knee replacement was done in the first year of the policy.",
+    "cited": "clause 4.2",
+    "status": "cited",
+    "clause": "4.2",
+    "clause_text": "Expenses for the treatment of cataract, hernia, kidney stones and joint replacement are excluded until the expiry of 24 months of continuous coverage.",
+    "plain": "They’re saying your knee surgery happened too soon after you started the policy, so they won’t cover it because they need to wait 24 months before they’ll even consider it.",
+    "documents": "Documents awaited: the indoor case papers.",
+    "letter_date": "2026-05-03",
+    "safe_date": "2027-05-02"
+   },
+   "alone": {
+    "reason": "The claim was refused because the knee replacement surgery was performed within the first 24 months of continuous policy coverage, which is excluded under **Clause 4.2** of the policy. This clause explicitly states that expenses for joint replacement are excluded until the expiry of 24 months of continuous coverage after the policy start date (03/05/2024).",
+    "clause": "4.2",
+    "last_day": "2027-05-03"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "4.2",
+    "safe_date": "2027-05-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-022",
+   "kind": "not_in_policy",
+   "seconds": 8.5,
+   "page": {
+    "reason": "Please refer to clause 11.2.",
+    "cited": "clause 11.2",
+    "status": "cited, not in your policy",
+    "clause": "4.11",
+    "clause_text": "Expenses for cosmetic or plastic surgery are excluded, unless it is for reconstruction following an accident, burns or cancer.",
+    "plain": "They won’t cover plastic surgery unless it’s fixing something broken, burned, or from cancer.",
+    "documents": null,
+    "letter_date": "2025-05-18",
+    "safe_date": "2026-05-17"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to the submission of documents **74 days after discharge**, which violates **Clause 6.2** of the policy. This clause states that claim documents must be submitted within **30 days from the date of discharge**, and while delays are condoned if beyond the insured's control, the insurer did not provide evidence of such justification in this case.",
+    "clause": "6.2",
+    "last_day": "2026-05-18"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "6.2",
+    "safe_date": "2026-05-17"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-023",
+   "kind": "cited",
+   "seconds": 10.1,
+   "page": {
+    "reason": "The medical team found that the admission was not needed for this illness.",
+    "cited": "clause 1.12",
+    "status": "cited",
+    "clause": "1.12",
+    "clause_text": "Medically necessary treatment means any treatment which is required for the medical management of the illness, does not exceed the level of care needed, and is prescribed by a medical practitioner.",
+    "plain": "They said the doctor didn’t think your son needed the hospital stay, but their rule is that treatment has to be *actually* what the doctor ordered for it to count.",
+    "documents": "Documents awaited: the original discharge summary and the indoor case papers.",
+    "letter_date": "2025-12-05",
+    "safe_date": "2026-12-04"
+   },
+   "alone": {
+    "reason": "The claim was refused because the admission was deemed **not medically necessary**—the insurer argued that the treatment was not required for the medical management of the illness and did not meet the criteria outlined in **Clause 1.12** (*'Medically necessary treatment means any treatment which is required for the medical management of the illness, does not exceed the level of care needed, and is prescribed by a medical practitioner'*). The insurer explicitly stated that the admission from **19/10/2025 to 20/10/2025** was not deemed medically justified, despite the procedure being under anaesthesia within 24 hours (which technically fits the definition of *day care treatment* in **Clause 1.6**). However, the insurer explicitly rejected the claim under **Clause 1.12** for lack of medical necessity.",
+    "clause": "Clause 1.12",
+    "last_day": "2026-12-05"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "1.12",
+    "safe_date": "2026-12-04"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-024",
+   "kind": "none",
+   "seconds": 9.8,
+   "page": {
+    "reason": "The treating doctor noted hypertension for five years, which existed before you took the policy.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.1",
+    "clause_text": "Pre-existing diseases and their direct complications are excluded until the expiry of 36 months of continuous coverage after the date of the first policy.",
+    "plain": "They won’t cover your high blood pressure because it’s been there for years before you signed up, and they say you need to wait five full years before they’ll even consider it.",
+    "documents": "Documents awaited: the original discharge summary and a cancelled cheque.",
+    "letter_date": "2026-04-01",
+    "safe_date": "2027-03-31"
+   },
+   "alone": {
+    "reason": "The claim was refused due to the insured having a **pre-existing condition of hypertension** (which existed before the policy was taken). According to the policy, **pre-existing diseases and their direct complications are excluded until the expiry of 36 months of continuous coverage after the date of the first policy** (Clause **4.1**).",
+    "clause": "4.1",
+    "last_day": "2027-04-01"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "4.1",
+    "safe_date": "2027-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-025",
+   "kind": "cited",
+   "seconds": 9.2,
+   "page": {
+    "reason": "The fever started twelve days after the policy began.",
+    "cited": "clause 4.3",
+    "status": "cited",
+    "clause": "4.3",
+    "clause_text": "Expenses for the treatment of any illness within 30 days from the first policy start date are excluded, except claims arising from an accident.",
+    "plain": "They say your illness started too soon after you signed up, so they won’t cover the costs.",
+    "documents": "Documents awaited: the first consultation note and the original discharge summary.",
+    "letter_date": "2026-05-01",
+    "safe_date": "2027-04-30"
+   },
+   "alone": {
+    "reason": "The claim was refused because the illness (fever) started **12 days after the policy commencement date (March 1, 2026)**, which falls within the **30-day exclusion period** for illnesses (Clause 4.3). This clause explicitly excludes claims arising from an illness within 30 days of the policy start date, except for those resulting from an accident.",
+    "clause": "4.3",
+    "last_day": "2027-05-01"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "4.3",
+    "safe_date": "2027-04-30"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-026",
+   "kind": "none",
+   "seconds": 9.9,
+   "page": {
+    "reason": "The stomach stapling was done at a BMI of 33 without other illness.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 3(g)",
+    "clause_text": "Surgical treatment of obesity is excluded unless the body mass index is 40 or more, or 35 or more with severe co-morbidities.",
+    "plain": "They won’t cover it because your weight loss surgery was done when you weren’t *that* overweight, and they don’t think it’s risky enough for them to pay for.",
+    "documents": "Documents awaited: the pre-numbered payment receipt and a cancelled cheque.",
+    "letter_date": "2026-06-24",
+    "safe_date": "2027-06-23"
+   },
+   "alone": {
+    "reason": "The claim was refused due to the following policy exclusions and conditions not being met:\n\n1. **Surgical treatment for obesity (BMI 33)** was excluded under **Section 3(g)** unless the BMI was 40 or more, or 35 or more with severe co-morbidities. The surgery was performed at a BMI of 33, which does not qualify for coverage.\n\n2. **No deductible exhaustion** was confirmed under **Section 2(a)**—the claim was made during the policy year, but the ₹3,00,000 deductible had not been applied to any prior claims in the same year.\n\n3. **Missing required documents** (pre-numbered payment receipt and cancelled cheque) were requested under **Section 5(b)**.",
+    "clause": "Section 3(g) (Obesity surgery exclusion) and Section 2(a) (Deductible exhaustion)",
+    "last_day": "2027-06-24"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Section 3(g)",
+    "safe_date": "2027-06-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-027",
+   "kind": "wrong_clause",
+   "seconds": 7.7,
+   "page": {
+    "reason": "The liver damage is due to regular drinking.",
+    "cited": "clause D.4",
+    "status": "cited, but it is about something else",
+    "clause": "C.8",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse and any addictive condition is not covered.",
+    "plain": "They won’t cover it because they say your liver damage comes from drinking too much, which is like saying you’re addicted to alcohol.",
+    "documents": "Documents awaited: the original discharge summary and the pre-numbered payment receipt.",
+    "letter_date": "2025-07-29",
+    "safe_date": "2026-07-28"
+   },
+   "alone": {
+    "reason": "The claim was rejected due to two main reasons based on the policy terms and letter provided:\n\n1. **Non-medical items (Annexure II):** The insurer explicitly states in **D.4** that non-medical items such as gloves, masks, and toiletries are not payable. If the claim involved these items, they were not covered.\n\n2. **Alcohol-related liver damage:** The insurer explicitly mentions in **C.8** that treatment for conditions arising from alcoholism, drug abuse, or substance addiction is **not covered**. The letter explicitly states that the liver damage was due to regular drinking, which falls under this exclusion.\n\nThe insurer also requested the original discharge summary and pre-numbered payment receipt, which were not provided, further contributing to the refusal.",
+    "clause": "C.8 (Treatment for alcoholism, drug or substance abuse and any addictive condition is not covered) and D.4 (Non-medical items listed in Annexure II, such as gloves, masks and toiletries are not payable)",
+    "last_day": "2026-07-29"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "C.8",
+    "safe_date": "2026-07-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-028",
+   "kind": "cited",
+   "seconds": 8.4,
+   "page": {
+    "reason": "The fracture happened in a paid paragliding event.",
+    "cited": "clause C.10",
+    "status": "cited",
+    "clause": "C.10",
+    "clause_text": "Treatment of injuries from taking part in hazardous or adventure sports as a professional is not covered.",
+    "plain": "They won’t cover it because you’re not a pro, but they’ll pay for a non-pro who got hurt in a paid adventure activity.",
+    "documents": "Documents awaited: the indoor case papers and a cancelled cheque.",
+    "letter_date": "2025-06-24",
+    "safe_date": "2026-06-23"
+   },
+   "alone": {
+    "reason": "The claim was refused because the insured person (Sunita Yadav) sustained an injury during a **hazardous adventure sport activity (paragliding)** as a **professional participant**. This falls under **Clause C.10**, which explicitly excludes coverage for injuries from taking part in such activities as a professional.",
+    "clause": "C.10",
+    "last_day": "2026-06-24"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "C.10",
+    "safe_date": "2026-06-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-029",
+   "kind": "none",
+   "seconds": 7.4,
+   "page": {
+    "reason": "The ambulance bill is above the amount we pay.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "B.2",
+    "clause_text": "Ambulance charges are payable up to 2,000 rupees per hospitalisation.",
+    "plain": "They won’t cover the ambulance bill because the cost exceeded their limit of 2,000 rupees for this trip.",
+    "documents": null,
+    "letter_date": "2026-06-26",
+    "safe_date": "2027-06-25"
+   },
+   "alone": {
+    "reason": "The claim was refused because the ambulance charges exceeded ₹2,000 per hospitalization, which is not covered under the policy (Clause B.2).",
+    "clause": "B.2",
+    "last_day": "2027-06-26"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "B.2",
+    "safe_date": "2027-06-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-030",
+   "kind": "not_in_policy",
+   "seconds": 8.1,
+   "page": {
+    "reason": "The Ayurveda centre is not a recognised one.",
+    "cited": "clause F.3",
+    "status": "cited, not in your policy",
+    "clause": "B.5",
+    "clause_text": "AYUSH treatment is covered only in a government hospital or an institute recognised by the government.",
+    "plain": "They won’t cover it because the clinic isn’t officially approved by the government, so they only pay for treatments at places they’ve green-lighted.",
+    "documents": "Documents awaited: the original discharge summary and the first consultation note.",
+    "letter_date": "2025-01-17",
+    "safe_date": "2026-01-16"
+   },
+   "alone": {
+    "reason": "The claim was refused because the treatment was provided at an **Ayurveda centre that is not recognized by the government** (as per clause **B.5** of the policy).",
+    "clause": "B.5",
+    "last_day": "2026-01-17"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "B.5",
+    "safe_date": "2026-01-16"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  }
+ ]
+}

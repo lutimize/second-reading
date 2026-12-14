@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "test-001",
+  "kind": "cited",
+  "reason": "The treatment required neither anaesthesia nor a bed and is considered OPD in nature.",
+  "true_clause": "1.6",
+  "cited": "1.6",
+  "letter_date": "2025-05-23",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/494271/11",
+   "CLM24245056"
+  ]
+ },
+ {
+  "id": "test-002",
+  "kind": "none",
+  "reason": "Bariatric surgery was performed although the patient's weight index did not reach the required level.",
+  "true_clause": "Section 3(g)",
+  "cited": null,
+  "letter_date": "2025-02-26",
+  "docs": [],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/635180/70",
+   "CLM53991209"
+  ]
+ },
+ {
+  "id": "test-003",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-12-04",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh",
+   "P/719982/76",
+   "CLM37781143"
+  ]
+ },
+ {
+  "id": "test-004",
+  "kind": "cited",
+  "reason": "Only scanned bills were submitted and originals were not produced.",
+  "true_clause": "Section 5(b)",
+  "cited": "Section 5(b)",
+  "letter_date": "2026-04-19",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/778670/32",
+   "CLM16071552"
+  ]
+ },
+ {
+  "id": "test-005",
+  "kind": "not_in_policy",
+  "reason": "The kidney disorder was already present when the cover began and the policy has run for only 14 months.",
+  "true_clause": "4.1",
+  "cited": "4.23",
+  "letter_date": "2026-05-15",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh",
+   "P/793342/33",
+   "CLM62341080"
+  ]
+ },
+ {
+  "id": "test-006",
+  "kind": "none",
+  "reason": "Charges for delivery by C-section are outside the scope of cover.",
+  "true_clause": "C.17",
+  "cited": null,
+  "letter_date": "2026-07-04",
+  "docs": [],
+  "private": [
+   "Joseph Mathew",
+   "P/283180/43",
+   "CLM72265651"
+  ]
+ },
+ {
+  "id": "test-007",
+  "kind": "cited",
+  "reason": "The injection given is still under clinical trial for this disease.",
+  "true_clause": "C.14",
+  "cited": "C.14",
+  "letter_date": "2025-10-26",
+  "docs": [
+   "the original discharge summary",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/989056/37",
+   "CLM41049233"
+  ]
+ },
+ {
+  "id": "test-008",
+  "kind": "cited",
+  "reason": "Dengue was contracted in the opening weeks of the insurance.",
+  "true_clause": "4.3",
+  "cited": "4.3",
+  "letter_date": "2026-04-15",
+  "docs": [],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/469046/30",
+   "CLM57204606"
+  ]
+ },
+ {
+  "id": "test-009",
+  "kind": "wrong_clause",
+  "reason": "Domiciliary care lasted two days only.",
+  "true_clause": "Section 2(f)",
+  "cited": "Section 3(d)",
+  "letter_date": "2026-07-28",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/919504/43",
+   "CLM22942714"
+  ]
+ },
+ {
+  "id": "test-010",
+  "kind": "none",
+  "reason": "The sum of 3,480 rupees towards thermometers, sheets and sanitary items is not admissible.",
+  "true_clause": "D.4",
+  "cited": null,
+  "letter_date": "2025-04-23",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/631236/50",
+   "CLM47149597"
+  ]
+ },
+ {
+  "id": "test-011",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the indoor case papers",
+   "the first consultation note"
+  ],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/160095/22",
+   "CLM41571416"
+  ]
+ },
+ {
+  "id": "test-012",
+  "kind": "wrong_clause",
+  "reason": "LASIK was carried out for a power of minus three.",
+  "true_clause": "Section 3(d)",
+  "cited": "Section 4(a)",
+  "letter_date": "2025-04-11",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/431416/87",
+   "CLM38942204"
+  ]
+ },
+ {
+  "id": "test-013",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-05-07",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/956493/55",
+   "CLM17735063"
+  ]
+ },
+ {
+  "id": "test-014",
+  "kind": "cited",
+  "reason": "The hospital bill is for embryo transfer.",
+  "true_clause": "Section 3(k)",
+  "cited": "Section 3(k)",
+  "letter_date": "2025-10-20",
+  "docs": [
+   "the indoor case papers",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/307039/81",
+   "CLM17535674"
+  ]
+ },
+ {
+  "id": "test-015",
+  "kind": "none",
+  "reason": "The procedure is one that is ordinarily performed in a doctor's clinic without admission.",
+  "true_clause": "1.6",
+  "cited": null,
+  "letter_date": "2025-05-10",
+  "docs": [
+   "the original discharge summary"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/706210/26",
+   "CLM57777679"
+  ]
+ },
+ {
+  "id": "test-016",
+  "kind": "none",
+  "reason": "The illness began before one month of cover was complete.",
+  "true_clause": "Section 4(a)",
+  "cited": null,
+  "letter_date": "2026-01-26",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh",
+   "P/669300/13",
+   "CLM98793440"
+  ]
+ },
+ {
+  "id": "test-017",
+  "kind": "none",
+  "reason": "Consumables and personal comfort articles in the final bill have been disallowed.",
+  "true_clause": "D.4",
+  "cited": null,
+  "letter_date": "2025-06-05",
+  "docs": [
+   "the first consultation note",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/245392/90",
+   "CLM89678422"
+  ]
+ },
+ {
+  "id": "test-018",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-07-25",
+  "docs": [
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/158988/94",
+   "CLM11531334"
+  ]
+ },
+ {
+  "id": "test-019",
+  "kind": "cited",
+  "reason": "As the insured entered the plan as a senior citizen, part of the admissible amount is to be shared by the insured.",
+  "true_clause": "E.1",
+  "cited": "E.1",
+  "letter_date": "2025-03-05",
+  "docs": [
+   "the indoor case papers",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/460382/35",
+   "CLM60294942"
+  ]
+ },
+ {
+  "id": "test-020",
+  "kind": "wrong_clause",
+  "reason": "The procedure was meant to do away with glasses of low power.",
+  "true_clause": "Section 3(d)",
+  "cited": "Section 4(c)",
+  "letter_date": "2026-07-20",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/261249/72",
+   "CLM10712938"
+  ]
+ },
+ {
+  "id": "test-021",
+  "kind": "wrong_clause",
+  "reason": "Cover had ended for non-payment of the half-yearly premium.",
+  "true_clause": "E.6",
+  "cited": "C.14",
+  "letter_date": "2025-02-12",
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/119243/78",
+   "CLM39141699"
+  ]
+ },
+ {
+  "id": "test-022",
+  "kind": "not_in_policy",
+  "reason": "The accident occurred during a professional motor rally.",
+  "true_clause": "C.10",
+  "cited": "G.1",
+  "letter_date": "2026-02-11",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/189691/28",
+   "CLM62239125"
+  ]
+ },
+ {
+  "id": "test-023",
+  "kind": "cited",
+  "reason": "The quarterly payment due in July was not received even within the additional days allowed, and cover ceased.",
+  "true_clause": "E.6",
+  "cited": "E.6",
+  "letter_date": "2025-11-18",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh",
+   "P/407141/47",
+   "CLM82633979"
+  ]
+ },
+ {
+  "id": "test-024",
+  "kind": "cited",
+  "reason": "The provider has been de-listed by us, and your admission was a planned one.",
+  "true_clause": "Section 3(p)",
+  "cited": "Section 3(p)",
+  "letter_date": "2025-05-22",
+  "docs": [
+   "the first consultation note",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Gurpreet Singh",
+   "P/857051/76",
+   "CLM13961138"
+  ]
+ },
+ {
+  "id": "test-025",
+  "kind": "none",
+  "reason": "The duration of stay recorded in the discharge summary falls short of one full day.",
+  "true_clause": "2.9",
+  "cited": null,
+  "letter_date": "2026-07-11",
+  "docs": [],
+  "private": [
+   "Joseph Mathew",
+   "P/166689/57",
+   "CLM50620832"
+  ]
+ },
+ {
+  "id": "test-026",
+  "kind": "wrong_clause",
+  "reason": "You have been reimbursed for these bills by a different company.",
+  "true_clause": "Section 5(e)",
+  "cited": "Section 4(a)",
+  "letter_date": "2025-09-16",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/375325/88",
+   "CLM50466011"
+  ]
+ },
+ {
+  "id": "test-027",
+  "kind": "not_in_policy",
+  "reason": "The amounts for calcium tablets and nutrition powder, available over the counter, stand disallowed.",
+  "true_clause": "4.15",
+  "cited": "4.23",
+  "letter_date": "2026-05-30",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/186559/18",
+   "CLM21793294"
+  ]
+ },
+ {
+  "id": "test-028",
+  "kind": "none",
+  "reason": "Case papers record chronic consumption of liquor as the cause of the pancreatitis.",
+  "true_clause": "C.8",
+  "cited": null,
+  "letter_date": "2025-10-03",
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/522648/50",
+   "CLM33722079"
+  ]
+ },
+ {
+  "id": "test-029",
+  "kind": "wrong_clause",
+  "reason": "The hospital stay was for observation and diagnostic scans, with nothing administered beyond oral tablets.",
+  "true_clause": "4.7",
+  "cited": "7.8",
+  "letter_date": "2025-08-18",
+  "docs": [
+   "a cancelled cheque",
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/879122/82",
+   "CLM98159747"
+  ]
+ },
+ {
+  "id": "test-030",
+  "kind": "not_in_policy",
+  "reason": "The patient stayed for 14 hours only and the procedure is not a listed day care procedure.",
+  "true_clause": "2.9",
+  "cited": "4.23",
+  "letter_date": "2025-12-07",
+  "docs": [
+   "the indoor case papers",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/345673/52",
+   "CLM29255527"
+  ]
+ },
+ {
+  "id": "test-031",
+  "kind": "cited",
+  "reason": "Extraction of wisdom teeth did not follow any trauma.",
+  "true_clause": "Section 3(b)",
+  "cited": "Section 3(b)",
+  "letter_date": "2025-11-01",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/199621/96",
+   "CLM76395419"
+  ]
+ },
+ {
+  "id": "test-032",
+  "kind": "not_in_policy",
+  "reason": "Sinus surgery is admissible only after the policy has completed the specified number of years.",
+  "true_clause": "C.3",
+  "cited": "C.26",
+  "letter_date": null,
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/707074/92",
+   "CLM92102572"
+  ]
+ },
+ {
+  "id": "test-033",
+  "kind": "cited",
+  "reason": "The homoeopathic clinic is not among the institutions approved for alternative medicine.",
+  "true_clause": "B.5",
+  "cited": "B.5",
+  "letter_date": "2026-05-14",
+  "docs": [],
+  "private": [
+   "Anita Deshmukh",
+   "P/442479/12",
+   "CLM38081599"
+  ]
+ },
+ {
+  "id": "test-034",
+  "kind": "cited",
+  "reason": "Material information regarding previous treatment for tuberculosis was withheld at the time of proposal.",
+  "true_clause": "7.3",
+  "cited": "7.3",
+  "letter_date": "2026-01-18",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/263396/52",
+   "CLM39447947"
+  ]
+ },
+ {
+  "id": "test-035",
+  "kind": "none",
+  "reason": "On verification the clinic was found to run with four beds and without resident nurses at night.",
+  "true_clause": "2.4",
+  "cited": null,
+  "letter_date": "2025-06-28",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/129679/44",
+   "CLM66309126"
+  ]
+ },
+ {
+  "id": "test-036",
+  "kind": "cited",
+  "reason": "We received the bills almost four months after you left the hospital.",
+  "true_clause": "6.2",
+  "cited": "6.2",
+  "letter_date": "2026-07-22",
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/433256/87",
+   "CLM74383227"
+  ]
+ },
+ {
+  "id": "test-037",
+  "kind": "cited",
+  "reason": "Removal of renal calculi was carried out too early in the life of the policy.",
+  "true_clause": "4.2",
+  "cited": "4.2",
+  "letter_date": "2025-12-05",
+  "docs": [
+   "the indoor case papers",
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/308387/57",
+   "CLM46726640"
+  ]
+ },
+ {
+  "id": "test-038",
+  "kind": "cited",
+  "reason": "The level of care provided was in excess of what the illness called for.",
+  "true_clause": "1.12",
+  "cited": "1.12",
+  "letter_date": "2025-08-16",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/994487/75",
+   "CLM80121102"
+  ]
+ },
+ {
+  "id": "test-039",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Anita Deshmukh",
+   "P/653640/76",
+   "CLM61382379"
+  ]
+ },
+ {
+  "id": "test-040",
+  "kind": "cited",
+  "reason": "The infection appeared 22 days after the insurance commenced.",
+  "true_clause": "Section 4(a)",
+  "cited": "Section 4(a)",
+  "letter_date": "2025-02-03",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/930138/44",
+   "CLM75576576"
+  ]
+ },
+ {
+  "id": "test-041",
+  "kind": "cited",
+  "reason": "Prescriptions from before the first issue of the policy show treatment for the same thyroid condition.",
+  "true_clause": "C.1",
+  "cited": "C.1",
+  "letter_date": "2026-01-12",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh",
+   "P/736246/80",
+   "CLM30549766"
+  ]
+ },
+ {
+  "id": "test-042",
+  "kind": "cited",
+  "reason": "The spinal problem had been diagnosed two years prior to the start of insurance.",
+  "true_clause": "C.1",
+  "cited": "C.1",
+  "letter_date": "2026-08-14",
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Gurpreet Singh",
+   "P/380555/79",
+   "CLM57868867"
+  ]
+ },
+ {
+  "id": "test-043",
+  "kind": "none",
+  "reason": "The daily bed charge exceeded your limit, so doctor and nursing fees are paid only in part.",
+  "true_clause": "3.1",
+  "cited": null,
+  "letter_date": "2025-06-26",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/772373/89",
+   "CLM75732098"
+  ]
+ },
+ {
+  "id": "test-044",
+  "kind": "wrong_clause",
+  "reason": "The company came to know of the admission only three days later.",
+  "true_clause": "6.5",
+  "cited": "4.2",
+  "letter_date": "2026-06-15",
+  "docs": [
+   "a cancelled cheque",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Gurpreet Singh",
+   "P/849539/75",
+   "CLM15405350"
+  ]
+ },
+ {
+  "id": "test-045",
+  "kind": "cited",
+  "reason": "The accommodation availed was of a higher category than you are eligible for and associated charges stand reduced.",
+  "true_clause": "3.1",
+  "cited": "3.1",
+  "letter_date": "2025-03-05",
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/271767/74",
+   "CLM35679466"
+  ]
+ },
+ {
+  "id": "test-046",
+  "kind": "cited",
+  "reason": "The same expense has been settled in full by your employer's group cover.",
+  "true_clause": "Section 5(e)",
+  "cited": "Section 5(e)",
+  "letter_date": "2026-03-24",
+  "docs": [
+   "a cancelled cheque",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Gurpreet Singh",
+   "P/661891/64",
+   "CLM66797925"
+  ]
+ },
+ {
+  "id": "test-047",
+  "kind": "cited",
+  "reason": "Panchakarma therapy was taken at a private wellness resort without government accreditation.",
+  "true_clause": "B.5",
+  "cited": "B.5",
+  "letter_date": "2025-08-07",
+  "docs": [
+   "the original discharge summary",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/221480/20",
+   "CLM57504406"
+  ]
+ },
+ {
+  "id": "test-048",
+  "kind": "none",
+  "reason": "There was no cover in force on the date of admission as the premium for the next year was paid afterwards.",
+  "true_clause": "7.8",
+  "cited": null,
+  "letter_date": "2025-06-30",
+  "docs": [
+   "the original discharge summary",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/401063/56",
+   "CLM63459166"
+  ]
+ },
+ {
+  "id": "test-049",
+  "kind": "cited",
+  "reason": "A deduction has been made towards the share payable by members who joined after sixty.",
+  "true_clause": "E.1",
+  "cited": "E.1",
+  "letter_date": "2026-06-22",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/931868/28",
+   "CLM85114513"
+  ]
+ },
+ {
+  "id": "test-050",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/583381/69",
+   "CLM56431565"
+  ]
+ },
+ {
+  "id": "test-051",
+  "kind": "none",
+  "reason": "Tonics and health drinks billed by the pharmacy are not payable.",
+  "true_clause": "4.15",
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the pre-numbered payment receipt",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/937953/92",
+   "CLM87172047"
+  ]
+ },
+ {
+  "id": "test-052",
+  "kind": "none",
+  "reason": "The hospitalisation fell in the gap between the expiry of the old policy and its revival.",
+  "true_clause": "7.8",
+  "cited": null,
+  "letter_date": "2026-07-12",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/196320/31",
+   "CLM81775249"
+  ]
+ },
+ {
+  "id": "test-053",
+  "kind": "cited",
+  "reason": "The heart condition pre-dates the insurance, which has not yet run for two years.",
+  "true_clause": "Section 4(c)",
+  "cited": "Section 4(c)",
+  "letter_date": "2025-02-21",
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/593649/40",
+   "CLM53252188"
+  ]
+ },
+ {
+  "id": "test-054",
+  "kind": "cited",
+  "reason": "No intimation of the urgent hospitalisation was received by our desk until after discharge.",
+  "true_clause": "6.5",
+  "cited": "6.5",
+  "letter_date": "2026-02-18",
+  "docs": [
+   "a cancelled cheque",
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/297764/24",
+   "CLM88970129"
+  ]
+ },
+ {
+  "id": "test-055",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-05-14",
+  "docs": [
+   "the original discharge summary",
+   "the first consultation note"
+  ],
+  "private": [
+   "Gurpreet Singh",
+   "P/408986/40",
+   "CLM79974347"
+  ]
+ },
+ {
+  "id": "test-056",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-03-23",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/690085/57",
+   "CLM39098671"
+  ]
+ },
+ {
+  "id": "test-057",
+  "kind": "cited",
+  "reason": "The therapy has no adequate published evidence for the patient's condition.",
+  "true_clause": "C.14",
+  "cited": "C.14",
+  "letter_date": "2026-04-18",
+  "docs": [
+   "the first consultation note",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/306195/16",
+   "CLM45256077"
+  ]
+ },
+ {
+  "id": "test-058",
+  "kind": "cited",
+  "reason": "The weight-loss operation does not satisfy the stipulated body mass criteria.",
+  "true_clause": "Section 3(g)",
+  "cited": "Section 3(g)",
+  "letter_date": "2026-01-23",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/840970/90",
+   "CLM85476198"
+  ]
+ },
+ {
+  "id": "test-059",
+  "kind": "none",
+  "reason": "The discharge summary and money receipts in original are still awaited despite reminders.",
+  "true_clause": "Section 5(b)",
+  "cited": null,
+  "letter_date": "2026-07-21",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/782028/93",
+   "CLM74620534"
+  ]
+ },
+ {
+  "id": "test-060",
+  "kind": "cited",
+  "reason": "The insured has had epilepsy since childhood and has held the policy for 16 months.",
+  "true_clause": "Section 4(c)",
+  "cited": "Section 4(c)",
+  "letter_date": "2025-04-08",
+  "docs": [],
+  "private": [
+   "Anita Deshmukh",
+   "P/747754/92",
+   "CLM15852532"
+  ]
+ },
+ {
+  "id": "test-061",
+  "kind": "wrong_clause",
+  "reason": "Records show that the insured had been diabetic since before inception and the present ailment arises from it.",
+  "true_clause": "4.1",
+  "cited": "3.1",
+  "letter_date": "2026-07-18",
+  "docs": [],
+  "private": [
+   "Sunita Yadav",
+   "P/960055/16",
+   "CLM82701840"
+  ]
+ },
+ {
+  "id": "test-062",
+  "kind": "none",
+  "reason": "The total of your hospital bills this year is below the limit you must bear first.",
+  "true_clause": "Section 2(a)",
+  "cited": null,
+  "letter_date": "2026-07-08",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/504579/81",
+   "CLM21995552"
+  ]
+ },
+ {
+  "id": "test-063",
+  "kind": "none",
+  "reason": "The claim file was lodged beyond the permitted time and no reason for the delay was furnished.",
+  "true_clause": "6.2",
+  "cited": null,
+  "letter_date": "2025-06-29",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/777527/93",
+   "CLM32671510"
+  ]
+ },
+ {
+  "id": "test-064",
+  "kind": "wrong_clause",
+  "reason": "The procedure was undertaken for aesthetic reasons and was not prompted by injury or malignancy.",
+  "true_clause": "4.11",
+  "cited": "2.4",
+  "letter_date": "2025-12-23",
+  "docs": [],
+  "private": [
+   "Sunita Yadav",
+   "P/827122/29",
+   "CLM53270963"
+  ]
+ },
+ {
+  "id": "test-065",
+  "kind": "not_in_policy",
+  "reason": "The ailment set in on the 19th day from commencement of cover and is not accidental.",
+  "true_clause": "4.3",
+  "cited": "4.23",
+  "letter_date": null,
+  "docs": [
+   "the first consultation note",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/187263/97",
+   "CLM89357622"
+  ]
+ },
+ {
+  "id": "test-066",
+  "kind": "not_in_policy",
+  "reason": "The facility you were admitted to does not meet the minimum infrastructure required of a treating institution.",
+  "true_clause": "2.4",
+  "cited": "11.2",
+  "letter_date": "2025-09-05",
+  "docs": [],
+  "private": [
+   "Anita Deshmukh",
+   "P/882784/78",
+   "CLM11407351"
+  ]
+ },
+ {
+  "id": "test-067",
+  "kind": "wrong_clause",
+  "reason": "Transport of the patient has been reimbursed up to the ceiling and the balance is disallowed.",
+  "true_clause": "B.2",
+  "cited": "C.10",
+  "letter_date": "2026-04-19",
+  "docs": [],
+  "private": [
+   "Sunita Yadav",
+   "P/218629/18",
+   "CLM27069024"
+  ]
+ },
+ {
+  "id": "test-068",
+  "kind": "cited",
+  "reason": "Tooth implants were placed in the ordinary course and not after an injury.",
+  "true_clause": "Section 3(b)",
+  "cited": "Section 3(b)",
+  "letter_date": "2025-06-05",
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/764297/90",
+   "CLM10672258"
+  ]
+ },
+ {
+  "id": "test-069",
+  "kind": "wrong_clause",
+  "reason": "Expenses on treatment to conceive a child are not admissible.",
+  "true_clause": "Section 3(k)",
+  "cited": "Section 5(b)",
+  "letter_date": "2025-04-13",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/387007/66",
+   "CLM69593594"
+  ]
+ },
+ {
+  "id": "test-070",
+  "kind": "none",
+  "reason": "This top-up responds only after the base amount is used up, which is not the case here.",
+  "true_clause": "Section 2(a)",
+  "cited": null,
+  "letter_date": "2026-04-06",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/742159/80",
+   "CLM14111824"
+  ]
+ },
+ {
+  "id": "test-071",
+  "kind": "not_in_policy",
+  "reason": "Our panel doctor opines that the condition could have been managed with oral medicines at home.",
+  "true_clause": "1.12",
+  "cited": "F.3",
+  "letter_date": "2026-02-22",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/503871/26",
+   "CLM90738959"
+  ]
+ },
+ {
+  "id": "test-072",
+  "kind": "not_in_policy",
+  "reason": "Admission was for a health check-up with MRI and blood work, which could have been done without admission.",
+  "true_clause": "4.7",
+  "cited": "11.2",
+  "letter_date": "2025-08-05",
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/354348/32",
+   "CLM78272614"
+  ]
+ },
+ {
+  "id": "test-073",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-07-24",
+  "docs": [],
+  "private": [
+   "Sunita Yadav",
+   "P/493376/91",
+   "CLM76692237"
+  ]
+ },
+ {
+  "id": "test-074",
+  "kind": "cited",
+  "reason": "The insured was treated at a hospital in Dubai.",
+  "true_clause": "Section 3(m)",
+  "cited": "Section 3(m)",
+  "letter_date": "2025-02-11",
+  "docs": [
+   "a cancelled cheque",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/972078/54",
+   "CLM62282347"
+  ]
+ },
+ {
+  "id": "test-075",
+  "kind": "cited",
+  "reason": "The injury was sustained while the insured was working as a mountaineering guide on an expedition.",
+  "true_clause": "C.10",
+  "cited": "C.10",
+  "letter_date": "2026-03-12",
+  "docs": [
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/473532/13",
+   "CLM24360026"
+  ]
+ },
+ {
+  "id": "test-076",
+  "kind": "cited",
+  "reason": "Scar revision was elective and intended to better the patient's looks.",
+  "true_clause": "4.11",
+  "cited": "4.11",
+  "letter_date": "2025-07-03",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/637970/34",
+   "CLM60196661"
+  ]
+ },
+ {
+  "id": "test-077",
+  "kind": "cited",
+  "reason": "The treatment required neither anaesthesia nor a bed and is considered OPD in nature.",
+  "true_clause": "1.6",
+  "cited": "1.6",
+  "letter_date": "2025-04-18",
+  "docs": [
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/536588/40",
+   "CLM53110189"
+  ]
+ },
+ {
+  "id": "test-078",
+  "kind": "none",
+  "reason": "Bariatric surgery was performed although the patient's weight index did not reach the required level.",
+  "true_clause": "Section 3(g)",
+  "cited": null,
+  "letter_date": "2025-04-14",
+  "docs": [
+   "the first consultation note",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/966891/34",
+   "CLM84417638"
+  ]
+ },
+ {
+  "id": "test-079",
+  "kind": "cited",
+  "reason": "Expenses relating to pregnancy and confinement cannot be reimbursed.",
+  "true_clause": "C.17",
+  "cited": "C.17",
+  "letter_date": "2025-07-09",
+  "docs": [
+   "the first consultation note",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/890193/26",
+   "CLM22235928"
+  ]
+ },
+ {
+  "id": "test-080",
+  "kind": "not_in_policy",
+  "reason": "Only scanned bills were submitted and originals were not produced.",
+  "true_clause": "Section 5(b)",
+  "cited": "Section 9(a)",
+  "letter_date": null,
+  "docs": [
+   "the indoor case papers",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/527454/33",
+   "CLM67465280"
+  ]
+ },
+ {
+  "id": "test-081",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-07-17",
+  "docs": [],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/998163/28",
+   "CLM90867200"
+  ]
+ },
+ {
+  "id": "test-082",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-03-26",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/764531/20",
+   "CLM87559988"
+  ]
+ },
+ {
+  "id": "test-083",
+  "kind": "not_in_policy",
+  "reason": "The injection given is still under clinical trial for this disease.",
+  "true_clause": "C.14",
+  "cited": "C.26",
+  "letter_date": "2026-08-20",
+  "docs": [
+   "the indoor case papers",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/652956/68",
+   "CLM48941552"
+  ]
+ },
+ {
+  "id": "test-084",
+  "kind": "wrong_clause",
+  "reason": "Dengue was contracted in the opening weeks of the insurance.",
+  "true_clause": "4.3",
+  "cited": "7.3",
+  "letter_date": "2025-08-05",
+  "docs": [
+   "the indoor case papers"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/215681/87",
+   "CLM43124086"
+  ]
+ },
+ {
+  "id": "test-085",
+  "kind": "wrong_clause",
+  "reason": "Domiciliary care lasted two days only.",
+  "true_clause": "Section 2(f)",
+  "cited": "Section 3(k)",
+  "letter_date": "2025-11-26",
+  "docs": [
+   "the pre-numbered payment receipt",
+   "the first consultation note"
+  ],
+  "private": [
+   "Bilal Wani",
+   "P/808448/23",
+   "CLM60013396"
+  ]
+ },
+ {
+  "id": "test-086",
+  "kind": "none",
+  "reason": "The sum of 3,480 rupees towards thermometers, sheets and sanitary items is not admissible.",
+  "true_clause": "D.4",
+  "cited": null,
+  "letter_date": "2026-08-26",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/930833/42",
+   "CLM74398286"
+  ]
+ },
+ {
+  "id": "test-087",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Ramesh Kulkarni",
+   "P/221798/52",
+   "CLM67949237"
+  ]
+ },
+ {
+  "id": "test-088",
+  "kind": "none",
+  "reason": "LASIK was carried out for a power of minus three.",
+  "true_clause": "Section 3(d)",
+  "cited": null,
+  "letter_date": "2025-11-08",
+  "docs": [],
+  "private": [
+   "Lakshmi Narayanan",
+   "P/285120/16",
+   "CLM59274068"
+  ]
+ },
+ {
+  "id": "test-089",
+  "kind": "wrong_clause",
+  "reason": "Home nursing was chosen for convenience and not because shifting was impossible.",
+  "true_clause": "Section 2(f)",
+  "cited": "Section 3(d)",
+  "letter_date": "2025-10-28",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/932820/19",
+   "CLM89093014"
+  ]
+ },
+ {
+  "id": "test-090",
+  "kind": "cited",
+  "reason": "The hospital bill is for embryo transfer.",
+  "true_clause": "Section 3(k)",
+  "cited": "Section 3(k)",
+  "letter_date": "2025-05-25",
+  "docs": [
+   "the first consultation note"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/683790/96",
+   "CLM69215157"
+  ]
+ },
+ {
+  "id": "test-091",
+  "kind": "not_in_policy",
+  "reason": "The procedure is one that is ordinarily performed in a doctor's clinic without admission.",
+  "true_clause": "1.6",
+  "cited": "F.3",
+  "letter_date": "2025-11-20",
+  "docs": [
+   "the original discharge summary",
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/702024/62",
+   "CLM74154676"
+  ]
+ },
+ {
+  "id": "test-092",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-01-05",
+  "docs": [
+   "a cancelled cheque",
+   "the indoor case papers"
+  ],
+  "private": [
+   "Sunita Yadav",
+   "P/649310/89",
+   "CLM30232567"
+  ]
+ },
+ {
+  "id": "test-093",
+  "kind": "not_in_policy",
+  "reason": "Consumables and personal comfort articles in the final bill have been disallowed.",
+  "true_clause": "D.4",
+  "cited": "C.26",
+  "letter_date": "2025-11-03",
+  "docs": [],
+  "private": [
+   "Joseph Mathew",
+   "P/509902/19",
+   "CLM11347066"
+  ]
+ },
+ {
+  "id": "test-094",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-10-15",
+  "docs": [
+   "the pre-numbered payment receipt"
+  ],
+  "private": [
+   "Fatima Sheikh",
+   "P/964163/79",
+   "CLM19819074"
+  ]
+ },
+ {
+  "id": "test-095",
+  "kind": "not_in_policy",
+  "reason": "As the insured entered the plan as a senior citizen, part of the admissible amount is to be shared by the insured.",
+  "true_clause": "E.1",
+  "cited": "C.26",
+  "letter_date": "2025-05-25",
+  "docs": [],
+  "private": [
+   "Bilal Wani",
+   "P/363589/85",
+   "CLM96801406"
+  ]
+ },
+ {
+  "id": "test-096",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-07-19",
+  "docs": [
+   "the original discharge summary",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/937096/78",
+   "CLM16605688"
+  ]
+ },
+ {
+  "id": "test-097",
+  "kind": "wrong_clause",
+  "reason": "Cover had ended for non-payment of the half-yearly premium.",
+  "true_clause": "E.6",
+  "cited": "B.5",
+  "letter_date": "2026-05-05",
+  "docs": [
+   "the original discharge summary",
+   "a cancelled cheque"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/229547/43",
+   "CLM65616660"
+  ]
+ },
+ {
+  "id": "test-098",
+  "kind": "cited",
+  "reason": "The accident occurred during a professional motor rally.",
+  "true_clause": "C.10",
+  "cited": "C.10",
+  "letter_date": "2025-11-24",
+  "docs": [],
+  "private": [
+   "Fatima Sheikh",
+   "P/405228/65",
+   "CLM22089890"
+  ]
+ },
+ {
+  "id": "test-099",
+  "kind": "cited",
+  "reason": "The quarterly payment due in July was not received even within the additional days allowed, and cover ceased.",
+  "true_clause": "E.6",
+  "cited": "E.6",
+  "letter_date": "2026-07-12",
+  "docs": [
+   "the original discharge summary"
+  ],
+  "private": [
+   "Anita Deshmukh",
+   "P/623147/76",
+   "CLM65287410"
+  ]
+ },
+ {
+  "id": "test-100",
+  "kind": "not_in_policy",
+  "reason": "The provider has been de-listed by us, and your admission was a planned one.",
+  "true_clause": "Section 3(p)",
+  "cited": "Section 9(a)",
+  "letter_date": "2025-02-17",
+  "docs": [
+   "the first consultation note",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Joseph Mathew",
+   "P/480716/35",
+   "CLM82696344"
+  ]
+ }
+]
