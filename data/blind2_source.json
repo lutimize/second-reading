@@ -1,0 +1,242 @@
+{
+ "policies": {
+  "TULSI-GUARD": {
+   "name": "Tulsi Guard Family Floater, Kaveri Valley General Insurance (invented)",
+   "clauses": {
+    "2.1.3": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "2.3.1": "Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.",
+    "3.1.2": "Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.",
+    "3.2.5": "The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.",
+    "4.1.1": "A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.",
+    "4.1.3": "Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.",
+    "4.2.2": "Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.",
+    "4.2.6": "Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.",
+    "4.3.1": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+    "4.3.4": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+    "5.1.2": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+    "5.2.3": "The company must be given notice of a planned admission at least 72 hours beforehand.",
+    "6.1.4": "The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year."
+   }
+  },
+  "HIMGIRI-MEDISAFE": {
+   "name": "Himgiri Medisafe Individual Policy, Himgiri Assurance Company (invented)",
+   "clauses": {
+    "Section 1(iii)": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+    "Section 2(ii)": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+    "Section 2(v)": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+    "Section 3(i)": "An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.",
+    "Section 3(iv)": "Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.",
+    "Section 4(ii)": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "Section 4(vi)": "Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.",
+    "Section 4(ix)": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+    "Section 5(i)": "All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.",
+    "Section 5(iv)": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+    "Section 6(ii)": "If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.",
+    "Section 6(v)": "If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.",
+    "Section 7(iii)": "If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered."
+   }
+  }
+ },
+ "reasons": {
+  "TULSI-GUARD": {
+   "2.1.3": [
+    "She was wheeled in at nine in the morning and went home by six the same evening, and a saline drip for loose motions is not among the listed short procedures.",
+    "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+    "The cut on the scalp was stitched by the afternoon and the family took the boy home without his spending even one night in the ward."
+   ],
+   "2.3.1": [
+    "Your daughter got married last winter, so she can no longer be treated as one of the lives covered in her father's floater.",
+    "On verification it is observed that the son for whom the bill is raised has completed 27 years and is drawing salary from a software firm.",
+    "The baby was only 40 days old when he was treated for jaundice, which is too young to count as a family member in this plan."
+   ],
+   "3.1.2": [
+    "The bill of Rs 8,500 is for an MRI scan done four months ahead of the operation, which is too early to be linked with this stay.",
+    "Physiotherapy receipts pertain to the fifth month after the patient went home and hence could not be considered.",
+    "We have disallowed the skin ointment and the thyroid test bought in the weeks following the appendix operation, since they have nothing to do with the appendix."
+   ],
+   "3.2.5": [
+    "The hospital charged Rs 92,000 for replacing the clouded lens in the left eye, and the part over our fixed ceiling for this operation has to be met by you.",
+    "For the right eye the maximum has already been released to the eye hospital, so the further bill for the costlier multifocal lens stands refused.",
+    "Kindly note that phaco operation is having a fixed cap in your plan and the extra Rs 31,000 now demanded for the imported lens is beyond it."
+   ],
+   "4.1.1": [
+    "The discharge card records that the patient has been taking tablets for high blood pressure for nine years, while the insurance was first bought only fourteen months ago.",
+    "Case papers reveal K/C/O diabetes since 2011 whereas the member has joined us last year only, and the foot ulcer is arising out of the same.",
+    "His heart blockage had shown up on an angiogram two years ahead of his taking this cover, and he has not yet been with us for three years."
+   ],
+   "4.1.3": [
+    "The keyhole removal of the gall bladder full of calculi was carried out when the cover was only eleven months old.",
+    "Both knees were changed for implants in the second year of the insurance itself, which is earlier than the plan permits for this operation.",
+    "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years."
+   ],
+   "4.2.2": [
+    "The bill of Rs 74,000 is for the delivery of a baby boy by operation, and this plan does not pay for that.",
+    "Patient was admitted with labour pains at 38 weeks and the entire hospital stay was connected with the birth.",
+    "The admission was for cleaning of the womb after she lost the baby in the tenth week, which is outside what your family is insured for."
+   ],
+   "4.2.6": [
+    "The casualty register notes a strong smell of liquor and slurred speech at the time he was brought in after falling from the staircase.",
+    "Liver damage of the patient is attributed by the treating doctor to heavy daily drinking over the last twelve years.",
+    "Urine screen on arrival was positive for cannabis and the physician has put down the seizure to it."
+   ],
+   "4.3.1": [
+    "Amount of Rs 46,000 claimed towards the CPAP unit for sleep apnoea, which the patient will be using at his residence, is not admissible.",
+    "We cannot reimburse the pair of digital ear devices fitted for the patient's poor hearing.",
+    "The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill."
+   ],
+   "4.3.4": [
+    "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+    "As per FIR copy the fracture was sustained by the insured when he attacked his neighbour with an iron rod and was pushed back.",
+    "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part."
+   ],
+   "5.1.2": [
+    "Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+    "Surgeon's fee of Rs 90,000 is found to be nearly thrice the going rate in the locality for draining an abscess.",
+    "On checking the tariff of nearby centres it is seen that the dialysis sessions were billed very much on the higher side, so the extra portion is declined."
+   ],
+   "5.2.3": [
+    "The kidney stone operation had been fixed three weeks in advance, yet our office came to know of it only when the patient was already on the table.",
+    "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+    "The request for the scheduled thyroid removal reached our help desk on the very morning on which the patient checked in, which is too late for a non-emergency case."
+   ],
+   "6.1.4": [
+    "The whole of the Rs 5,00,000 available to your family this year was already used up by your wife's cancer treatment in an earlier claim.",
+    "Only Rs 12,300 was left in the floater after the two earlier hospital stays of your father, and the rest of the present bill cannot be paid.",
+    "Balance is showing nil on account of three claims previously settled during the current year for other family members."
+   ]
+  },
+  "HIMGIRI-MEDISAFE": {
+   "Section 1(iii)": [
+    "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+    "On checking the official register, no licence could be traced for the doctor who has treated the patient at the village clinic.",
+    "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors."
+   ],
+   "Section 2(ii)": [
+    "You opted for a deluxe suite at Rs 14,000 a day, and the amount over our daily ceiling is to be paid from your own pocket.",
+    "The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+    "The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted."
+   ],
+   "Section 2(v)": [
+    "The claim of Rs 38,000 is for the blood and tissue matching of three relatives who had offered a kidney, and such tests are not payable.",
+    "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+    "Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover."
+   ],
+   "Section 3(i)": [
+    "The dengue fever was detected on the twelfth day after the cover was issued for the first time.",
+    "Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+    "You bought this insurance on a Monday and the chest infection set in less than a fortnight later, so the claim cannot be entertained."
+   ],
+   "Section 3(iv)": [
+    "During the nine days in the ward no active treatment was given and the patient was merely made to lie in bed and recover her strength.",
+    "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+    "The elderly lady was kept in the facility for four weeks only since nobody at home could bathe and feed her."
+   ],
+   "Section 4(ii)": [
+    "The child was operated for a split in the upper lip with which he was born.",
+    "Surgery was undertaken to separate two fingers of the girl which have been joined from the day of her delivery.",
+    "As per the paediatric surgeon the club foot is not due to any injury but is there from the beginning of life only."
+   ],
+   "Section 4(vi)": [
+    "The receipts are for flu and pneumonia shots taken at the clinic, and not for the treatment of any disease.",
+    "The executive screening package of Rs 6,500 was availed voluntarily at a time when the insured had no complaint at all.",
+    "Cost of the cervical cancer jab given to your daughter is not reimbursable."
+   ],
+   "Section 4(ix)": [
+    "The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+    "Our medical team could find no recognised study in support of the ozone gas sessions given for the back pain.",
+    "The drug infused on five occasions is yet to be approved anywhere for this type of tumour and was given under a research protocol."
+   ],
+   "Section 5(i)": [
+    "Your file landed at our branch nearly three months after the patient went home, and no explanation for the gap was given.",
+    "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+    "The reimbursement set is received seven weeks behind time and the reason of being busy with a family wedding is not acceptable."
+   ],
+   "Section 5(iv)": [
+    "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.",
+    "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+    "The family has refused to sign the consent which would let us look at the hospital's case file."
+   ],
+   "Section 6(ii)": [
+    "The pharmacy has confirmed in writing that the cash memos for Rs 27,400 were never issued by it.",
+    "The figure on the final bill was changed from Rs 18,000 to Rs 78,000 in a different ink.",
+    "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp."
+   ],
+   "Section 6(v)": [
+    "You pay the small-town rate of premium but the bypass was performed in Mumbai, so one fifth of the bill stays with you.",
+    "As the policy is issued on a Nashik address at lower tariff and the patient got operated in Delhi, the sum of Rs 36,000 has been held back as your share.",
+    "Rs 19,200 was cut from the settlement because a cover priced for a smaller place was used at a Bengaluru hospital."
+   ],
+   "Section 7(iii)": [
+    "The yearly payment had not been made even forty days after it fell due, and the patient was hospitalised when no insurance was in force.",
+    "The cheque given for continuing the insurance was returned unpaid by the bank and no fresh payment had come till the patient was admitted.",
+    "On the day the stroke occurred last year's cover had already run out and the next year's amount had not been deposited."
+   ]
+  }
+ },
+ "layouts": [
+  "HEALTH CLAIMS DEPARTMENT\nHead Office\n\n{date}\n\nTo,\n{name}\n\nSubject: Claim No. {claim} under policy {pol}\n\nDear Sir / Madam,\n\nWe refer to the claim papers submitted by you for the hospital stay from {adm} to {dis}. The papers have been examined by our claims team and we regret to inform you that the claim is not payable. {reason}\n\n{basis}\n\n{docs}\n\nIf you do not agree with this decision, you may write to our Grievance Officer.\n\nYours faithfully,\n\nManager (Health Claims)",
+  "From: Health Claims Desk\nTo: {name}\nSent: {date}\nSubject: Update on your claim {claim}\n\nHello,\n\nThank you for your patience. We opened your file on {other_date} and have now finished looking at it.\n\n{reason} {basis}\n\nThis means that no payment will be made for the stay between {adm} and {dis} under {pol}.\n\n{docs}\n\nThis mailbox is not monitored, so please do not reply to this e-mail. You can raise a ticket from the Help page of the customer portal.\n\nTeam Health Claims",
+  "CLAIM DECISION SHEET\n==================================================\nClaim No.             : {claim}\nPolicy                : {pol}\nInsured               : {name}\nDate of admission     : {adm}\nDate of discharge     : {dis}\nClaim registered on   : {other_date}\nDecision              : NOT ADMITTED\nDecision issued on    : {date}\n--------------------------------------------------\nRemarks               : {reason}\nPolicy terms          : {basis}\nPapers                : {docs}\n==================================================\nThis is a computer generated sheet and does not need a signature.",
+  "Dear {name}, ur claim {claim} (policy {pol}, hosp stay {adm} to {dis}) is REJECTED. {reason} {basis} {docs} Msg sent {date}. For details login to our app or call the helpline. Do not share OTP with anyone. -HLTCLM",
+  "STATEMENT OF CLAIM ASSESSMENT\n\nPARTICULARS            | REMARKS\n-----------------------+-----------------------------------------\nName of insured        | {name}\nPolicy                 | {pol}\nClaim                  | {claim}\nPeriod of stay         | {adm} to {dis}\nOutcome                | Repudiated\nAssessor's note        | {reason}\nTerms applied          | {basis}\nFurther papers         | {docs}\n\nPlace: Regional Claims Hub\nDated: {date}\n\nAuthorised Signatory",
+  "Dear {name},\n\nGreetings from the claims family!\n\nAt the outset we wish to thank you for the trust that you have placed in us. It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner. Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed. We take this responsibility seriously, because we know that behind each file there is a family.\n\nIt is with this approach that we have considered your claim {claim} for the treatment taken from {adm} till {dis}, for which you hold the policy {pol}. After careful consideration the claim has been found to be inadmissible and our file is being closed.\n\n{basis} {reason}\n\n{docs}\n\nWe understand that this is not the answer you had hoped for, and we wish the patient good health.\n\nWarm regards,\nHead, Customer Claims\n\nLetter issued on {date}",
+  "REGRET LETTER\n\nClaim: {claim}                                   Date: {date}\nPolicy: {pol}\n\nDear {name},\n\nYour request for payment of the hospital expenses incurred from {adm} to {dis} has been declined for the reason stated below.\n\n{reason}\n\n{basis}\n\n{docs}\n\nAssuring you of our best services at all times.\n\nClaims Processing Centre\n\n____________________________________________\nToll-free helpline open on all days | Download our mobile app for e-cards and network hospital search\nInsurance is the subject matter of solicitation. For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.\nBEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS. IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums. Public receiving such phone calls are requested to lodge a police complaint.",
+  "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\n(Third Party Administrator, for and on behalf of the insurer)\n\nOur Ref.: {claim}\nLetter Dt.: {date}\n\nKind Attn.: {name}\n\nSub.: Claim lodged under {pol}\n\nRespected Sir/Madam,\n\nThis has reference to the documents received at our office on {other_date} in connection with the hospitalisation from {adm} to {dis}. We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\n\n{reason}\n{basis}\n\nThe insurer has accordingly expressed its inability to pay the claim.\n\n{docs}\n\nPlease note that we are only a facilitator and the final decision on any claim rests with the insurer.\n\nThanking you,\nFor Sahayak Health Services (TPA) Pvt Ltd\nClaims Executive",
+  "OFFICE OF THE DIVISIONAL MANAGER\nHEALTH VERTICAL\n\nFile No. {claim}\n\nMEMORANDUM\n\n1. Shri/Smt {name}, holder of policy {pol}, has preferred a claim for hospital expenses for the period {adm} to {dis}.\n\n2. The matter was placed before the Claims Review Committee at its sitting held on {other_date}.\n\n3. The Committee has not found it possible to recommend payment. {reason}\n\n4. {basis}\n\n5. This memorandum is issued on {date} with the approval of the competent authority.\n\n{docs}\n\nSd/-\nAdministrative Officer\n\nCopy to: Branch Office, for information and record.",
+  "CLAIM CLOSURE NOTICE\n\nThis notice, issued on {date}, is for {name}.\n\nWhat you asked for\nPayment of hospital expenses from {adm} to {dis} under {pol}.\n\nWhat we decided\nWe will not pay this claim. Your claim number is {claim}. {reason}\n\nWhat the policy says\n{basis}\n\nWhat you can do now\nYou can ask our Grievance Officer to look at the claim again. If you are still not satisfied, you can approach the Insurance Ombudsman for your area. {docs}\n\nNeed this notice in Hindi or another language? Ask at any branch."
+ ],
+ "cite": [
+  "The decision has been taken in terms of {c} of your policy.",
+  "Please read {c} of the policy wording, under which the claim is not payable.",
+  "We invite your attention to {c}, which governs the matter.",
+  "Hence claim is repudiated as per {c}.",
+  "This falls under {c} of the terms and conditions issued to you along with the schedule.",
+  "The company relies upon {c} in declining the claim.",
+  "Kindly go through {c} of policy booklet for the applicable condition.",
+  "The provision attracted in the present case is {c}."
+ ],
+ "no_cite": [
+  "The claim is not admissible as per policy terms and conditions.",
+  "We regret our inability to settle the claim within the terms of the contract of insurance.",
+  "The claim does not fall within the scope of the cover granted to you.",
+  "Hence claim stands repudiated as per policy.",
+  "The decision is in line with the conditions on which the insurance was issued.",
+  "Liability of the company does not arise under the captioned policy.",
+  "Kindly refer your policy booklet for the terms which are applicable to all claims.",
+  "The company is not in a position to honour the claim under the policy held by you."
+ ],
+ "docs_intro": [
+  "We are also yet to receive the following from you: {docs}.",
+  "Kindly arrange to send {docs} to the claims office.",
+  "Our file is still short of {docs}, which may please be submitted at the earliest.",
+  "If you wish the matter to be looked at again, please attach {docs}."
+ ],
+ "docs": [
+  "a self-attested copy of the Aadhaar card",
+  "the PAN card of the proposer",
+  "a cancelled cheque with the name of the account holder printed on it",
+  "the original discharge summary",
+  "the registration certificate of the hospital",
+  "the numbered cash receipts for all payments",
+  "the claim form signed on every page",
+  "the pharmacy bills with the matching prescriptions"
+ ],
+ "names": [
+  "Raghunath Deshpande",
+  "Farzana Qureshi",
+  "Thangam Muthuvel",
+  "Gurpreet Singh Dhaliwal",
+  "Mercy Kuriakose",
+  "Anirban Chattopadhyay",
+  "Lalrinpuii Sailo",
+  "Hiteshbhai Parmar",
+  "Savitri Hembram",
+  "Imtiaz Ahmad Bhat",
+  "Venkata Ramana Pasupuleti",
+  "Rinchen Dolma Bhutia"
+ ],
+ "absent_clauses": {
+  "TULSI-GUARD": ["2.2.1", "4.1.2", "5.2.4"],
+  "HIMGIRI-MEDISAFE": ["Section 2(iv)", "Section 4(v)", "Section 6(iii)"]
+ }
+}

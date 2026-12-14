@@ -37,7 +37,8 @@ def test_quotes():
 def test_a_label_that_does_not_exist_gives_nothing(monkeypatch):
     monkeypatch.setattr(read, "ask", lambda *a, **k: {"reason": "L99", "clause": "clause 9.9", "letter_date": "1 May 2026", "documents": "Send your card."})
     page = read.second_reading("Dated 04/02/2026. Too short a stay, clause 2.9.", {"clauses": {"2.9": "24 hours"}})
-    assert page["reason"] is page["cited"] is page["safe_date"] is page["clause"] is page["documents"] is None
+    assert page["reason"] is page["cited"] is page["clause"] is page["documents"] is None
+    assert page["letter_date"] == "2026-02-04"  # the only date in the letter; code read it, not the model
 
 def test_pieces_are_word_for_word():
     for split in ("dev", "test"):
@@ -50,7 +51,7 @@ def test_pieces_are_word_for_word():
 def test_clause_lookup_is_exact(cited, want):
     assert read.in_policy(cited, {"4.1": "", "4.11": "", "Section 3(b)": ""}) == want
 def test_every_sentence_is_written_by_people(monkeypatch):
-    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"why": "I made this up", "reason": "L2", "clause": "2.9" if system == read.PICK else "none", "letter_date": "D1", "documents": "none", "about": "also made up"})
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"why": "I made this up", "reason": "L2", "clause": "2.9" if system == read.PICK else "none", "letter_date": "D1", "documents": "none", "about": "also made up", "kind": "reason"})
     text, policy = "Dated 04/02/2026.\nToo short a stay.", {"clauses": {"2.9": "24 hours in hospital"}, "topics": {"2.9": "short_stay"}}
     page = read.second_reading(text, policy)
     known = text + policy["clauses"]["2.9"] + str(read.TOPICS) + "2.9 no clause given 2026-02-04 2027-02-03"
@@ -64,7 +65,40 @@ def test_no_explanation_promises_or_judges():
         assert not any(w in (says + " ".join(check)).lower() for w in ("wrong", "unfair", "win", "illegal", "should", "entitled"))
 
 def test_no_reason_is_checked_line_by_line(monkeypatch):
-    said = {"You sent photocopies of the bills.": "papers_fault", "The claim is rejected today.": "refusal"}
+    said = {"You sent photocopies of the bills.": "papers_fault", "The claim is rejected today.": "refusal"}  # "today" is one word of its own: not enough for a refusal line
     monkeypatch.setattr(read, "ask", lambda system, user, *a, **k: {"kind": said[user]} if system == read.AGAIN else {"reason": "none", "clause": "none", "letter_date": "none", "documents": "none"})
     assert read.point("You sent photocopies of the bills. The claim is rejected today.")["reason"] == "You sent photocopies of the bills."
     assert read.point("The claim is rejected today.")["reason"] is None
+
+def test_a_line_that_is_not_a_reason_is_never_shown_as_one(monkeypatch):
+    monkeypatch.setattr(read, "ask", lambda system, user, *a, **k: {"kind": "stay"} if system == read.AGAIN else {"reason": "L1", "clause": "none", "letter_date": "none", "documents": "none"})
+    assert read.point("Your papers were looked at by our team.")["reason"] is None
+
+@pytest.mark.parametrize("text, chosen, want", [
+    ("Letter dated: 12-02-2025\nTreatment taken from 31-12-2024 to 01-01-2025.", "31-12-2024", "12-02-2025"),  # the mistake of the first test
+    ("Date of admission: 1 May 2025\nDate of discharge: 3 May 2025", "1 May 2025", None),
+    ("Pune, 9 June 2025. Claim received on 1 June 2025.", "9 June 2025", "9 June 2025"),
+    ("Date: 9 June 2025. Please reply by 30 June 2025.", "9 June 2025", "9 June 2025"),
+    ("Date: 9 June 2025. Claim registered on 11 June 2025.", "9 June 2025", None),  # a letter cannot be older than what it reports
+    ("No date at all.", None, None)])
+def test_the_letter_date_is_checked_in_code(text, chosen, want):
+    dates = read.pieces(text)[1]
+    label = next((k for k, v in dates.items() if v == chosen), "none")
+    assert read.letter_date(text, label, dates) == want
+
+def test_no_reason_found_is_not_called_fine(monkeypatch):
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "refusal"} if system == read.AGAIN else {"reason": "none", "clause": "C1", "letter_date": "none", "documents": "none"})
+    assert read.second_reading("Refused under clause 2.9 of the policy today.", {"clauses": {"2.9": "24 hours"}})["status"] == "cited, reason not found"
+
+def test_names_typed_by_the_family_are_hidden():
+    text, found = mask("Insured person: Meera Pillai, ward 3", ("Meera Pillai",))
+    assert "Meera" not in text and found == {"[PERSON 1]": "Meera Pillai"}
+
+@pytest.mark.parametrize("line, own", [("The claim does not fall within the purview of the policy.", False), ("Your documents were scrutinised by our medical team.", False), ("We regret to inform you that the request for the treatment taken from 1 May 2025 to 3 May 2025 could not be approved for the reason below.", False),
+    ("The insured was treated at a hospital in Dubai.", True), ("You sent photocopies of the bills.", True)])
+def test_a_line_that_every_letter_has_is_not_a_reason(line, own):
+    assert bool(read.own_words(line)) == own
+
+def test_the_page_shows_the_real_words_not_the_mask(monkeypatch):
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "reason", "reason": "L1", "clause": "2.9" if system == read.PICK else "none", "letter_date": "none", "documents": "none"})
+    assert read.second_reading("Meera Pillai went home on the same evening.", {"clauses": {"2.9": "24 hours"}}, ("Meera Pillai",))["reason"] == "Meera Pillai went home on the same evening."

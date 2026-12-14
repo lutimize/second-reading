@@ -15,9 +15,12 @@ from second_reading.quote import find, norm
 from second_reading.read import S, obj, second_reading
 
 TOPICS = json.loads((Path(__file__).parent / "data" / "topics.json").read_text("utf-8"))["reviewed"]  # a person checks the topics before use
-for name, p in POLICIES.items(): p["topics"] = TOPICS[name]
+if sys.argv[1] == "blind2": POLICIES = json.loads((Path(__file__).parent / "data" / "blind2_source.json").read_text("utf-8"))["policies"]  # two policies the tool has never seen
+for name, p in POLICIES.items(): p["topics"] = TOPICS.get(name, {})
 STATUS = {"cited": "cited", "none": "no clause given", "not_in_policy": "cited, not in your policy", "wrong_clause": "cited, but it is about something else", "no_reason": "no clause given"}
 split = sys.argv[1]
+save_as = sys.argv[2] if len(sys.argv) > 2 else split
+assert not (Path(__file__).parent / "results" / f"{save_as}.json").exists() or split == "dev", "a finished test is never overwritten"
 root = Path(__file__).parent
 letters, key = (json.loads((root / "data" / f"{split}_{w}.json").read_text("utf-8")) for w in ("letters", "key"))
 
@@ -35,7 +38,7 @@ ALONE = "You help a family with a refused health insurance claim in India. Read 
 rows = []
 for L, k in zip(letters, key):
     pol, t = POLICIES[L["policy"]], time.time()
-    page = second_reading(L["text"], pol); took = time.time() - t
+    page = second_reading(L["text"], pol, (k["private"][0],)); took = time.time() - t
     alone = ask(ALONE, "\n".join(f"[{c}] {x}" for c, x in pol["clauses"].items()) + "\n\nLETTER\n" + L["text"], obj(reason=S, clause=S, last_day=S), 300)
     safe = rules.safe_date(rules.date.fromisoformat(k["letter_date"])).isoformat() if k["letter_date"] else None
     page.pop("masked")
@@ -48,7 +51,9 @@ rate = lambda f, rs=rows: f"{sum(bool(r[f]) for r in rs)}/{len(rs)}"
 gap = [r for r in rows if r["kind"] != "cited"]; fine = [r for r in rows if r["kind"] == "cited"]
 out = {"split": split, "letters": len(rows), **{f: rate(f) for f in ("reason_ok", "status_ok", "clause_ok", "kw_clause_ok", "alone_clause_ok", "date_ok", "alone_date_ok", "alone_quote_ok", "docs_ok")},
        "shown_without_quote": sum(r["shown_without_quote"] for r in rows), "status_by_kind": {k: rate("status_ok", [r for r in rows if r["kind"] == k]) for k in STATUS}, "clause_by_kind": {k: rate("clause_ok", [r for r in rows if r["kind"] == k]) for k in STATUS},
-       "gaps_caught": f"{sum(r['page']['status'] != 'cited' for r in gap)}/{len(gap)}", "false_alarms": f"{sum(r['page']['status'] != 'cited' for r in fine)}/{len(fine)}",
+       "gaps_caught": f"{sum(r['page']['status'] not in ('cited', 'cited, reason not found') for r in gap)}/{len(gap)}", "false_alarms": f"{sum(r['page']['status'] not in ('cited', 'cited, reason not found') for r in fine)}/{len(fine)}",
+       "reason_not_found": sum(r["page"]["status"] == "cited, reason not found" for r in rows),
+       "date_too_late": sum(bool(r["page"]["safe_date"]) and (not r["want"]["safe_date"] or r["page"]["safe_date"] > r["want"]["safe_date"]) for r in rows), "date_too_early": sum(bool(r["page"]["safe_date"] and r["want"]["safe_date"]) and r["page"]["safe_date"] < r["want"]["safe_date"] for r in rows), "date_withheld": sum(not r["page"]["safe_date"] and bool(r["want"]["safe_date"]) for r in rows),
        "median_seconds": sorted(r["seconds"] for r in rows)[len(rows) // 2]}
 print(json.dumps(out, indent=1))
-(root / "results").mkdir(exist_ok=True); (root / "results" / f"{split}.json").write_text(json.dumps({"summary": out, "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+(root / "results").mkdir(exist_ok=True); (root / "results" / f"{save_as}.json").write_text(json.dumps({"summary": out, "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8")

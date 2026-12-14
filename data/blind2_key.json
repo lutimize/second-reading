@@ -1,0 +1,1530 @@
+[
+ {
+  "id": "blind2-001",
+  "kind": "cited",
+  "reason": "On checking the tariff of nearby centres it is seen that the dialysis sessions were billed very much on the higher side, so the extra portion is declined.",
+  "true_clause": "5.1.2",
+  "cited": "5.1.2",
+  "letter_date": "2025-02-10",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/710672/32",
+   "CLM32944213"
+  ]
+ },
+ {
+  "id": "blind2-002",
+  "kind": "cited",
+  "reason": "Our medical team could find no recognised study in support of the ozone gas sessions given for the back pain.",
+  "true_clause": "Section 4(ix)",
+  "cited": "Section 4(ix)",
+  "letter_date": "2026-08-11",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/180553/31",
+   "CLM59648868"
+  ]
+ },
+ {
+  "id": "blind2-003",
+  "kind": "cited",
+  "reason": "The receipts are for flu and pneumonia shots taken at the clinic, and not for the treatment of any disease.",
+  "true_clause": "Section 4(vi)",
+  "cited": "Section 4(vi)",
+  "letter_date": "2025-01-18",
+  "docs": [
+   "the registration certificate of the hospital",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Savitri Hembram",
+   "P/500168/26",
+   "CLM99196301"
+  ]
+ },
+ {
+  "id": "blind2-004",
+  "kind": "none",
+  "reason": "Patient was admitted with labour pains at 38 weeks and the entire hospital stay was connected with the birth.",
+  "true_clause": "4.2.2",
+  "cited": null,
+  "letter_date": "2025-05-13",
+  "docs": [
+   "the pharmacy bills with the matching prescriptions",
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/496653/27",
+   "CLM19832118"
+  ]
+ },
+ {
+  "id": "blind2-005",
+  "kind": "cited",
+  "reason": "His heart blockage had shown up on an angiogram two years ahead of his taking this cover, and he has not yet been with us for three years.",
+  "true_clause": "4.1.1",
+  "cited": "4.1.1",
+  "letter_date": "2025-06-15",
+  "docs": [
+   "a self-attested copy of the Aadhaar card",
+   "the numbered cash receipts for all payments"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/348289/34",
+   "CLM25227549"
+  ]
+ },
+ {
+  "id": "blind2-006",
+  "kind": "not_in_policy",
+  "reason": "The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+  "true_clause": "Section 4(ix)",
+  "cited": "Section 2(iv)",
+  "letter_date": "2025-06-05",
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/991943/12",
+   "CLM52022858"
+  ]
+ },
+ {
+  "id": "blind2-007",
+  "kind": "not_in_policy",
+  "reason": "The executive screening package of Rs 6,500 was availed voluntarily at a time when the insured had no complaint at all.",
+  "true_clause": "Section 4(vi)",
+  "cited": "Section 2(iv)",
+  "letter_date": "2025-07-22",
+  "docs": [
+   "the PAN card of the proposer",
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/963457/45",
+   "CLM14815248"
+  ]
+ },
+ {
+  "id": "blind2-008",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-11-11",
+  "docs": [],
+  "private": [
+   "Imtiaz Ahmad Bhat",
+   "P/493124/87",
+   "CLM82564295"
+  ]
+ },
+ {
+  "id": "blind2-009",
+  "kind": "none",
+  "reason": "We cannot reimburse the pair of digital ear devices fitted for the patient's poor hearing.",
+  "true_clause": "4.3.1",
+  "cited": null,
+  "letter_date": "2026-06-10",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/865958/12",
+   "CLM41117543"
+  ]
+ },
+ {
+  "id": "blind2-010",
+  "kind": "cited",
+  "reason": "On checking the official register, no licence could be traced for the doctor who has treated the patient at the village clinic.",
+  "true_clause": "Section 1(iii)",
+  "cited": "Section 1(iii)",
+  "letter_date": "2025-02-18",
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/508247/57",
+   "CLM57188402"
+  ]
+ },
+ {
+  "id": "blind2-011",
+  "kind": "wrong_clause",
+  "reason": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+  "true_clause": "4.3.4",
+  "cited": "3.1.2",
+  "letter_date": "2026-08-22",
+  "docs": [],
+  "private": [
+   "Imtiaz Ahmad Bhat",
+   "P/401390/41",
+   "CLM74273715"
+  ]
+ },
+ {
+  "id": "blind2-012",
+  "kind": "wrong_clause",
+  "reason": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+  "true_clause": "2.1.3",
+  "cited": "5.1.2",
+  "letter_date": "2026-03-15",
+  "docs": [
+   "the registration certificate of the hospital",
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Raghunath Deshpande",
+   "P/178754/50",
+   "CLM72945695"
+  ]
+ },
+ {
+  "id": "blind2-013",
+  "kind": "wrong_clause",
+  "reason": "The child was operated for a split in the upper lip with which he was born.",
+  "true_clause": "Section 4(ii)",
+  "cited": "Section 3(i)",
+  "letter_date": "2026-01-01",
+  "docs": [],
+  "private": [
+   "Raghunath Deshpande",
+   "P/748859/28",
+   "CLM76481820"
+  ]
+ },
+ {
+  "id": "blind2-014",
+  "kind": "none",
+  "reason": "She was wheeled in at nine in the morning and went home by six the same evening, and a saline drip for loose motions is not among the listed short procedures.",
+  "true_clause": "2.1.3",
+  "cited": null,
+  "letter_date": "2025-08-12",
+  "docs": [],
+  "private": [
+   "Raghunath Deshpande",
+   "P/267542/53",
+   "CLM19784783"
+  ]
+ },
+ {
+  "id": "blind2-015",
+  "kind": "wrong_clause",
+  "reason": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+  "true_clause": "Section 1(iii)",
+  "cited": "Section 7(iii)",
+  "letter_date": "2026-07-30",
+  "docs": [],
+  "private": [
+   "Farzana Qureshi",
+   "P/967483/80",
+   "CLM53829128"
+  ]
+ },
+ {
+  "id": "blind2-016",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-06-29",
+  "docs": [
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/165088/76",
+   "CLM65312671"
+  ]
+ },
+ {
+  "id": "blind2-017",
+  "kind": "cited",
+  "reason": "As the policy is issued on a Nashik address at lower tariff and the patient got operated in Delhi, the sum of Rs 36,000 has been held back as your share.",
+  "true_clause": "Section 6(v)",
+  "cited": "Section 6(v)",
+  "letter_date": "2025-08-21",
+  "docs": [
+   "the numbered cash receipts for all payments",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/317042/16",
+   "CLM14633598"
+  ]
+ },
+ {
+  "id": "blind2-018",
+  "kind": "none",
+  "reason": "The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+  "true_clause": "Section 2(ii)",
+  "cited": null,
+  "letter_date": "2025-01-19",
+  "docs": [],
+  "private": [
+   "Farzana Qureshi",
+   "P/290004/89",
+   "CLM21494551"
+  ]
+ },
+ {
+  "id": "blind2-019",
+  "kind": "not_in_policy",
+  "reason": "Surgery was undertaken to separate two fingers of the girl which have been joined from the day of her delivery.",
+  "true_clause": "Section 4(ii)",
+  "cited": "Section 6(iii)",
+  "letter_date": "2026-07-14",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/226846/79",
+   "CLM50505511"
+  ]
+ },
+ {
+  "id": "blind2-020",
+  "kind": "wrong_clause",
+  "reason": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+  "true_clause": "Section 2(v)",
+  "cited": "Section 5(iv)",
+  "letter_date": "2025-11-28",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/506861/22",
+   "CLM96932559"
+  ]
+ },
+ {
+  "id": "blind2-021",
+  "kind": "cited",
+  "reason": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+  "true_clause": "Section 6(ii)",
+  "cited": "Section 6(ii)",
+  "letter_date": "2026-01-18",
+  "docs": [
+   "the PAN card of the proposer",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Savitri Hembram",
+   "P/467742/95",
+   "CLM32666921"
+  ]
+ },
+ {
+  "id": "blind2-022",
+  "kind": "cited",
+  "reason": "Liver damage of the patient is attributed by the treating doctor to heavy daily drinking over the last twelve years.",
+  "true_clause": "4.2.6",
+  "cited": "4.2.6",
+  "letter_date": "2025-05-15",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/141952/57",
+   "CLM54504821"
+  ]
+ },
+ {
+  "id": "blind2-023",
+  "kind": "cited",
+  "reason": "Surgeon's fee of Rs 90,000 is found to be nearly thrice the going rate in the locality for draining an abscess.",
+  "true_clause": "5.1.2",
+  "cited": "5.1.2",
+  "letter_date": "2026-02-10",
+  "docs": [
+   "the claim form signed on every page",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/281461/54",
+   "CLM66137436"
+  ]
+ },
+ {
+  "id": "blind2-024",
+  "kind": "cited",
+  "reason": "Case papers reveal K/C/O diabetes since 2011 whereas the member has joined us last year only, and the foot ulcer is arising out of the same.",
+  "true_clause": "4.1.1",
+  "cited": "4.1.1",
+  "letter_date": "2025-07-04",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/321595/36",
+   "CLM72889688"
+  ]
+ },
+ {
+  "id": "blind2-025",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-06-05",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/981606/42",
+   "CLM65269676"
+  ]
+ },
+ {
+  "id": "blind2-026",
+  "kind": "cited",
+  "reason": "For the right eye the maximum has already been released to the eye hospital, so the further bill for the costlier multifocal lens stands refused.",
+  "true_clause": "3.2.5",
+  "cited": "3.2.5",
+  "letter_date": "2025-10-15",
+  "docs": [
+   "the numbered cash receipts for all payments",
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/486685/37",
+   "CLM67954493"
+  ]
+ },
+ {
+  "id": "blind2-027",
+  "kind": "none",
+  "reason": "The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+  "true_clause": "Section 2(ii)",
+  "cited": null,
+  "letter_date": "2026-08-15",
+  "docs": [],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/553400/15",
+   "CLM29752715"
+  ]
+ },
+ {
+  "id": "blind2-028",
+  "kind": "cited",
+  "reason": "Balance is showing nil on account of three claims previously settled during the current year for other family members.",
+  "true_clause": "6.1.4",
+  "cited": "6.1.4",
+  "letter_date": "2026-03-06",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Raghunath Deshpande",
+   "P/922621/43",
+   "CLM14346769"
+  ]
+ },
+ {
+  "id": "blind2-029",
+  "kind": "none",
+  "reason": "The admission was for cleaning of the womb after she lost the baby in the tenth week, which is outside what your family is insured for.",
+  "true_clause": "4.2.2",
+  "cited": null,
+  "letter_date": "2026-02-05",
+  "docs": [
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/594238/36",
+   "CLM84757259"
+  ]
+ },
+ {
+  "id": "blind2-030",
+  "kind": "not_in_policy",
+  "reason": "Physiotherapy receipts pertain to the fifth month after the patient went home and hence could not be considered.",
+  "true_clause": "3.1.2",
+  "cited": "2.2.1",
+  "letter_date": "2025-03-13",
+  "docs": [
+   "the registration certificate of the hospital",
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/827485/21",
+   "CLM23701703"
+  ]
+ },
+ {
+  "id": "blind2-031",
+  "kind": "cited",
+  "reason": "The pharmacy has confirmed in writing that the cash memos for Rs 27,400 were never issued by it.",
+  "true_clause": "Section 6(ii)",
+  "cited": "Section 6(ii)",
+  "letter_date": "2026-01-29",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Hiteshbhai Parmar",
+   "P/344107/89",
+   "CLM75014649"
+  ]
+ },
+ {
+  "id": "blind2-032",
+  "kind": "wrong_clause",
+  "reason": "The yearly payment had not been made even forty days after it fell due, and the patient was hospitalised when no insurance was in force.",
+  "true_clause": "Section 7(iii)",
+  "cited": "Section 3(i)",
+  "letter_date": "2026-04-08",
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/233946/23",
+   "CLM99476535"
+  ]
+ },
+ {
+  "id": "blind2-033",
+  "kind": "cited",
+  "reason": "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+  "true_clause": "Section 3(iv)",
+  "cited": "Section 3(iv)",
+  "letter_date": null,
+  "docs": [
+   "the original discharge summary",
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/692949/50",
+   "CLM88549458"
+  ]
+ },
+ {
+  "id": "blind2-034",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-06-02",
+  "docs": [
+   "the pharmacy bills with the matching prescriptions",
+   "a self-attested copy of the Aadhaar card"
+  ],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/223364/83",
+   "CLM95000966"
+  ]
+ },
+ {
+  "id": "blind2-035",
+  "kind": "cited",
+  "reason": "Urine screen on arrival was positive for cannabis and the physician has put down the seizure to it.",
+  "true_clause": "4.2.6",
+  "cited": "4.2.6",
+  "letter_date": "2025-08-01",
+  "docs": [
+   "the PAN card of the proposer",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Imtiaz Ahmad Bhat",
+   "P/690229/93",
+   "CLM66941514"
+  ]
+ },
+ {
+  "id": "blind2-036",
+  "kind": "not_in_policy",
+  "reason": "Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.",
+  "true_clause": "Section 2(v)",
+  "cited": "Section 6(iii)",
+  "letter_date": "2026-04-27",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/456566/72",
+   "CLM26525630"
+  ]
+ },
+ {
+  "id": "blind2-037",
+  "kind": "wrong_clause",
+  "reason": "The elderly lady was kept in the facility for four weeks only since nobody at home could bathe and feed her.",
+  "true_clause": "Section 3(iv)",
+  "cited": "Section 2(v)",
+  "letter_date": "2025-05-23",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Farzana Qureshi",
+   "P/496858/46",
+   "CLM24001662"
+  ]
+ },
+ {
+  "id": "blind2-038",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-08-05",
+  "docs": [
+   "a self-attested copy of the Aadhaar card",
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Mercy Kuriakose",
+   "P/106938/10",
+   "CLM48076005"
+  ]
+ },
+ {
+  "id": "blind2-039",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the original discharge summary",
+   "the pharmacy bills with the matching prescriptions"
+  ],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/372962/68",
+   "CLM26330409"
+  ]
+ },
+ {
+  "id": "blind2-040",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-01-08",
+  "docs": [
+   "the pharmacy bills with the matching prescriptions",
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/809785/19",
+   "CLM86104355"
+  ]
+ },
+ {
+  "id": "blind2-041",
+  "kind": "wrong_clause",
+  "reason": "The discharge card records that the patient has been taking tablets for high blood pressure for nine years, while the insurance was first bought only fourteen months ago.",
+  "true_clause": "4.1.1",
+  "cited": "4.2.6",
+  "letter_date": "2025-08-15",
+  "docs": [],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/704543/88",
+   "CLM14341439"
+  ]
+ },
+ {
+  "id": "blind2-042",
+  "kind": "cited",
+  "reason": "Cost of the cervical cancer jab given to your daughter is not reimbursable.",
+  "true_clause": "Section 4(vi)",
+  "cited": "Section 4(vi)",
+  "letter_date": "2025-09-29",
+  "docs": [
+   "a self-attested copy of the Aadhaar card"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/867067/88",
+   "CLM41995435"
+  ]
+ },
+ {
+  "id": "blind2-043",
+  "kind": "none",
+  "reason": "Your daughter got married last winter, so she can no longer be treated as one of the lives covered in her father's floater.",
+  "true_clause": "2.3.1",
+  "cited": null,
+  "letter_date": "2026-01-05",
+  "docs": [
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/363955/46",
+   "CLM40979962"
+  ]
+ },
+ {
+  "id": "blind2-044",
+  "kind": "not_in_policy",
+  "reason": "As per the paediatric surgeon the club foot is not due to any injury but is there from the beginning of life only.",
+  "true_clause": "Section 4(ii)",
+  "cited": "Section 6(iii)",
+  "letter_date": "2026-05-12",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/467892/55",
+   "CLM89614498"
+  ]
+ },
+ {
+  "id": "blind2-045",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-02-21",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/340867/28",
+   "CLM83161213"
+  ]
+ },
+ {
+  "id": "blind2-046",
+  "kind": "cited",
+  "reason": "The bill of Rs 74,000 is for the delivery of a baby boy by operation, and this plan does not pay for that.",
+  "true_clause": "4.2.2",
+  "cited": "4.2.2",
+  "letter_date": "2026-01-18",
+  "docs": [
+   "the numbered cash receipts for all payments",
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Hiteshbhai Parmar",
+   "P/642968/44",
+   "CLM18534625"
+  ]
+ },
+ {
+  "id": "blind2-047",
+  "kind": "cited",
+  "reason": "The casualty register notes a strong smell of liquor and slurred speech at the time he was brought in after falling from the staircase.",
+  "true_clause": "4.2.6",
+  "cited": "4.2.6",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/763918/44",
+   "CLM48354504"
+  ]
+ },
+ {
+  "id": "blind2-048",
+  "kind": "none",
+  "reason": "As per FIR copy the fracture was sustained by the insured when he attacked his neighbour with an iron rod and was pushed back.",
+  "true_clause": "4.3.4",
+  "cited": null,
+  "letter_date": "2026-03-04",
+  "docs": [
+   "the claim form signed on every page",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Imtiaz Ahmad Bhat",
+   "P/949239/97",
+   "CLM57232218"
+  ]
+ },
+ {
+  "id": "blind2-049",
+  "kind": "wrong_clause",
+  "reason": "The hospital charged Rs 92,000 for replacing the clouded lens in the left eye, and the part over our fixed ceiling for this operation has to be met by you.",
+  "true_clause": "3.2.5",
+  "cited": "4.1.1",
+  "letter_date": "2025-09-01",
+  "docs": [
+   "the original discharge summary"
+  ],
+  "private": [
+   "Savitri Hembram",
+   "P/374499/68",
+   "CLM74801512"
+  ]
+ },
+ {
+  "id": "blind2-050",
+  "kind": "wrong_clause",
+  "reason": "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+  "true_clause": "Section 5(i)",
+  "cited": "Section 6(ii)",
+  "letter_date": "2025-07-20",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/463490/67",
+   "CLM92904373"
+  ]
+ },
+ {
+  "id": "blind2-051",
+  "kind": "none",
+  "reason": "Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+  "true_clause": "5.1.2",
+  "cited": null,
+  "letter_date": "2025-08-16",
+  "docs": [],
+  "private": [
+   "Raghunath Deshpande",
+   "P/943205/81",
+   "CLM22928757"
+  ]
+ },
+ {
+  "id": "blind2-052",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-08-17",
+  "docs": [],
+  "private": [
+   "Raghunath Deshpande",
+   "P/498624/52",
+   "CLM48079095"
+  ]
+ },
+ {
+  "id": "blind2-053",
+  "kind": "cited",
+  "reason": "The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+  "true_clause": "4.3.1",
+  "cited": "4.3.1",
+  "letter_date": "2026-07-30",
+  "docs": [],
+  "private": [
+   "Mercy Kuriakose",
+   "P/521303/58",
+   "CLM84168160"
+  ]
+ },
+ {
+  "id": "blind2-054",
+  "kind": "none",
+  "reason": "The dengue fever was detected on the twelfth day after the cover was issued for the first time.",
+  "true_clause": "Section 3(i)",
+  "cited": null,
+  "letter_date": "2025-01-09",
+  "docs": [
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/542275/83",
+   "CLM52219444"
+  ]
+ },
+ {
+  "id": "blind2-055",
+  "kind": "not_in_policy",
+  "reason": "During the nine days in the ward no active treatment was given and the patient was merely made to lie in bed and recover her strength.",
+  "true_clause": "Section 3(iv)",
+  "cited": "Section 6(iii)",
+  "letter_date": "2025-01-06",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/108955/56",
+   "CLM27248498"
+  ]
+ },
+ {
+  "id": "blind2-056",
+  "kind": "not_in_policy",
+  "reason": "Only Rs 12,300 was left in the floater after the two earlier hospital stays of your father, and the rest of the present bill cannot be paid.",
+  "true_clause": "6.1.4",
+  "cited": "4.1.2",
+  "letter_date": "2025-11-04",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/498162/43",
+   "CLM38565223"
+  ]
+ },
+ {
+  "id": "blind2-057",
+  "kind": "cited",
+  "reason": "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.",
+  "true_clause": "Section 5(iv)",
+  "cited": "Section 5(iv)",
+  "letter_date": "2025-06-18",
+  "docs": [
+   "a self-attested copy of the Aadhaar card",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/307913/58",
+   "CLM48252991"
+  ]
+ },
+ {
+  "id": "blind2-058",
+  "kind": "cited",
+  "reason": "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+  "true_clause": "Section 1(iii)",
+  "cited": "Section 1(iii)",
+  "letter_date": "2025-09-12",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/763202/92",
+   "CLM33072947"
+  ]
+ },
+ {
+  "id": "blind2-059",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-04-24",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/124882/46",
+   "CLM22554109"
+  ]
+ },
+ {
+  "id": "blind2-060",
+  "kind": "none",
+  "reason": "Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+  "true_clause": "Section 3(i)",
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "a self-attested copy of the Aadhaar card",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/144443/68",
+   "CLM49766298"
+  ]
+ },
+ {
+  "id": "blind2-061",
+  "kind": "none",
+  "reason": "The request for the scheduled thyroid removal reached our help desk on the very morning on which the patient checked in, which is too late for a non-emergency case.",
+  "true_clause": "5.2.3",
+  "cited": null,
+  "letter_date": "2025-06-14",
+  "docs": [
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Raghunath Deshpande",
+   "P/754261/35",
+   "CLM77138621"
+  ]
+ },
+ {
+  "id": "blind2-062",
+  "kind": "cited",
+  "reason": "On the day the stroke occurred last year's cover had already run out and the next year's amount had not been deposited.",
+  "true_clause": "Section 7(iii)",
+  "cited": "Section 7(iii)",
+  "letter_date": "2026-04-18",
+  "docs": [],
+  "private": [
+   "Thangam Muthuvel",
+   "P/399024/79",
+   "CLM79119804"
+  ]
+ },
+ {
+  "id": "blind2-063",
+  "kind": "wrong_clause",
+  "reason": "The cheque given for continuing the insurance was returned unpaid by the bank and no fresh payment had come till the patient was admitted.",
+  "true_clause": "Section 7(iii)",
+  "cited": "Section 6(v)",
+  "letter_date": "2026-07-20",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/757784/40",
+   "CLM14771867"
+  ]
+ },
+ {
+  "id": "blind2-064",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-06-07",
+  "docs": [
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/261053/90",
+   "CLM52218147"
+  ]
+ },
+ {
+  "id": "blind2-065",
+  "kind": "cited",
+  "reason": "The whole of the Rs 5,00,000 available to your family this year was already used up by your wife's cancer treatment in an earlier claim.",
+  "true_clause": "6.1.4",
+  "cited": "6.1.4",
+  "letter_date": "2025-04-21",
+  "docs": [
+   "the pharmacy bills with the matching prescriptions"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/781637/85",
+   "CLM84867051"
+  ]
+ },
+ {
+  "id": "blind2-066",
+  "kind": "cited",
+  "reason": "Kindly note that phaco operation is having a fixed cap in your plan and the extra Rs 31,000 now demanded for the imported lens is beyond it.",
+  "true_clause": "3.2.5",
+  "cited": "3.2.5",
+  "letter_date": "2025-03-24",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/607721/80",
+   "CLM29745220"
+  ]
+ },
+ {
+  "id": "blind2-067",
+  "kind": "not_in_policy",
+  "reason": "The kidney stone operation had been fixed three weeks in advance, yet our office came to know of it only when the patient was already on the table.",
+  "true_clause": "5.2.3",
+  "cited": "2.2.1",
+  "letter_date": "2026-02-12",
+  "docs": [],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/820102/51",
+   "CLM55447339"
+  ]
+ },
+ {
+  "id": "blind2-068",
+  "kind": "none",
+  "reason": "We have disallowed the skin ointment and the thyroid test bought in the weeks following the appendix operation, since they have nothing to do with the appendix.",
+  "true_clause": "3.1.2",
+  "cited": null,
+  "letter_date": "2025-03-12",
+  "docs": [],
+  "private": [
+   "Hiteshbhai Parmar",
+   "P/786493/25",
+   "CLM80368170"
+  ]
+ },
+ {
+  "id": "blind2-069",
+  "kind": "none",
+  "reason": "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+  "true_clause": "4.3.4",
+  "cited": null,
+  "letter_date": "2026-04-07",
+  "docs": [],
+  "private": [
+   "Raghunath Deshpande",
+   "P/725252/66",
+   "CLM51670459"
+  ]
+ },
+ {
+  "id": "blind2-070",
+  "kind": "cited",
+  "reason": "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+  "true_clause": "4.1.3",
+  "cited": "4.1.3",
+  "letter_date": "2025-10-04",
+  "docs": [],
+  "private": [
+   "Imtiaz Ahmad Bhat",
+   "P/238281/15",
+   "CLM72747389"
+  ]
+ },
+ {
+  "id": "blind2-071",
+  "kind": "not_in_policy",
+  "reason": "The family has refused to sign the consent which would let us look at the hospital's case file.",
+  "true_clause": "Section 5(iv)",
+  "cited": "Section 4(v)",
+  "letter_date": "2025-07-04",
+  "docs": [],
+  "private": [
+   "Thangam Muthuvel",
+   "P/252081/65",
+   "CLM97831322"
+  ]
+ },
+ {
+  "id": "blind2-072",
+  "kind": "cited",
+  "reason": "You opted for a deluxe suite at Rs 14,000 a day, and the amount over our daily ceiling is to be paid from your own pocket.",
+  "true_clause": "Section 2(ii)",
+  "cited": "Section 2(ii)",
+  "letter_date": "2025-09-02",
+  "docs": [
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/303078/24",
+   "CLM92786382"
+  ]
+ },
+ {
+  "id": "blind2-073",
+  "kind": "cited",
+  "reason": "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+  "true_clause": "Section 5(iv)",
+  "cited": "Section 5(iv)",
+  "letter_date": "2026-05-17",
+  "docs": [
+   "the registration certificate of the hospital",
+   "the pharmacy bills with the matching prescriptions"
+  ],
+  "private": [
+   "Savitri Hembram",
+   "P/227511/44",
+   "CLM14494293"
+  ]
+ },
+ {
+  "id": "blind2-074",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-02-18",
+  "docs": [
+   "the registration certificate of the hospital",
+   "the numbered cash receipts for all payments"
+  ],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/131410/60",
+   "CLM48231881"
+  ]
+ },
+ {
+  "id": "blind2-075",
+  "kind": "cited",
+  "reason": "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+  "true_clause": "5.2.3",
+  "cited": "5.2.3",
+  "letter_date": "2025-07-16",
+  "docs": [
+   "the claim form signed on every page",
+   "a cancelled cheque with the name of the account holder printed on it"
+  ],
+  "private": [
+   "Farzana Qureshi",
+   "P/710925/73",
+   "CLM14803027"
+  ]
+ },
+ {
+  "id": "blind2-076",
+  "kind": "wrong_clause",
+  "reason": "The drug infused on five occasions is yet to be approved anywhere for this type of tumour and was given under a research protocol.",
+  "true_clause": "Section 4(ix)",
+  "cited": "Section 1(iii)",
+  "letter_date": "2025-07-03",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/797085/92",
+   "CLM48479672"
+  ]
+ },
+ {
+  "id": "blind2-077",
+  "kind": "cited",
+  "reason": "The keyhole removal of the gall bladder full of calculi was carried out when the cover was only eleven months old.",
+  "true_clause": "4.1.3",
+  "cited": "4.1.3",
+  "letter_date": "2026-05-27",
+  "docs": [
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Savitri Hembram",
+   "P/882650/55",
+   "CLM52592790"
+  ]
+ },
+ {
+  "id": "blind2-078",
+  "kind": "wrong_clause",
+  "reason": "The claim of Rs 38,000 is for the blood and tissue matching of three relatives who had offered a kidney, and such tests are not payable.",
+  "true_clause": "Section 2(v)",
+  "cited": "Section 6(ii)",
+  "letter_date": "2025-11-11",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/896294/11",
+   "CLM87422763"
+  ]
+ },
+ {
+  "id": "blind2-079",
+  "kind": "none",
+  "reason": "On checking the tariff of nearby centres it is seen that the dialysis sessions were billed very much on the higher side, so the extra portion is declined.",
+  "true_clause": "5.1.2",
+  "cited": null,
+  "letter_date": "2025-09-29",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/504562/65",
+   "CLM54107818"
+  ]
+ },
+ {
+  "id": "blind2-080",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "a self-attested copy of the Aadhaar card"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/742320/25",
+   "CLM18079060"
+  ]
+ },
+ {
+  "id": "blind2-081",
+  "kind": "cited",
+  "reason": "The receipts are for flu and pneumonia shots taken at the clinic, and not for the treatment of any disease.",
+  "true_clause": "Section 4(vi)",
+  "cited": "Section 4(vi)",
+  "letter_date": "2026-02-25",
+  "docs": [],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/229807/63",
+   "CLM15017055"
+  ]
+ },
+ {
+  "id": "blind2-082",
+  "kind": "not_in_policy",
+  "reason": "Patient was admitted with labour pains at 38 weeks and the entire hospital stay was connected with the birth.",
+  "true_clause": "4.2.2",
+  "cited": "4.1.2",
+  "letter_date": "2026-08-07",
+  "docs": [
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/412658/11",
+   "CLM11913449"
+  ]
+ },
+ {
+  "id": "blind2-083",
+  "kind": "none",
+  "reason": "His heart blockage had shown up on an angiogram two years ahead of his taking this cover, and he has not yet been with us for three years.",
+  "true_clause": "4.1.1",
+  "cited": null,
+  "letter_date": "2025-03-22",
+  "docs": [],
+  "private": [
+   "Farzana Qureshi",
+   "P/952935/31",
+   "CLM84394337"
+  ]
+ },
+ {
+  "id": "blind2-084",
+  "kind": "not_in_policy",
+  "reason": "The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+  "true_clause": "Section 4(ix)",
+  "cited": "Section 4(v)",
+  "letter_date": "2025-06-08",
+  "docs": [],
+  "private": [
+   "Farzana Qureshi",
+   "P/122394/31",
+   "CLM90778496"
+  ]
+ },
+ {
+  "id": "blind2-085",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-06-28",
+  "docs": [
+   "the numbered cash receipts for all payments"
+  ],
+  "private": [
+   "Mercy Kuriakose",
+   "P/634770/61",
+   "CLM32078569"
+  ]
+ },
+ {
+  "id": "blind2-086",
+  "kind": "not_in_policy",
+  "reason": "Rs 19,200 was cut from the settlement because a cover priced for a smaller place was used at a Bengaluru hospital.",
+  "true_clause": "Section 6(v)",
+  "cited": "Section 2(iv)",
+  "letter_date": "2025-04-06",
+  "docs": [
+   "the claim form signed on every page",
+   "the pharmacy bills with the matching prescriptions"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/169038/48",
+   "CLM44345754"
+  ]
+ },
+ {
+  "id": "blind2-087",
+  "kind": "cited",
+  "reason": "We cannot reimburse the pair of digital ear devices fitted for the patient's poor hearing.",
+  "true_clause": "4.3.1",
+  "cited": "4.3.1",
+  "letter_date": null,
+  "docs": [
+   "the registration certificate of the hospital",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Lalrinpuii Sailo",
+   "P/412670/42",
+   "CLM31880671"
+  ]
+ },
+ {
+  "id": "blind2-088",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-01-12",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/487311/68",
+   "CLM68081477"
+  ]
+ },
+ {
+  "id": "blind2-089",
+  "kind": "wrong_clause",
+  "reason": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+  "true_clause": "4.3.4",
+  "cited": "2.1.3",
+  "letter_date": "2026-04-09",
+  "docs": [],
+  "private": [
+   "Savitri Hembram",
+   "P/808358/74",
+   "CLM57667710"
+  ]
+ },
+ {
+  "id": "blind2-090",
+  "kind": "cited",
+  "reason": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+  "true_clause": "2.1.3",
+  "cited": "2.1.3",
+  "letter_date": "2026-05-30",
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/317637/43",
+   "CLM14443207"
+  ]
+ },
+ {
+  "id": "blind2-091",
+  "kind": "not_in_policy",
+  "reason": "The child was operated for a split in the upper lip with which he was born.",
+  "true_clause": "Section 4(ii)",
+  "cited": "Section 4(v)",
+  "letter_date": "2025-04-07",
+  "docs": [],
+  "private": [
+   "Rinchen Dolma Bhutia",
+   "P/416510/90",
+   "CLM97690833"
+  ]
+ },
+ {
+  "id": "blind2-092",
+  "kind": "wrong_clause",
+  "reason": "She was wheeled in at nine in the morning and went home by six the same evening, and a saline drip for loose motions is not among the listed short procedures.",
+  "true_clause": "2.1.3",
+  "cited": "3.2.5",
+  "letter_date": "2025-02-11",
+  "docs": [
+   "a self-attested copy of the Aadhaar card"
+  ],
+  "private": [
+   "Thangam Muthuvel",
+   "P/993200/65",
+   "CLM93570397"
+  ]
+ },
+ {
+  "id": "blind2-093",
+  "kind": "cited",
+  "reason": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+  "true_clause": "Section 1(iii)",
+  "cited": "Section 1(iii)",
+  "letter_date": "2026-07-09",
+  "docs": [],
+  "private": [
+   "Venkata Ramana Pasupuleti",
+   "P/493812/15",
+   "CLM14117705"
+  ]
+ },
+ {
+  "id": "blind2-094",
+  "kind": "none",
+  "reason": "You pay the small-town rate of premium but the bypass was performed in Mumbai, so one fifth of the bill stays with you.",
+  "true_clause": "Section 6(v)",
+  "cited": null,
+  "letter_date": "2025-11-25",
+  "docs": [
+   "the original discharge summary",
+   "the registration certificate of the hospital"
+  ],
+  "private": [
+   "Mercy Kuriakose",
+   "P/837005/38",
+   "CLM58894663"
+  ]
+ },
+ {
+  "id": "blind2-095",
+  "kind": "cited",
+  "reason": "As the policy is issued on a Nashik address at lower tariff and the patient got operated in Delhi, the sum of Rs 36,000 has been held back as your share.",
+  "true_clause": "Section 6(v)",
+  "cited": "Section 6(v)",
+  "letter_date": "2025-12-17",
+  "docs": [
+   "the pharmacy bills with the matching prescriptions"
+  ],
+  "private": [
+   "Hiteshbhai Parmar",
+   "P/825566/37",
+   "CLM85770042"
+  ]
+ },
+ {
+  "id": "blind2-096",
+  "kind": "none",
+  "reason": "The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+  "true_clause": "Section 2(ii)",
+  "cited": null,
+  "letter_date": "2025-10-25",
+  "docs": [
+   "the claim form signed on every page"
+  ],
+  "private": [
+   "Gurpreet Singh Dhaliwal",
+   "P/255201/73",
+   "CLM73417636"
+  ]
+ },
+ {
+  "id": "blind2-097",
+  "kind": "none",
+  "reason": "Surgery was undertaken to separate two fingers of the girl which have been joined from the day of her delivery.",
+  "true_clause": "Section 4(ii)",
+  "cited": null,
+  "letter_date": "2025-12-17",
+  "docs": [
+   "the PAN card of the proposer"
+  ],
+  "private": [
+   "Mercy Kuriakose",
+   "P/820520/79",
+   "CLM54145270"
+  ]
+ },
+ {
+  "id": "blind2-098",
+  "kind": "not_in_policy",
+  "reason": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+  "true_clause": "Section 2(v)",
+  "cited": "Section 4(v)",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Thangam Muthuvel",
+   "P/211439/25",
+   "CLM44257482"
+  ]
+ },
+ {
+  "id": "blind2-099",
+  "kind": "cited",
+  "reason": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+  "true_clause": "Section 6(ii)",
+  "cited": "Section 6(ii)",
+  "letter_date": "2026-05-11",
+  "docs": [],
+  "private": [
+   "Anirban Chattopadhyay",
+   "P/533814/24",
+   "CLM30404484"
+  ]
+ },
+ {
+  "id": "blind2-100",
+  "kind": "none",
+  "reason": "Liver damage of the patient is attributed by the treating doctor to heavy daily drinking over the last twelve years.",
+  "true_clause": "4.2.6",
+  "cited": null,
+  "letter_date": "2026-06-04",
+  "docs": [],
+  "private": [
+   "Thangam Muthuvel",
+   "P/146059/15",
+   "CLM99628146"
+  ]
+ }
+]

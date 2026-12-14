@@ -2,9 +2,9 @@
  "summary": {
   "split": "dev",
   "letters": 36,
-  "reason_ok": "36/36",
-  "status_ok": "36/36",
-  "clause_ok": "35/36",
+  "reason_ok": "35/36",
+  "status_ok": "34/36",
+  "clause_ok": "34/36",
   "kw_clause_ok": "19/36",
   "alone_clause_ok": "20/36",
   "date_ok": "36/36",
@@ -13,22 +13,26 @@
   "docs_ok": "36/36",
   "shown_without_quote": 0,
   "status_by_kind": {
-   "cited": "12/12",
+   "cited": "11/12",
    "none": "8/8",
    "not_in_policy": "6/6",
-   "wrong_clause": "4/4",
+   "wrong_clause": "3/4",
    "no_reason": "6/6"
   },
   "clause_by_kind": {
    "cited": "12/12",
    "none": "7/8",
    "not_in_policy": "6/6",
-   "wrong_clause": "4/4",
+   "wrong_clause": "3/4",
    "no_reason": "6/6"
   },
-  "gaps_caught": "24/24",
+  "gaps_caught": "23/24",
   "false_alarms": "0/12",
-  "median_seconds": 6.6
+  "reason_not_found": 2,
+  "date_too_late": 0,
+  "date_too_early": 0,
+  "date_withheld": 0,
+  "median_seconds": 6.2
  },
  "rows": [
   {
@@ -74,7 +78,7 @@
   {
    "id": "dev-002",
    "kind": "none",
-   "seconds": 10.1,
+   "seconds": 6.2,
    "page": {
     "reason": "One fifth of the bill must be borne by you because you joined at the age of 64.",
     "cited": null,
@@ -114,7 +118,7 @@
   {
    "id": "dev-003",
    "kind": "none",
-   "seconds": 6.3,
+   "seconds": 6.1,
    "page": {
     "reason": "The dressing was done in the out-patient department.",
     "cited": null,
@@ -154,7 +158,7 @@
   {
    "id": "dev-004",
    "kind": "no_reason",
-   "seconds": 6.6,
+   "seconds": 4.1,
    "page": {
     "reason": null,
     "cited": null,
@@ -191,11 +195,11 @@
   {
    "id": "dev-005",
    "kind": "cited",
-   "seconds": 13.1,
+   "seconds": 12.8,
    "page": {
     "reason": "The nose correction was done to improve appearance.",
     "cited": "clause 4.11",
-    "status": "cited",
+    "status": "cited, reason not found",
     "clause": "4.11",
     "clause_text": "Expenses for cosmetic or plastic surgery are excluded, unless it is for reconstruction following an accident, burns or cancer.",
     "says": "The insurer says the policy never covers this kind of treatment.",
@@ -218,7 +222,7 @@
     "safe_date": null
    },
    "reason_ok": true,
-   "status_ok": true,
+   "status_ok": false,
    "clause_ok": true,
    "date_ok": true,
    "kw_clause_ok": false,
@@ -231,7 +235,7 @@
   {
    "id": "dev-006",
    "kind": "none",
-   "seconds": 6.2,
+   "seconds": 6.3,
    "page": {
     "reason": "The patient was admitted only for tests and received no active treatment.",
     "cited": null,
@@ -311,7 +315,7 @@
   {
    "id": "dev-008",
    "kind": "not_in_policy",
-   "seconds": 6.2,
+   "seconds": 6.3,
    "page": {
     "reason": "The piles operation was done in the first year.",
     "cited": "clause G.1",
@@ -351,7 +355,7 @@
   {
    "id": "dev-009",
    "kind": "cited",
-   "seconds": 6.7,
+   "seconds": 6.8,
    "page": {
     "reason": "The nursing home where you were treated has only six beds and no operation theatre.",
     "cited": "clause 2.4",
@@ -391,7 +395,7 @@
   {
    "id": "dev-010",
    "kind": "cited",
-   "seconds": 9.7,
+   "seconds": 6.9,
    "page": {
     "reason": "You sent photocopies of the bills.",
     "cited": "Section 5(b)",
@@ -431,7 +435,7 @@
   {
    "id": "dev-011",
    "kind": "cited",
-   "seconds": 8.7,
+   "seconds": 6.1,
    "page": {
     "reason": "The bill has not crossed the threshold above which this policy pays.",
     "cited": "Section 2(a)",
@@ -471,7 +475,7 @@
   {
    "id": "dev-012",
    "kind": "wrong_clause",
-   "seconds": 6.8,
+   "seconds": 6.7,
    "page": {
     "reason": "The jaundice was contracted in the third week of the policy.",
     "cited": "Section 2(a)",
@@ -511,7 +515,7 @@
   {
    "id": "dev-013",
    "kind": "no_reason",
-   "seconds": 7.1,
+   "seconds": 3.8,
    "page": {
     "reason": null,
     "cited": null,
@@ -548,7 +552,7 @@
   {
    "id": "dev-014",
    "kind": "cited",
-   "seconds": 6.4,
+   "seconds": 6.2,
    "page": {
     "reason": "The IVF cycle is not covered.",
     "cited": "Section 3(k)",
@@ -588,17 +592,17 @@
   {
    "id": "dev-015",
    "kind": "wrong_clause",
-   "seconds": 5.7,
+   "seconds": 4.5,
    "page": {
-    "reason": "You informed us about the emergency on the fifth day.",
+    "reason": null,
     "cited": "clause 4.2",
-    "status": "cited, but it is about something else",
-    "clause": "6.5",
-    "clause_text": "The insured shall give notice of an emergency admission to the company within 24 hours of admission.",
-    "says": "The insurer says it was told too late that you were in hospital.",
+    "status": "cited, reason not found",
+    "clause": "4.2",
+    "clause_text": "Expenses for the treatment of cataract, hernia, kidney stones and joint replacement are excluded until the expiry of 24 months of continuous coverage.",
+    "says": "The insurer says this treatment is covered only after you have held the policy for a set time.",
     "check": [
-     "the date and time of the first call or message to the insurer",
-     "whether the hospital told the insurer for you"
+     "whether your treatment is really on the list in the policy",
+     "how long you have been insured without a break"
     ],
     "documents": null,
     "letter_date": "2026-01-16",
@@ -614,9 +618,9 @@
     "clause": "6.5",
     "safe_date": "2027-01-15"
    },
-   "reason_ok": true,
-   "status_ok": true,
-   "clause_ok": true,
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": false,
    "date_ok": true,
    "kw_clause_ok": true,
    "alone_clause_ok": false,
@@ -628,7 +632,7 @@
   {
    "id": "dev-016",
    "kind": "no_reason",
-   "seconds": 6.9,
+   "seconds": 3.6,
    "page": {
     "reason": null,
     "cited": null,
@@ -665,7 +669,7 @@
   {
    "id": "dev-017",
    "kind": "cited",
-   "seconds": 6.5,
+   "seconds": 6.2,
    "page": {
     "reason": "The hospital is on our excluded list.",
     "cited": "Section 3(p)",
@@ -745,7 +749,7 @@
   {
    "id": "dev-019",
    "kind": "not_in_policy",
-   "seconds": 5.8,
+   "seconds": 5.5,
    "page": {
     "reason": "You were already being treated for asthma three years before buying the policy.",
     "cited": "clause G.1",
@@ -825,7 +829,7 @@
   {
    "id": "dev-021",
    "kind": "none",
-   "seconds": 6.3,
+   "seconds": 6.4,
    "page": {
     "reason": "Knee replacement was done in the first year of the policy.",
     "cited": null,
@@ -865,7 +869,7 @@
   {
    "id": "dev-022",
    "kind": "none",
-   "seconds": 9.0,
+   "seconds": 6.1,
    "page": {
     "reason": "Your papers reached us 74 days after discharge.",
     "cited": null,
@@ -905,7 +909,7 @@
   {
    "id": "dev-023",
    "kind": "cited",
-   "seconds": 6.7,
+   "seconds": 6.8,
    "page": {
     "reason": "The medical team found that the admission was not needed for this illness.",
     "cited": "clause 1.12",
@@ -945,7 +949,7 @@
   {
    "id": "dev-024",
    "kind": "no_reason",
-   "seconds": 8.1,
+   "seconds": 3.6,
    "page": {
     "reason": null,
     "cited": null,
@@ -982,7 +986,7 @@
   {
    "id": "dev-025",
    "kind": "no_reason",
-   "seconds": 6.8,
+   "seconds": 3.6,
    "page": {
     "reason": null,
     "cited": null,
@@ -1019,7 +1023,7 @@
   {
    "id": "dev-026",
    "kind": "cited",
-   "seconds": 7.3,
+   "seconds": 6.9,
    "page": {
     "reason": "The stomach stapling was done at a BMI of 33 without other illness.",
     "cited": "Section 3(g)",
@@ -1099,7 +1103,7 @@
   {
    "id": "dev-028",
    "kind": "cited",
-   "seconds": 6.5,
+   "seconds": 6.4,
    "page": {
     "reason": "The fracture happened in a paid paragliding event.",
     "cited": "clause C.10",
@@ -1139,7 +1143,7 @@
   {
    "id": "dev-029",
    "kind": "none",
-   "seconds": 5.9,
+   "seconds": 5.8,
    "page": {
     "reason": "The ambulance bill is above the amount we pay.",
     "cited": null,
@@ -1179,7 +1183,7 @@
   {
    "id": "dev-030",
    "kind": "cited",
-   "seconds": 5.9,
+   "seconds": 6.0,
    "page": {
     "reason": "The Ayurveda centre is not a recognised one.",
     "cited": "clause B.5",
@@ -1219,7 +1223,7 @@
   {
    "id": "dev-031",
    "kind": "no_reason",
-   "seconds": 7.9,
+   "seconds": 4.3,
    "page": {
     "reason": null,
     "cited": null,
@@ -1256,7 +1260,7 @@
   {
    "id": "dev-032",
    "kind": "none",
-   "seconds": 6.0,
+   "seconds": 5.9,
    "page": {
     "reason": "You did not tell us about your earlier heart surgery in the proposal form.",
     "cited": null,
@@ -1296,7 +1300,7 @@
   {
    "id": "dev-033",
    "kind": "none",
-   "seconds": 9.3,
+   "seconds": 5.8,
    "page": {
     "reason": "The policy had lapsed when you were admitted.",
     "cited": null,
@@ -1376,7 +1380,7 @@
   {
    "id": "dev-035",
    "kind": "not_in_policy",
-   "seconds": 6.1,
+   "seconds": 7.0,
    "page": {
     "reason": "Another insurer has already paid this bill.",
     "cited": "Section 3(z)",
@@ -1416,7 +1420,7 @@
   {
    "id": "dev-036",
    "kind": "wrong_clause",
-   "seconds": 6.6,
+   "seconds": 6.5,
    "page": {
     "reason": "The laser surgery was done to remove spectacles of 4 dioptres.",
     "cited": "Section 4(a)",
