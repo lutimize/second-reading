@@ -1,4 +1,4 @@
-# Second blind test, written down before the run (15 December 2026)
+# Second blind test, written down before the run (14 December 2026)
 
 **Why a second test.** The first run on 100 unseen letters (`results/test.json`) missed three of its four targets. 21 letters got a deadline counted from a treatment date instead of the letter date (always too early, never too late), 14 of 15 letters without a reason were shown a general sentence as the reason, and several quotes carried a label in front. The code was changed with those letters in view, so they can no longer measure it.
 
