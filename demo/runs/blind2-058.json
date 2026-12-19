@@ -1,0 +1,292 @@
+{
+ "id": "blind2-058",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Savitri Hembram"
+ ],
+ "page": {
+  "reason": "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+  "cited": "Section 1(iii)",
+  "status": "cited",
+  "clause": "Section 1(iii)",
+  "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-09-12",
+  "safe_date": "2026-09-11"
+ },
+ "masked": {
+  "[PERSON 1]": "Savitri Hembram",
+  "[CLAIM 1]": "CLM33072947",
+  "[POLICY 1]": "P/763202/92"
+ },
+ "calls": [
+  {
+   "key": "70b74b1833c5f677e5144a9d21fd71738b3ec7be72efd6e0376c34726c39a799",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\nL2: (Third Party Administrator, for and on behalf of the insurer)\nL3: Our Ref.: [CLAIM 1]\nL4: Letter Dt.: 12/09/2025\nL5: Kind Attn.: [PERSON 1]\nL6: Sub.: Claim lodged under [POLICY 1]\nL7: Respected Sir/Madam,\nL8: This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/2025.\nL9: We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\nL10: The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.\nL11: We invite your attention to Section 1(iii), which governs the matter.\nL12: The insurer has accordingly expressed its inability to pay the claim.\nL13: Please note that we are only a facilitator and the final decision on any claim rests with the insurer.\nL14: Thanking you,\nL15: For Sahayak Health Services (TPA) Pvt Ltd\nL16: Claims Executive\n\nDATES\nD1: 12/09/2025   in: \"Letter Dt.: 12/09/2025\"\nD2: 09/09/2025   in: \"This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/202\"\nD3: 29/07/2025   in: \"This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/202\"\nD4: 01/08/2025   in: \"This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/202\"\n\nCLAUSE NUMBERS\nC1: Section 1(iii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment by an unqualified bone-setter (plaster application) was refused.",
+    "reason": "L10",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "5a8f26eca71b1d173c505a143a8267cccf464dd49a66de8ce7182ac522432b9c",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "10a7bacab9cbea955903f31a220d54becf2c2b5196d425b6a43809ccfd732d50",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Treatment by an unqualified medical practitioner (non-registered doctor)",
+    "clause": "Section 1(iii)"
+   }
+  }
+ ],
+ "seconds": 10.7,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED"
+   ],
+   [
+    "L2",
+    "(Third Party Administrator, for and on behalf of the insurer)",
+    "(Third Party Administrator, for and on behalf of the insurer)"
+   ],
+   [
+    "L3",
+    "Our Ref.: CLM33072947",
+    "Our Ref.: [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Letter Dt.: 12/09/2025",
+    "Letter Dt.: 12/09/2025"
+   ],
+   [
+    "L5",
+    "Kind Attn.: Savitri Hembram",
+    "Kind Attn.: [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Sub.: Claim lodged under P/763202/92",
+    "Sub.: Claim lodged under [POLICY 1]"
+   ],
+   [
+    "L7",
+    "Respected Sir/Madam,",
+    "Respected Sir/Madam,"
+   ],
+   [
+    "L8",
+    "This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/2025.",
+    "This has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/2025."
+   ],
+   [
+    "L9",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under."
+   ],
+   [
+    "L10",
+    "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+    "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors."
+   ],
+   [
+    "L11",
+    "We invite your attention to Section 1(iii), which governs the matter.",
+    "We invite your attention to Section 1(iii), which governs the matter."
+   ],
+   [
+    "L12",
+    "The insurer has accordingly expressed its inability to pay the claim.",
+    "The insurer has accordingly expressed its inability to pay the claim."
+   ],
+   [
+    "L13",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer.",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer."
+   ],
+   [
+    "L14",
+    "Thanking you,",
+    "Thanking you,"
+   ],
+   [
+    "L15",
+    "For Sahayak Health Services (TPA) Pvt Ltd",
+    "For Sahayak Health Services (TPA) Pvt Ltd"
+   ],
+   [
+    "L16",
+    "Claims Executive",
+    "Claims Executive"
+   ]
+  ],
+  "dates": {
+   "D1": "12/09/2025",
+   "D2": "09/09/2025",
+   "D3": "29/07/2025",
+   "D4": "01/08/2025"
+  },
+  "cites": {
+   "C1": "Section 1(iii)"
+  },
+  "masked_text": "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\n(Third Party Administrator, for and on behalf of the insurer)\n\nOur Ref.: [CLAIM 1]\nLetter Dt.: 12/09/2025\n\nKind Attn.: [PERSON 1]\n\nSub.: Claim lodged under [POLICY 1]\n\nRespected Sir/Madam,\n\nThis has reference to the documents received at our office on 09/09/2025 in connection with the hospitalisation from 29/07/2025 to 01/08/2025. We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\n\nThe bone setter who put the plaster has no recognised degree and is not on any roll of doctors.\nWe invite your attention to Section 1(iii), which governs the matter.\n\nThe insurer has accordingly expressed its inability to pay the claim.\n\n\n\nPlease note that we are only a facilitator and the final decision on any claim rests with the insurer.\n\nThanking you,\nFor Sahayak Health Services (TPA) Pvt Ltd\nClaims Executive",
+  "hidden": 3,
+  "marks": {
+   "reason": "L10",
+   "cited": "L11",
+   "letter_date": "D1"
+  },
+  "cited_clause": "Section 1(iii)"
+ }
+}

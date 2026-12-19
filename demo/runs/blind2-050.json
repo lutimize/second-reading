@@ -1,0 +1,289 @@
+{
+ "id": "blind2-050",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Rinchen Dolma Bhutia"
+ ],
+ "page": {
+  "reason": "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+  "cited": "Section 6(ii)",
+  "status": "cited, but it is about something else",
+  "clause": "Section 5(i)",
+  "clause_text": "All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-07-20",
+  "safe_date": "2026-07-19"
+ },
+ "masked": {
+  "[PERSON 1]": "Rinchen Dolma Bhutia",
+  "[CLAIM 1]": "CLM92904373",
+  "[POLICY 1]": "P/463490/67"
+ },
+ "calls": [
+  {
+   "key": "2a52321cd8552bdbf9fcd6d968f40b29bc5d6d2deb41c8febdbc3fb0c1fbec8b",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: REGRET LETTER\nL2: Claim: [CLAIM 1]                                   Date: 20.07.2025\nL3: Policy: [POLICY 1]\nL4: Dear [PERSON 1],\nL5: Your request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below.\nL6: Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.\nL7: Hence claim is repudiated as per Section 6(ii).\nL8: Assuring you of our best services at all times.\nL9: Claims Processing Centre\nL10: ____________________________________________\nL11: Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search\nL12: Insurance is the subject matter of solicitation.\nL13: For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.\nL14: BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS.\nL15: IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums.\nL16: Public receiving such phone calls are requested to lodge a police complaint.\n\nDATES\nD1: 20.07.2025   in: \"Claim: [CLAIM 1]                                   Date: 20.07.2025\"\nD2: 17.06.2025   in: \"Your request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below.\"\nD3: 22.06.2025   in: \"Your request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below.\"\n\nCLAUSE NUMBERS\nC1: Section 6(ii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Late submission of bills after hospital discharge",
+    "reason": "L6",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "8e310298f70c3d8fe0234915137d093f379e5a6d438d70c4cfc5d33c7acbb5b0",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "papers_fault"
+   }
+  },
+  {
+   "key": "d208c952e8fd84012c4936698c7c7665e16430f8dfb168949956f51fb3d353e8",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nBills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Late submission of claim documents beyond the 21-day deadline (without valid cause)",
+    "clause": "Section 5(i)"
+   }
+  }
+ ],
+ "seconds": 10.0,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "REGRET LETTER",
+    "REGRET LETTER"
+   ],
+   [
+    "L2",
+    "Claim: CLM92904373                                   Date: 20.07.2025",
+    "Claim: [CLAIM 1]                                   Date: 20.07.2025"
+   ],
+   [
+    "L3",
+    "Policy: P/463490/67",
+    "Policy: [POLICY 1]"
+   ],
+   [
+    "L4",
+    "Dear Rinchen Dolma Bhutia,",
+    "Dear [PERSON 1],"
+   ],
+   [
+    "L5",
+    "Your request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below.",
+    "Your request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below."
+   ],
+   [
+    "L6",
+    "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+    "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late."
+   ],
+   [
+    "L7",
+    "Hence claim is repudiated as per Section 6(ii).",
+    "Hence claim is repudiated as per Section 6(ii)."
+   ],
+   [
+    "L8",
+    "Assuring you of our best services at all times.",
+    "Assuring you of our best services at all times."
+   ],
+   [
+    "L9",
+    "Claims Processing Centre",
+    "Claims Processing Centre"
+   ],
+   [
+    "L10",
+    "____________________________________________",
+    "____________________________________________"
+   ],
+   [
+    "L11",
+    "Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search",
+    "Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search"
+   ],
+   [
+    "L12",
+    "Insurance is the subject matter of solicitation.",
+    "Insurance is the subject matter of solicitation."
+   ],
+   [
+    "L13",
+    "For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.",
+    "For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale."
+   ],
+   [
+    "L14",
+    "BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS.",
+    "BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS."
+   ],
+   [
+    "L15",
+    "IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums.",
+    "IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums."
+   ],
+   [
+    "L16",
+    "Public receiving such phone calls are requested to lodge a police complaint.",
+    "Public receiving such phone calls are requested to lodge a police complaint."
+   ]
+  ],
+  "dates": {
+   "D1": "20.07.2025",
+   "D2": "17.06.2025",
+   "D3": "22.06.2025"
+  },
+  "cites": {
+   "C1": "Section 6(ii)"
+  },
+  "masked_text": "REGRET LETTER\n\nClaim: [CLAIM 1]                                   Date: 20.07.2025\nPolicy: [POLICY 1]\n\nDear [PERSON 1],\n\nYour request for payment of the hospital expenses incurred from 17.06.2025 to 22.06.2025 has been declined for the reason stated below.\n\nBills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.\n\nHence claim is repudiated as per Section 6(ii).\n\n\n\nAssuring you of our best services at all times.\n\nClaims Processing Centre\n\n____________________________________________\nToll-free helpline open on all days | Download our mobile app for e-cards and network hospital search\nInsurance is the subject matter of solicitation. For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.\nBEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS. IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums. Public receiving such phone calls are requested to lodge a police complaint.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L6",
+   "cited": "L7",
+   "letter_date": "D1"
+  },
+  "cited_clause": "Section 6(ii)"
+ }
+}

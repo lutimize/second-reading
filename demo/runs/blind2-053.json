@@ -1,0 +1,285 @@
+{
+ "id": "blind2-053",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Mercy Kuriakose"
+ ],
+ "page": {
+  "reason": "The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+  "cited": "clause 4.3.1",
+  "status": "cited",
+  "clause": "4.3.1",
+  "clause_text": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-07-30",
+  "safe_date": "2027-07-29"
+ },
+ "masked": {
+  "[PERSON 1]": "Mercy Kuriakose",
+  "[CLAIM 1]": "CLM84168160",
+  "[POLICY 1]": "P/521303/58"
+ },
+ "calls": [
+  {
+   "key": "5b78e82ea99c3fed53604fe12a3f42227bf1787e4815cee3ae26064c90175b71",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: CLAIM DECISION SHEET\nL2: ==================================================\nL3: Claim No.             : [CLAIM 1]\nL4: Policy                : [POLICY 1]\nL5: Insured               : [PERSON 1]\nL6: Date of admission     : 9 June 2026\nL7: Date of discharge     : 11 June 2026\nL8: Claim registered on   : 14 June 2026\nL9: Decision              : NOT ADMITTED\nL10: Decision issued on    : 30 July 2026\nL11: --------------------------------------------------\nL12: Remarks               : The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.\nL13: Policy terms          : Please read clause 4.3.1 of the policy wording, under which the claim is not payable.\nL14: Papers                :\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 9 June 2026   in: \"Date of admission     : 9 June 2026\"\nD2: 11 June 2026   in: \"Date of discharge     : 11 June 2026\"\nD3: 14 June 2026   in: \"Claim registered on   : 14 June 2026\"\nD4: 30 July 2026   in: \"Decision issued on    : 30 July 2026\"\n\nCLAUSE NUMBERS\nC1: clause 4.3.1",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Medical supplies (walker and folding commode chair) were not covered as non-essential items in the claim.",
+    "reason": "L12",
+    "clause": "C1",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "64ab7d89ba326a8031709c76ded9ef484e18a88ddbedfe0f0471d1bc59c3b8d3",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Remarks               : The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "papers_fault"
+   }
+  },
+  {
+   "key": "ded481562a43207ab85e2b08fbf7a0bdd55a1cc9cfb17e1922d7f0ecef888563",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nThe walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Exclusion of personal use medical equipment",
+    "clause": "4.3.1"
+   }
+  }
+ ],
+ "seconds": 9.2,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "CLAIM DECISION SHEET",
+    "CLAIM DECISION SHEET"
+   ],
+   [
+    "L2",
+    "==================================================",
+    "=================================================="
+   ],
+   [
+    "L3",
+    "Claim No.             : CLM84168160",
+    "Claim No.             : [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Policy                : P/521303/58",
+    "Policy                : [POLICY 1]"
+   ],
+   [
+    "L5",
+    "Insured               : Mercy Kuriakose",
+    "Insured               : [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Date of admission     : 9 June 2026",
+    "Date of admission     : 9 June 2026"
+   ],
+   [
+    "L7",
+    "Date of discharge     : 11 June 2026",
+    "Date of discharge     : 11 June 2026"
+   ],
+   [
+    "L8",
+    "Claim registered on   : 14 June 2026",
+    "Claim registered on   : 14 June 2026"
+   ],
+   [
+    "L9",
+    "Decision              : NOT ADMITTED",
+    "Decision              : NOT ADMITTED"
+   ],
+   [
+    "L10",
+    "Decision issued on    : 30 July 2026",
+    "Decision issued on    : 30 July 2026"
+   ],
+   [
+    "L11",
+    "--------------------------------------------------",
+    "--------------------------------------------------"
+   ],
+   [
+    "L12",
+    "Remarks               : The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+    "Remarks               : The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill."
+   ],
+   [
+    "L13",
+    "Policy terms          : Please read clause 4.3.1 of the policy wording, under which the claim is not payable.",
+    "Policy terms          : Please read clause 4.3.1 of the policy wording, under which the claim is not payable."
+   ],
+   [
+    "L14",
+    "Papers                :",
+    "Papers                :"
+   ],
+   [
+    "L15",
+    "This is a computer generated sheet and does not need a signature.",
+    "This is a computer generated sheet and does not need a signature."
+   ]
+  ],
+  "dates": {
+   "D1": "9 June 2026",
+   "D2": "11 June 2026",
+   "D3": "14 June 2026",
+   "D4": "30 July 2026"
+  },
+  "cites": {
+   "C1": "clause 4.3.1"
+  },
+  "masked_text": "CLAIM DECISION SHEET\n==================================================\nClaim No.             : [CLAIM 1]\nPolicy                : [POLICY 1]\nInsured               : [PERSON 1]\nDate of admission     : 9 June 2026\nDate of discharge     : 11 June 2026\nClaim registered on   : 14 June 2026\nDecision              : NOT ADMITTED\nDecision issued on    : 30 July 2026\n--------------------------------------------------\nRemarks               : The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.\nPolicy terms          : Please read clause 4.3.1 of the policy wording, under which the claim is not payable.\nPapers                : \n==================================================\nThis is a computer generated sheet and does not need a signature.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L12",
+   "cited": "L13",
+   "letter_date": "D4"
+  },
+  "cited_clause": "4.3.1"
+ }
+}

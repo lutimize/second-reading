@@ -1,0 +1,380 @@
+{
+ "id": "blind2-025",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Savitri Hembram"
+ ],
+ "page": {
+  "reason": null,
+  "cited": null,
+  "status": "no clause given",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-06-05",
+  "safe_date": "2026-06-04"
+ },
+ "masked": {
+  "[PERSON 1]": "Savitri Hembram",
+  "[CLAIM 1]": "CLM65269676",
+  "[POLICY 1]": "P/981606/42"
+ },
+ "calls": [
+  {
+   "key": "5c6d2bbd825cae4648ee479cb9e72c3210684452fe0a6ed2d072c11cfb9892d3",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: STATEMENT OF CLAIM ASSESSMENT\nL2: PARTICULARS            | REMARKS\nL3: -----------------------+-----------------------------------------\nL4: Name of insured        | [PERSON 1]\nL5: Policy                 | [POLICY 1]\nL6: Claim                  | [CLAIM 1]\nL7: Period of stay         | 20/03/2025 to 24/03/2025\nL8: Outcome                | Repudiated\nL9: Assessor's note        |\nL10: Terms applied          | The claim does not fall within the scope of the cover granted to you.\nL11: Further papers         |\nL12: Place: Regional Claims Hub\nL13: Dated: 05/06/2025\nL14: Authorised Signatory\n\nDATES\nD1: 20/03/2025   in: \"Period of stay         | 20/03/2025 to 24/03/2025\"\nD2: 24/03/2025   in: \"Period of stay         | 20/03/2025 to 24/03/2025\"\nD3: 05/06/2025   in: \"Dated: 05/06/2025\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Claim for a short hospital stay (3 days) was rejected due to lack of coverage for the specific treatment or service rendered.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "37d5c7eabb0f2487eba8b5cd2647d06dbb0948ffe58dbafb25d37dd9acf7aebf",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "STATEMENT OF CLAIM ASSESSMENT",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "88329f9c9211c7cb6ccbf65cec5ab878528607a81827aea537c638ffe409d619",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Name of insured        | [PERSON 1]",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "dc936346410b55db476c73e8a9cc72d826de2feeb6b353e500a96c343174c1e3",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Period of stay         | 20/03/2025 to 24/03/2025",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "stay"
+   }
+  },
+  {
+   "key": "de6bb7061bffcc55d604364e4ee1e2ab8fec18271d0cb8d1fa56de1d4501eb1d",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Terms applied          | The claim does not fall within the scope of the cover granted to you.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "da47af9ff9ef0a79923f7c89b25591d0dc15bac5e1f08483ad5cb456fe5ff20b",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: STATEMENT OF CLAIM ASSESSMENT\nL10: Terms applied          | The claim does not fall within the scope of the cover granted to you.\n\nDATES\nD1: 20/03/2025   in: \"Period of stay         | 20/03/2025 to 24/03/2025\"\nD2: 24/03/2025   in: \"Period of stay         | 20/03/2025 to 24/03/2025\"\nD3: 05/06/2025   in: \"Dated: 05/06/2025\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L10",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L10",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient’s hospital stay did not fall within the declared policy period.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 12.6,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "STATEMENT OF CLAIM ASSESSMENT",
+    "STATEMENT OF CLAIM ASSESSMENT"
+   ],
+   [
+    "L2",
+    "PARTICULARS            | REMARKS",
+    "PARTICULARS            | REMARKS"
+   ],
+   [
+    "L3",
+    "-----------------------+-----------------------------------------",
+    "-----------------------+-----------------------------------------"
+   ],
+   [
+    "L4",
+    "Name of insured        | Savitri Hembram",
+    "Name of insured        | [PERSON 1]"
+   ],
+   [
+    "L5",
+    "Policy                 | P/981606/42",
+    "Policy                 | [POLICY 1]"
+   ],
+   [
+    "L6",
+    "Claim                  | CLM65269676",
+    "Claim                  | [CLAIM 1]"
+   ],
+   [
+    "L7",
+    "Period of stay         | 20/03/2025 to 24/03/2025",
+    "Period of stay         | 20/03/2025 to 24/03/2025"
+   ],
+   [
+    "L8",
+    "Outcome                | Repudiated",
+    "Outcome                | Repudiated"
+   ],
+   [
+    "L9",
+    "Assessor's note        |",
+    "Assessor's note        |"
+   ],
+   [
+    "L10",
+    "Terms applied          | The claim does not fall within the scope of the cover granted to you.",
+    "Terms applied          | The claim does not fall within the scope of the cover granted to you."
+   ],
+   [
+    "L11",
+    "Further papers         |",
+    "Further papers         |"
+   ],
+   [
+    "L12",
+    "Place: Regional Claims Hub",
+    "Place: Regional Claims Hub"
+   ],
+   [
+    "L13",
+    "Dated: 05/06/2025",
+    "Dated: 05/06/2025"
+   ],
+   [
+    "L14",
+    "Authorised Signatory",
+    "Authorised Signatory"
+   ]
+  ],
+  "dates": {
+   "D1": "20/03/2025",
+   "D2": "24/03/2025",
+   "D3": "05/06/2025"
+  },
+  "cites": {},
+  "masked_text": "STATEMENT OF CLAIM ASSESSMENT\n\nPARTICULARS            | REMARKS\n-----------------------+-----------------------------------------\nName of insured        | [PERSON 1]\nPolicy                 | [POLICY 1]\nClaim                  | [CLAIM 1]\nPeriod of stay         | 20/03/2025 to 24/03/2025\nOutcome                | Repudiated\nAssessor's note        | \nTerms applied          | The claim does not fall within the scope of the cover granted to you.\nFurther papers         | \n\nPlace: Regional Claims Hub\nDated: 05/06/2025\n\nAuthorised Signatory",
+  "hidden": 3,
+  "marks": {
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

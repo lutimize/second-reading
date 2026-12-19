@@ -1,0 +1,367 @@
+{
+ "id": "blind2-036",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Savitri Hembram"
+ ],
+ "page": {
+  "reason": null,
+  "cited": "Section 6(iii)",
+  "status": "cited, not in your policy",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-04-27",
+  "safe_date": "2027-04-26"
+ },
+ "masked": {
+  "[PERSON 1]": "Savitri Hembram",
+  "[CLAIM 1]": "CLM26525630",
+  "[POLICY 1]": "P/456566/72"
+ },
+ "calls": [
+  {
+   "key": "0b871411c51455c96e3ca3f7d637a23c8787b318e2ab36f65486f336209783f9",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: CLAIM DECISION SHEET\nL2: ==================================================\nL3: Claim No.             : [CLAIM 1]\nL4: Policy                : [POLICY 1]\nL5: Insured               : [PERSON 1]\nL6: Date of admission     : 1 February 2026\nL7: Date of discharge     : 2 February 2026\nL8: Claim registered on   : 18 March 2026\nL9: Decision              : NOT ADMITTED\nL10: Decision issued on    : 27 April 2026\nL11: --------------------------------------------------\nL12: Remarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.\nL13: Policy terms          : The company relies upon Section 6(iii) in declining the claim.\nL14: Papers                :\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 1 February 2026   in: \"Date of admission     : 1 February 2026\"\nD2: 2 February 2026   in: \"Date of discharge     : 2 February 2026\"\nD3: 18 March 2026   in: \"Claim registered on   : 18 March 2026\"\nD4: 27 April 2026   in: \"Decision issued on    : 27 April 2026\"\n\nCLAUSE NUMBERS\nC1: Section 6(iii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Insurance refused claim for medicines bought for the mother after her son’s kidney removal, outside policy scope.",
+    "reason": "none",
+    "clause": "C1",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "61b59b71fd73199506d41d6028b2a67a787eda1282aad64314b37c4849c1276e",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Remarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "6302151772d9cc688a8d5904632feabd6c1807f4a59290ffb05c1035fbf0b365",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Policy terms          : The company relies upon Section 6(iii) in declining the claim.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "ed739d4e0f1f31b2f025f2e7ecc9a85951183d67de8ac4cb54fc3154221e98f6",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "This is a computer generated sheet and does not need a signature.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "7187e9e88469f65c4152cfe405c57a4776d4a9a9ba55fe601e3e60edb01dc65b",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL12: Remarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.\nL13: Policy terms          : The company relies upon Section 6(iii) in declining the claim.\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 1 February 2026   in: \"Date of admission     : 1 February 2026\"\nD2: 2 February 2026   in: \"Date of discharge     : 2 February 2026\"\nD3: 18 March 2026   in: \"Claim registered on   : 18 March 2026\"\nD4: 27 April 2026   in: \"Decision issued on    : 27 April 2026\"\n\nCLAUSE NUMBERS\nC1: Section 6(iii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L12",
+       "L13",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L12",
+       "L13",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Insurance company denied claim for medicines bought for the mother after her son’s kidney removal, outside policy scope.",
+    "reason": "none",
+    "clause": "C1",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 12.2,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "CLAIM DECISION SHEET",
+    "CLAIM DECISION SHEET"
+   ],
+   [
+    "L2",
+    "==================================================",
+    "=================================================="
+   ],
+   [
+    "L3",
+    "Claim No.             : CLM26525630",
+    "Claim No.             : [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Policy                : P/456566/72",
+    "Policy                : [POLICY 1]"
+   ],
+   [
+    "L5",
+    "Insured               : Savitri Hembram",
+    "Insured               : [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Date of admission     : 1 February 2026",
+    "Date of admission     : 1 February 2026"
+   ],
+   [
+    "L7",
+    "Date of discharge     : 2 February 2026",
+    "Date of discharge     : 2 February 2026"
+   ],
+   [
+    "L8",
+    "Claim registered on   : 18 March 2026",
+    "Claim registered on   : 18 March 2026"
+   ],
+   [
+    "L9",
+    "Decision              : NOT ADMITTED",
+    "Decision              : NOT ADMITTED"
+   ],
+   [
+    "L10",
+    "Decision issued on    : 27 April 2026",
+    "Decision issued on    : 27 April 2026"
+   ],
+   [
+    "L11",
+    "--------------------------------------------------",
+    "--------------------------------------------------"
+   ],
+   [
+    "L12",
+    "Remarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.",
+    "Remarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover."
+   ],
+   [
+    "L13",
+    "Policy terms          : The company relies upon Section 6(iii) in declining the claim.",
+    "Policy terms          : The company relies upon Section 6(iii) in declining the claim."
+   ],
+   [
+    "L14",
+    "Papers                :",
+    "Papers                :"
+   ],
+   [
+    "L15",
+    "This is a computer generated sheet and does not need a signature.",
+    "This is a computer generated sheet and does not need a signature."
+   ]
+  ],
+  "dates": {
+   "D1": "1 February 2026",
+   "D2": "2 February 2026",
+   "D3": "18 March 2026",
+   "D4": "27 April 2026"
+  },
+  "cites": {
+   "C1": "Section 6(iii)"
+  },
+  "masked_text": "CLAIM DECISION SHEET\n==================================================\nClaim No.             : [CLAIM 1]\nPolicy                : [POLICY 1]\nInsured               : [PERSON 1]\nDate of admission     : 1 February 2026\nDate of discharge     : 2 February 2026\nClaim registered on   : 18 March 2026\nDecision              : NOT ADMITTED\nDecision issued on    : 27 April 2026\n--------------------------------------------------\nRemarks               : Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.\nPolicy terms          : The company relies upon Section 6(iii) in declining the claim.\nPapers                : \n==================================================\nThis is a computer generated sheet and does not need a signature.",
+  "hidden": 3,
+  "marks": {
+   "cited": "L13",
+   "letter_date": "D4"
+  },
+  "cited_clause": null
+ }
+}

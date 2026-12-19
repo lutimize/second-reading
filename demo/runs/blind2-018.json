@@ -1,0 +1,330 @@
+{
+ "id": "blind2-018",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Farzana Qureshi"
+ ],
+ "page": {
+  "reason": null,
+  "cited": null,
+  "status": "no clause given",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-01-19",
+  "safe_date": "2026-01-18"
+ },
+ "masked": {
+  "[PERSON 1]": "Farzana Qureshi",
+  "[CLAIM 1]": "CLM21494551",
+  "[POLICY 1]": "P/290004/89"
+ },
+ "calls": [
+  {
+   "key": "f69934d8db6c40a493f45d678e7e88bc03e074bded7f5568bd9a9f76452e06bb",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: CLAIM DECISION SHEET\nL2: ==================================================\nL3: Claim No.             : [CLAIM 1]\nL4: Policy                : [POLICY 1]\nL5: Insured               : [PERSON 1]\nL6: Date of admission     : 24 October 2024\nL7: Date of discharge     : 30 October 2024\nL8: Claim registered on   : 26 December 2024\nL9: Decision              : NOT ADMITTED\nL10: Decision issued on    : 19 January 2025\nL11: --------------------------------------------------\nL12: Remarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.\nL13: Policy terms          : Hence claim stands repudiated as per policy.\nL14: Papers                :\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 24 October 2024   in: \"Date of admission     : 24 October 2024\"\nD2: 30 October 2024   in: \"Date of discharge     : 30 October 2024\"\nD3: 26 December 2024   in: \"Claim registered on   : 26 December 2024\"\nD4: 19 January 2025   in: \"Decision issued on    : 19 January 2025\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Insurer denied claim due to discrepancy in accommodation charges (AC vs. daily bed allowance).",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "4986d22ad6737630558e5537934f071b0701096bf6675562b53a0339cf13d1aa",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Remarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "ed739d4e0f1f31b2f025f2e7ecc9a85951183d67de8ac4cb54fc3154221e98f6",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "This is a computer generated sheet and does not need a signature.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "deb5be7b0a4c25a47380cdfee1814ef7df349e1f106ff210e6ae91ca9c4f453f",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL12: Remarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 24 October 2024   in: \"Date of admission     : 24 October 2024\"\nD2: 30 October 2024   in: \"Date of discharge     : 30 October 2024\"\nD3: 26 December 2024   in: \"Claim registered on   : 26 December 2024\"\nD4: 19 January 2025   in: \"Decision issued on    : 19 January 2025\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L12",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L12",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "AC accommodation cost exceeded daily bed allowance limit",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "none",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 10.7,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "CLAIM DECISION SHEET",
+    "CLAIM DECISION SHEET"
+   ],
+   [
+    "L2",
+    "==================================================",
+    "=================================================="
+   ],
+   [
+    "L3",
+    "Claim No.             : CLM21494551",
+    "Claim No.             : [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Policy                : P/290004/89",
+    "Policy                : [POLICY 1]"
+   ],
+   [
+    "L5",
+    "Insured               : Farzana Qureshi",
+    "Insured               : [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Date of admission     : 24 October 2024",
+    "Date of admission     : 24 October 2024"
+   ],
+   [
+    "L7",
+    "Date of discharge     : 30 October 2024",
+    "Date of discharge     : 30 October 2024"
+   ],
+   [
+    "L8",
+    "Claim registered on   : 26 December 2024",
+    "Claim registered on   : 26 December 2024"
+   ],
+   [
+    "L9",
+    "Decision              : NOT ADMITTED",
+    "Decision              : NOT ADMITTED"
+   ],
+   [
+    "L10",
+    "Decision issued on    : 19 January 2025",
+    "Decision issued on    : 19 January 2025"
+   ],
+   [
+    "L11",
+    "--------------------------------------------------",
+    "--------------------------------------------------"
+   ],
+   [
+    "L12",
+    "Remarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+    "Remarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted."
+   ],
+   [
+    "L13",
+    "Policy terms          : Hence claim stands repudiated as per policy.",
+    "Policy terms          : Hence claim stands repudiated as per policy."
+   ],
+   [
+    "L14",
+    "Papers                :",
+    "Papers                :"
+   ],
+   [
+    "L15",
+    "This is a computer generated sheet and does not need a signature.",
+    "This is a computer generated sheet and does not need a signature."
+   ]
+  ],
+  "dates": {
+   "D1": "24 October 2024",
+   "D2": "30 October 2024",
+   "D3": "26 December 2024",
+   "D4": "19 January 2025"
+  },
+  "cites": {},
+  "masked_text": "CLAIM DECISION SHEET\n==================================================\nClaim No.             : [CLAIM 1]\nPolicy                : [POLICY 1]\nInsured               : [PERSON 1]\nDate of admission     : 24 October 2024\nDate of discharge     : 30 October 2024\nClaim registered on   : 26 December 2024\nDecision              : NOT ADMITTED\nDecision issued on    : 19 January 2025\n--------------------------------------------------\nRemarks               : The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.\nPolicy terms          : Hence claim stands repudiated as per policy.\nPapers                : \n==================================================\nThis is a computer generated sheet and does not need a signature.",
+  "hidden": 3,
+  "marks": {
+   "letter_date": "D4"
+  },
+  "cited_clause": null
+ }
+}

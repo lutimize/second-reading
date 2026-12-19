@@ -1,0 +1,279 @@
+{
+ "id": "blind2-020",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Venkata Ramana Pasupuleti"
+ ],
+ "page": {
+  "reason": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+  "cited": "Section 5(iv)",
+  "status": "cited, but it is about something else",
+  "clause": "Section 2(v)",
+  "clause_text": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+  "says": null,
+  "check": null,
+  "documents": "Kindly arrange to send the registration certificate of the hospital to the claims office.",
+  "letter_date": "2025-11-28",
+  "safe_date": "2026-11-27"
+ },
+ "masked": {
+  "[PERSON 1]": "Venkata Ramana Pasupuleti",
+  "[CLAIM 1]": "CLM96932559",
+  "[POLICY 1]": "P/506861/22"
+ },
+ "calls": [
+  {
+   "key": "4cfaefd0bbd96c68c43e8d6ff834e352ec943eb90ba042ca416ab130e830a600",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: From: Health Claims Desk\nL2: To: [PERSON 1]\nL3: Sent: 28-11-2025\nL4: Subject: Update on your claim [CLAIM 1]\nL5: Hello,\nL6: Thank you for your patience.\nL7: We opened your file on 25-11-2025 and have now finished looking at it.\nL8: The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.\nL9: The company relies upon Section 5(iv) in declining the claim.\nL10: This means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under [POLICY 1].\nL11: Kindly arrange to send the registration certificate of the hospital to the claims office.\nL12: This mailbox is not monitored, so please do not reply to this e-mail.\nL13: You can raise a ticket from the Help page of the customer portal.\nL14: Team Health Claims\n\nDATES\nD1: 28-11-2025   in: \"Sent: 28-11-2025\"\nD2: 25-11-2025   in: \"Thank you for your patience. We opened your file on 25-11-2025 and have now finished looking at it.\"\nD3: 13-10-2025   in: \"This means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under [POLICY 1].\"\nD4: 19-10-2025   in: \"This means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under [POLICY 1].\"\n\nCLAUSE NUMBERS\nC1: Section 5(iv)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Claim refused due to pre-existing condition-related hospital stay (liver transplant recipient’s pre-surgery hospitalization).",
+    "reason": "L8",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "L11"
+   }
+  },
+  {
+   "key": "43529637e8ce8754def487e84557c70df2187126b24bbce370f76df65c3c3db5",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "da5be4d7e3b14595b8aef9751f2e10486eaea993c0bdf49e1fae5aeeac06735d",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Claim for medical care of a donor’s complications (wound infection post-transplant) after organ donation",
+    "clause": "Section 2(v)"
+   }
+  }
+ ],
+ "seconds": 9.5,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "From: Health Claims Desk",
+    "From: Health Claims Desk"
+   ],
+   [
+    "L2",
+    "To: Venkata Ramana Pasupuleti",
+    "To: [PERSON 1]"
+   ],
+   [
+    "L3",
+    "Sent: 28-11-2025",
+    "Sent: 28-11-2025"
+   ],
+   [
+    "L4",
+    "Subject: Update on your claim CLM96932559",
+    "Subject: Update on your claim [CLAIM 1]"
+   ],
+   [
+    "L5",
+    "Hello,",
+    "Hello,"
+   ],
+   [
+    "L6",
+    "Thank you for your patience.",
+    "Thank you for your patience."
+   ],
+   [
+    "L7",
+    "We opened your file on 25-11-2025 and have now finished looking at it.",
+    "We opened your file on 25-11-2025 and have now finished looking at it."
+   ],
+   [
+    "L8",
+    "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+    "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later."
+   ],
+   [
+    "L9",
+    "The company relies upon Section 5(iv) in declining the claim.",
+    "The company relies upon Section 5(iv) in declining the claim."
+   ],
+   [
+    "L10",
+    "This means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under P/506861/22.",
+    "This means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under [POLICY 1]."
+   ],
+   [
+    "L11",
+    "Kindly arrange to send the registration certificate of the hospital to the claims office.",
+    "Kindly arrange to send the registration certificate of the hospital to the claims office."
+   ],
+   [
+    "L12",
+    "This mailbox is not monitored, so please do not reply to this e-mail.",
+    "This mailbox is not monitored, so please do not reply to this e-mail."
+   ],
+   [
+    "L13",
+    "You can raise a ticket from the Help page of the customer portal.",
+    "You can raise a ticket from the Help page of the customer portal."
+   ],
+   [
+    "L14",
+    "Team Health Claims",
+    "Team Health Claims"
+   ]
+  ],
+  "dates": {
+   "D1": "28-11-2025",
+   "D2": "25-11-2025",
+   "D3": "13-10-2025",
+   "D4": "19-10-2025"
+  },
+  "cites": {
+   "C1": "Section 5(iv)"
+  },
+  "masked_text": "From: Health Claims Desk\nTo: [PERSON 1]\nSent: 28-11-2025\nSubject: Update on your claim [CLAIM 1]\n\nHello,\n\nThank you for your patience. We opened your file on 25-11-2025 and have now finished looking at it.\n\nThe bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later. The company relies upon Section 5(iv) in declining the claim.\n\nThis means that no payment will be made for the stay between 13-10-2025 and 19-10-2025 under [POLICY 1].\n\nKindly arrange to send the registration certificate of the hospital to the claims office.\n\nThis mailbox is not monitored, so please do not reply to this e-mail. You can raise a ticket from the Help page of the customer portal.\n\nTeam Health Claims",
+  "hidden": 3,
+  "marks": {
+   "reason": "L8",
+   "cited": "L9",
+   "documents": "L11",
+   "letter_date": "D1"
+  },
+  "cited_clause": "Section 5(iv)"
+ }
+}

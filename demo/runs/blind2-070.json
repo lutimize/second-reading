@@ -1,0 +1,276 @@
+{
+ "id": "blind2-070",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Imtiaz Ahmad Bhat"
+ ],
+ "page": {
+  "reason": "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+  "cited": "clause 4.1.3",
+  "status": "cited",
+  "clause": "4.1.3",
+  "clause_text": "Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-10-04",
+  "safe_date": "2026-10-03"
+ },
+ "masked": {
+  "[PERSON 1]": "Imtiaz Ahmad Bhat",
+  "[CLAIM 1]": "CLM72747389",
+  "[POLICY 1]": "P/238281/15"
+ },
+ "calls": [
+  {
+   "key": "96c5e151459ae93775f033ce2158b1a14b2f7578bb3927a1b2517a4eb89298e6",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: HEALTH CLAIMS DEPARTMENT\nL2: Head Office\nL3: Oct 4, 2025\nL4: To,\nL5: [PERSON 1]\nL6: Subject: Claim No. [CLAIM 1] under policy [POLICY 1]\nL7: Dear Sir / Madam,\nL8: We refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025.\nL9: The papers have been examined by our claims team and we regret to inform you that the claim is not payable.\nL10: The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.\nL11: The company relies upon clause 4.1.3 in declining the claim.\nL12: If you do not agree with this decision, you may write to our Grievance Officer.\nL13: Yours faithfully,\nL14: Manager (Health Claims)\n\nDATES\nD1: Oct 4, 2025   in: \"Oct 4, 2025\"\nD2: Jul 8, 2025   in: \"We refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025. The papers have been examined by our cl\"\nD3: Jul 9, 2025   in: \"We refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025. The papers have been examined by our cl\"\n\nCLAUSE NUMBERS\nC1: clause 4.1.3",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Hospitalization for a bulge repair (mesh surgery) occurred during the patient's 7th month of coverage, but the claim was denied due to the two-year waiting rule",
+    "reason": "L10",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "5b299a1ce2d0008fd11e195c7c0fc9055e6bbba4f236f9bca355bea8c88d1f9e",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "df7ea17123abaa805a0f7f29ce256025bd5bc56519895167a1e72d3131e1b7bf",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nThe bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Hernia surgery (mesh repair) performed within 24 months of continuous insurance, despite being a fresh complaint",
+    "clause": "4.1.3"
+   }
+  }
+ ],
+ "seconds": 12.0,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "HEALTH CLAIMS DEPARTMENT",
+    "HEALTH CLAIMS DEPARTMENT"
+   ],
+   [
+    "L2",
+    "Head Office",
+    "Head Office"
+   ],
+   [
+    "L3",
+    "Oct 4, 2025",
+    "Oct 4, 2025"
+   ],
+   [
+    "L4",
+    "To,",
+    "To,"
+   ],
+   [
+    "L5",
+    "Imtiaz Ahmad Bhat",
+    "[PERSON 1]"
+   ],
+   [
+    "L6",
+    "Subject: Claim No. CLM72747389 under policy P/238281/15",
+    "Subject: Claim No. [CLAIM 1] under policy [POLICY 1]"
+   ],
+   [
+    "L7",
+    "Dear Sir / Madam,",
+    "Dear Sir / Madam,"
+   ],
+   [
+    "L8",
+    "We refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025.",
+    "We refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025."
+   ],
+   [
+    "L9",
+    "The papers have been examined by our claims team and we regret to inform you that the claim is not payable.",
+    "The papers have been examined by our claims team and we regret to inform you that the claim is not payable."
+   ],
+   [
+    "L10",
+    "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+    "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years."
+   ],
+   [
+    "L11",
+    "The company relies upon clause 4.1.3 in declining the claim.",
+    "The company relies upon clause 4.1.3 in declining the claim."
+   ],
+   [
+    "L12",
+    "If you do not agree with this decision, you may write to our Grievance Officer.",
+    "If you do not agree with this decision, you may write to our Grievance Officer."
+   ],
+   [
+    "L13",
+    "Yours faithfully,",
+    "Yours faithfully,"
+   ],
+   [
+    "L14",
+    "Manager (Health Claims)",
+    "Manager (Health Claims)"
+   ]
+  ],
+  "dates": {
+   "D1": "Oct 4, 2025",
+   "D2": "Jul 8, 2025",
+   "D3": "Jul 9, 2025"
+  },
+  "cites": {
+   "C1": "clause 4.1.3"
+  },
+  "masked_text": "HEALTH CLAIMS DEPARTMENT\nHead Office\n\nOct 4, 2025\n\nTo,\n[PERSON 1]\n\nSubject: Claim No. [CLAIM 1] under policy [POLICY 1]\n\nDear Sir / Madam,\n\nWe refer to the claim papers submitted by you for the hospital stay from Jul 8, 2025 to Jul 9, 2025. The papers have been examined by our claims team and we regret to inform you that the claim is not payable. The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.\n\nThe company relies upon clause 4.1.3 in declining the claim.\n\n\n\nIf you do not agree with this decision, you may write to our Grievance Officer.\n\nYours faithfully,\n\nManager (Health Claims)",
+  "hidden": 3,
+  "marks": {
+   "reason": "L10",
+   "cited": "L11",
+   "letter_date": "D1"
+  },
+  "cited_clause": "4.1.3"
+ }
+}

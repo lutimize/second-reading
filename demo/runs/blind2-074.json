@@ -1,0 +1,602 @@
+{
+ "id": "blind2-074",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Rinchen Dolma Bhutia"
+ ],
+ "page": {
+  "reason": null,
+  "cited": null,
+  "status": "no clause given",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": "We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments.",
+  "letter_date": "2025-02-18",
+  "safe_date": "2026-02-17"
+ },
+ "masked": {
+  "[PERSON 1]": "Rinchen Dolma Bhutia",
+  "[CLAIM 1]": "CLM48231881",
+  "[POLICY 1]": "P/131410/60"
+ },
+ "calls": [
+  {
+   "key": "a4161ccc7c1ddfe5f384882bf3f22b0ef0330ba7e5589c1ec4859d833529b59e",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: CLAIM CLOSURE NOTICE\nL2: This notice, issued on 18-02-2025, is for [PERSON 1].\nL3: What you asked for\nL4: Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\nL5: What we decided\nL6: We will not pay this claim.\nL7: Your claim number is [CLAIM 1].\nL8: What the policy says\nL9: The claim does not fall within the scope of the cover granted to you.\nL10: What you can do now\nL11: You can ask our Grievance Officer to look at the claim again.\nL12: If you are still not satisfied, you can approach the Insurance Ombudsman for your area.\nL13: We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments.\nL14: Need this notice in Hindi or another language?\nL15: Ask at any branch.\n\nDATES\nD1: 18-02-2025   in: \"This notice, issued on 18-02-2025, is for [PERSON 1].\"\nD2: 27-12-2024   in: \"Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\"\nD3: 29-12-2024   in: \"Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Hospital expenses were not covered under the policy terms for the given dates.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D2",
+    "documents": "L13"
+   }
+  },
+  {
+   "key": "19bf4096286e237fc4487ecc9f03f66ba3063df9dd575c2a9b7567b30e8c117d",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "This notice, issued on 18-02-2025, is for [PERSON 1].",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "b5e656de89b5b110e273643a2c9a48c5bc94aed8f84d949eb1c57f5013ac334f",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "What you asked for",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "a85f5f019222f3da749ea69b1337e0625d1feba180a64acfb041e564ebb50ce5",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "stay"
+   }
+  },
+  {
+   "key": "d48d7f1fade13c8495ecdc1b789639fecd1f1add892a6fb9f107a6b0d45323c3",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Your claim number is [CLAIM 1].",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "38f72b087da441484a652c027c6b0d33c6795c139dc074e43a0a17881a20b773",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "What the policy says",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "6a6518e50f010f6a6a35136105862580c0e76202151e9a91bf0d7493fb4a6f41",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The claim does not fall within the scope of the cover granted to you.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "07e45dcc345287beb84bfa9d06425d848ed8809d21138bc3ca0011e1df2904e8",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "What you can do now",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "3a0d84d83e7a580c880bed6ed183bef11a8b56ef47000a843ecf467682891bfb",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "You can ask our Grievance Officer to look at the claim again.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "c6d2434ccc3c4cf4e67b55fa0c37a667eb1237f2943c072128ae633c825976a8",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "If you are still not satisfied, you can approach the Insurance Ombudsman for your area.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "9ac8c503bdc6da72fea735e10ad1689afef6a132e7de47f5aa3f02c01a9feb41",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Need this notice in Hindi or another language?",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "refusal"
+   }
+  },
+  {
+   "key": "6130afc9183f07c1f1d279d94c1ed9cc23965bfd727ed2e1b56c980ec897401a",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Ask at any branch.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {}
+  },
+  {
+   "key": "f69fab64524fb8a29458d24244dd16a97681cde45e9c6ce3be88dd5837a2718f",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL3: What you asked for\nL8: What the policy says\nL9: The claim does not fall within the scope of the cover granted to you.\nL14: Need this notice in Hindi or another language?\nL15: Ask at any branch.\n\nDATES\nD1: 18-02-2025   in: \"This notice, issued on 18-02-2025, is for [PERSON 1].\"\nD2: 27-12-2024   in: \"Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\"\nD3: 29-12-2024   in: \"Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L3",
+       "L8",
+       "L9",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L3",
+       "L8",
+       "L9",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Rejected for out-of-scope treatment during a non-covered period",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D1",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 22.5,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "CLAIM CLOSURE NOTICE",
+    "CLAIM CLOSURE NOTICE"
+   ],
+   [
+    "L2",
+    "This notice, issued on 18-02-2025, is for Rinchen Dolma Bhutia.",
+    "This notice, issued on 18-02-2025, is for [PERSON 1]."
+   ],
+   [
+    "L3",
+    "What you asked for",
+    "What you asked for"
+   ],
+   [
+    "L4",
+    "Payment of hospital expenses from 27-12-2024 to 29-12-2024 under P/131410/60.",
+    "Payment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1]."
+   ],
+   [
+    "L5",
+    "What we decided",
+    "What we decided"
+   ],
+   [
+    "L6",
+    "We will not pay this claim.",
+    "We will not pay this claim."
+   ],
+   [
+    "L7",
+    "Your claim number is CLM48231881.",
+    "Your claim number is [CLAIM 1]."
+   ],
+   [
+    "L8",
+    "What the policy says",
+    "What the policy says"
+   ],
+   [
+    "L9",
+    "The claim does not fall within the scope of the cover granted to you.",
+    "The claim does not fall within the scope of the cover granted to you."
+   ],
+   [
+    "L10",
+    "What you can do now",
+    "What you can do now"
+   ],
+   [
+    "L11",
+    "You can ask our Grievance Officer to look at the claim again.",
+    "You can ask our Grievance Officer to look at the claim again."
+   ],
+   [
+    "L12",
+    "If you are still not satisfied, you can approach the Insurance Ombudsman for your area.",
+    "If you are still not satisfied, you can approach the Insurance Ombudsman for your area."
+   ],
+   [
+    "L13",
+    "We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments.",
+    "We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments."
+   ],
+   [
+    "L14",
+    "Need this notice in Hindi or another language?",
+    "Need this notice in Hindi or another language?"
+   ],
+   [
+    "L15",
+    "Ask at any branch.",
+    "Ask at any branch."
+   ]
+  ],
+  "dates": {
+   "D1": "18-02-2025",
+   "D2": "27-12-2024",
+   "D3": "29-12-2024"
+  },
+  "cites": {},
+  "masked_text": "CLAIM CLOSURE NOTICE\n\nThis notice, issued on 18-02-2025, is for [PERSON 1].\n\nWhat you asked for\nPayment of hospital expenses from 27-12-2024 to 29-12-2024 under [POLICY 1].\n\nWhat we decided\nWe will not pay this claim. Your claim number is [CLAIM 1]. \n\nWhat the policy says\nThe claim does not fall within the scope of the cover granted to you.\n\nWhat you can do now\nYou can ask our Grievance Officer to look at the claim again. If you are still not satisfied, you can approach the Insurance Ombudsman for your area. We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments.\n\nNeed this notice in Hindi or another language? Ask at any branch.",
+  "hidden": 3,
+  "marks": {
+   "documents": "L13",
+   "letter_date": "D1"
+  },
+  "cited_clause": null
+ }
+}

@@ -1,0 +1,544 @@
+{
+ "id": "blind2-080",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Thangam Muthuvel"
+ ],
+ "page": {
+  "reason": null,
+  "cited": null,
+  "status": "no clause given",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": "Our file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest.",
+  "letter_date": null,
+  "safe_date": null
+ },
+ "masked": {
+  "[PERSON 1]": "Thangam Muthuvel",
+  "[CLAIM 1]": "CLM18079060",
+  "[POLICY 1]": "P/742320/25"
+ },
+ "calls": [
+  {
+   "key": "d3b883746a30b92ab0cf9bcd21102ce6eebe3d82f17e4ea9b622e46896d7d22b",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\nL2: (Third Party Administrator, for and on behalf of the insurer)\nL3: Our Ref.: [CLAIM 1]\nL4: Letter Dt.: [illegible]\nL5: Kind Attn.: [PERSON 1]\nL6: Sub.: Claim lodged under [POLICY 1]\nL7: Respected Sir/Madam,\nL8: This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 April 2026.\nL9: We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\nL10: The claim is not admissible as per policy terms and conditions.\nL11: The insurer has accordingly expressed its inability to pay the claim.\nL12: Our file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest.\nL13: Please note that we are only a facilitator and the final decision on any claim rests with the insurer.\nL14: Thanking you,\nL15: For Sahayak Health Services (TPA) Pvt Ltd\nL16: Claims Executive\n\nDATES\nD1: 17 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\nD2: 7 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\nD3: 13 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Hospitalisation occurred outside the policy’s pre-authorization period or during a gap in coverage.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "none",
+    "documents": "L12"
+   }
+  },
+  {
+   "key": "517f6e504d5b14d6ed6471d746e4df1a69fec6a4977d21aa3aaa52e873c7c045",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "cb13613cc93fa623f86fae4b8d4897be87ec680ec214e510699a7848b1eb118b",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "(Third Party Administrator, for and on behalf of the insurer)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "3d7ca10b940be1176e7182d54ce7e5073c1285becb2e41f96a3f50564ef8982d",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Kind Attn.: [PERSON 1]",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "e72f073d8422b9d244cfc6b73bb6c79f143638e6a42d335f11f35e2f1c80f302",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Sub.: Claim lodged under [POLICY 1]",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "3f0de4a68e39f61e3f75e2d3d77e6d8892d6e7e2785ca26af8899809f3e9cac7",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 April 2026.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "stay"
+   }
+  },
+  {
+   "key": "fe6145cd19a1ae4b6b9686bc477c43932f2b101ec58249a423a3e7da99394d2c",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "eaa30287ad5ee304f5a9af0077ba33ac120ca040b9b891a67d2ddc2b91a91cc5",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The insurer has accordingly expressed its inability to pay the claim.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "refusal"
+   }
+  },
+  {
+   "key": "fa503c8b4df9121812153d6d895f6f32806260b68945230faac66c91d41084f1",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Please note that we are only a facilitator and the final decision on any claim rests with the insurer.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "2ceca11ee66838a19bc18b90401c236c21a2e3dbfcd395b6d14297f0b5f32cb2",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "For Sahayak Health Services (TPA) Pvt Ltd",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "38052dbae1fd908f7cc3a83da009ae60e9eb31efb05329f7bb79f550ec4b56ee",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL6: Sub.: Claim lodged under [POLICY 1]\nL9: We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\n\nDATES\nD1: 17 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\nD2: 7 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\nD3: 13 April 2026   in: \"This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 A\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L6",
+       "L9",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L6",
+       "L9",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Rejected due to **pre-existing condition** or **ineligibility period** violation during hospitalisation (7–13 April 2026).",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "none",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 19.7,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED"
+   ],
+   [
+    "L2",
+    "(Third Party Administrator, for and on behalf of the insurer)",
+    "(Third Party Administrator, for and on behalf of the insurer)"
+   ],
+   [
+    "L3",
+    "Our Ref.: CLM18079060",
+    "Our Ref.: [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Letter Dt.: [illegible]",
+    "Letter Dt.: [illegible]"
+   ],
+   [
+    "L5",
+    "Kind Attn.: Thangam Muthuvel",
+    "Kind Attn.: [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Sub.: Claim lodged under P/742320/25",
+    "Sub.: Claim lodged under [POLICY 1]"
+   ],
+   [
+    "L7",
+    "Respected Sir/Madam,",
+    "Respected Sir/Madam,"
+   ],
+   [
+    "L8",
+    "This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 April 2026.",
+    "This has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 April 2026."
+   ],
+   [
+    "L9",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under."
+   ],
+   [
+    "L10",
+    "The claim is not admissible as per policy terms and conditions.",
+    "The claim is not admissible as per policy terms and conditions."
+   ],
+   [
+    "L11",
+    "The insurer has accordingly expressed its inability to pay the claim.",
+    "The insurer has accordingly expressed its inability to pay the claim."
+   ],
+   [
+    "L12",
+    "Our file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest.",
+    "Our file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest."
+   ],
+   [
+    "L13",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer.",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer."
+   ],
+   [
+    "L14",
+    "Thanking you,",
+    "Thanking you,"
+   ],
+   [
+    "L15",
+    "For Sahayak Health Services (TPA) Pvt Ltd",
+    "For Sahayak Health Services (TPA) Pvt Ltd"
+   ],
+   [
+    "L16",
+    "Claims Executive",
+    "Claims Executive"
+   ]
+  ],
+  "dates": {
+   "D1": "17 April 2026",
+   "D2": "7 April 2026",
+   "D3": "13 April 2026"
+  },
+  "cites": {},
+  "masked_text": "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\n(Third Party Administrator, for and on behalf of the insurer)\n\nOur Ref.: [CLAIM 1]\nLetter Dt.: [illegible]\n\nKind Attn.: [PERSON 1]\n\nSub.: Claim lodged under [POLICY 1]\n\nRespected Sir/Madam,\n\nThis has reference to the documents received at our office on 17 April 2026 in connection with the hospitalisation from 7 April 2026 to 13 April 2026. We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\n\n\nThe claim is not admissible as per policy terms and conditions.\n\nThe insurer has accordingly expressed its inability to pay the claim.\n\nOur file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest.\n\nPlease note that we are only a facilitator and the final decision on any claim rests with the insurer.\n\nThanking you,\nFor Sahayak Health Services (TPA) Pvt Ltd\nClaims Executive",
+  "hidden": 3,
+  "marks": {
+   "documents": "L12"
+  },
+  "cited_clause": null
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "id": "blind2-089",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Savitri Hembram"
+ ],
+ "page": {
+  "reason": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+  "cited": "clause 2.1.3",
+  "status": "cited, but it is about something else",
+  "clause": "4.3.1",
+  "clause_text": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-04-09",
+  "safe_date": "2027-04-08"
+ },
+ "masked": {
+  "[PERSON 1]": "Savitri Hembram",
+  "[CLAIM 1]": "CLM57667710",
+  "[POLICY 1]": "P/808358/74"
+ },
+ "calls": [
+  {
+   "key": "e38bb12ed91c207e16875e0b875f240a8750e85f205671652bc1fdda32195f28",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: OFFICE OF THE DIVISIONAL MANAGER\nL2: HEALTH VERTICAL\nL3: File No. [CLAIM 1]\nL4: MEMORANDUM\nL5: Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026.\nL6: The matter was placed before the Claims Review Committee at its sitting held on Apr 3, 2026.\nL7: The Committee has not found it possible to recommend payment.\nL8: The police report says that he was hurt while breaking into a closed jewellery shop at night.\nL9: Hence claim is repudiated as per clause 2.1.3.\nL10: This memorandum is issued on Apr 9, 2026 with the approval of the competent authority.\nL11: Sd/-\nL12: Administrative Officer\nL13: Copy to: Branch Office, for information and record.\n\nDATES\nD1: Mar 10, 2026   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026\"\nD2: Mar 15, 2026   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026\"\nD3: Apr 3, 2026   in: \"2. The matter was placed before the Claims Review Committee at its sitting held on Apr 3, 2026.\"\nD4: Apr 9, 2026   in: \"5. This memorandum is issued on Apr 9, 2026 with the approval of the competent authority.\"\n\nCLAUSE NUMBERS\nC1: clause 2.1.3",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Claim denied due to injury sustained during a criminal act (theft).",
+    "reason": "L8",
+    "clause": "C1",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "0d70f5e7e58d9b4ef3b90d939e40019f857baa18aeab4d242b0900dd76aea9e1",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "9a4a671b7cf90267aa338f15090d0118f827b1e22b221252eaf3f30a581681a5",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nThe police report says that he was hurt while breaking into a closed jewellery shop at night.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Criminal act-related injury",
+    "clause": "4.3.1"
+   }
+  }
+ ],
+ "seconds": 8.1,
+ "same_as_results_blind2": false,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "OFFICE OF THE DIVISIONAL MANAGER",
+    "OFFICE OF THE DIVISIONAL MANAGER"
+   ],
+   [
+    "L2",
+    "HEALTH VERTICAL",
+    "HEALTH VERTICAL"
+   ],
+   [
+    "L3",
+    "File No. CLM57667710",
+    "File No. [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "MEMORANDUM",
+    "MEMORANDUM"
+   ],
+   [
+    "L5",
+    "Shri/Smt Savitri Hembram, holder of policy P/808358/74, has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026.",
+    "Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026."
+   ],
+   [
+    "L6",
+    "The matter was placed before the Claims Review Committee at its sitting held on Apr 3, 2026.",
+    "The matter was placed before the Claims Review Committee at its sitting held on Apr 3, 2026."
+   ],
+   [
+    "L7",
+    "The Committee has not found it possible to recommend payment.",
+    "The Committee has not found it possible to recommend payment."
+   ],
+   [
+    "L8",
+    "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+    "The police report says that he was hurt while breaking into a closed jewellery shop at night."
+   ],
+   [
+    "L9",
+    "Hence claim is repudiated as per clause 2.1.3.",
+    "Hence claim is repudiated as per clause 2.1.3."
+   ],
+   [
+    "L10",
+    "This memorandum is issued on Apr 9, 2026 with the approval of the competent authority.",
+    "This memorandum is issued on Apr 9, 2026 with the approval of the competent authority."
+   ],
+   [
+    "L11",
+    "Sd/-",
+    "Sd/-"
+   ],
+   [
+    "L12",
+    "Administrative Officer",
+    "Administrative Officer"
+   ],
+   [
+    "L13",
+    "Copy to: Branch Office, for information and record.",
+    "Copy to: Branch Office, for information and record."
+   ]
+  ],
+  "dates": {
+   "D1": "Mar 10, 2026",
+   "D2": "Mar 15, 2026",
+   "D3": "Apr 3, 2026",
+   "D4": "Apr 9, 2026"
+  },
+  "cites": {
+   "C1": "clause 2.1.3"
+  },
+  "masked_text": "OFFICE OF THE DIVISIONAL MANAGER\nHEALTH VERTICAL\n\nFile No. [CLAIM 1]\n\nMEMORANDUM\n\n1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period Mar 10, 2026 to Mar 15, 2026.\n\n2. The matter was placed before the Claims Review Committee at its sitting held on Apr 3, 2026.\n\n3. The Committee has not found it possible to recommend payment. The police report says that he was hurt while breaking into a closed jewellery shop at night.\n\n4. Hence claim is repudiated as per clause 2.1.3.\n\n5. This memorandum is issued on Apr 9, 2026 with the approval of the competent authority.\n\n\n\nSd/-\nAdministrative Officer\n\nCopy to: Branch Office, for information and record.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L8",
+   "cited": "L9",
+   "letter_date": "D4"
+  },
+  "cited_clause": "2.1.3"
+ }
+}

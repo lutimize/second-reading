@@ -1,0 +1,284 @@
+{
+ "id": "blind2-073",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Savitri Hembram"
+ ],
+ "page": {
+  "reason": "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+  "cited": "Section 5(iv)",
+  "status": "cited",
+  "clause": "Section 5(iv)",
+  "clause_text": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+  "says": null,
+  "check": null,
+  "documents": "Kindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office.",
+  "letter_date": "2026-05-17",
+  "safe_date": "2027-05-16"
+ },
+ "masked": {
+  "[PERSON 1]": "Savitri Hembram",
+  "[CLAIM 1]": "CLM14494293",
+  "[POLICY 1]": "P/227511/44"
+ },
+ "calls": [
+  {
+   "key": "2c9e63b1db264056f0565a67dc88cc2c99793d9265455ac4cd47aa31b75661ef",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: HEALTH CLAIMS DEPARTMENT\nL2: Head Office\nL3: 17 May 2026\nL4: To,\nL5: [PERSON 1]\nL6: Subject: Claim No. [CLAIM 1] under policy [POLICY 1]\nL7: Dear Sir / Madam,\nL8: We refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026.\nL9: The papers have been examined by our claims team and we regret to inform you that the claim is not payable.\nL10: The patient was requested on three occasions to appear before our panel doctor and has not turned up.\nL11: Kindly go through Section 5(iv) of policy booklet for the applicable condition.\nL12: Kindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office.\nL13: If you do not agree with this decision, you may write to our Grievance Officer.\nL14: Yours faithfully,\nL15: Manager (Health Claims)\n\nDATES\nD1: 17 May 2026   in: \"17 May 2026\"\nD2: 26 March 2026   in: \"We refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026. The papers have been examined by ou\"\nD3: 30 March 2026   in: \"We refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026. The papers have been examined by ou\"\n\nCLAUSE NUMBERS\nC1: Section 5(iv)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient failed to appear for three mandatory consultations with the insurer’s panel doctor during the hospital stay.",
+    "reason": "L10",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "L12"
+   }
+  },
+  {
+   "key": "c5102eb1a2d06577aa35a9b76415f109905435c94e28976fa0d1385d96b97bc3",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "4ad68c38d014ea2519332fdd3c7f43f91ea5e8766391b1bb8901a4874ffb488b",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Failure to cooperate with required medical examinations by the insurer's appointed doctor",
+    "clause": "Section 5(iv)"
+   }
+  }
+ ],
+ "seconds": 9.1,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "HEALTH CLAIMS DEPARTMENT",
+    "HEALTH CLAIMS DEPARTMENT"
+   ],
+   [
+    "L2",
+    "Head Office",
+    "Head Office"
+   ],
+   [
+    "L3",
+    "17 May 2026",
+    "17 May 2026"
+   ],
+   [
+    "L4",
+    "To,",
+    "To,"
+   ],
+   [
+    "L5",
+    "Savitri Hembram",
+    "[PERSON 1]"
+   ],
+   [
+    "L6",
+    "Subject: Claim No. CLM14494293 under policy P/227511/44",
+    "Subject: Claim No. [CLAIM 1] under policy [POLICY 1]"
+   ],
+   [
+    "L7",
+    "Dear Sir / Madam,",
+    "Dear Sir / Madam,"
+   ],
+   [
+    "L8",
+    "We refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026.",
+    "We refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026."
+   ],
+   [
+    "L9",
+    "The papers have been examined by our claims team and we regret to inform you that the claim is not payable.",
+    "The papers have been examined by our claims team and we regret to inform you that the claim is not payable."
+   ],
+   [
+    "L10",
+    "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+    "The patient was requested on three occasions to appear before our panel doctor and has not turned up."
+   ],
+   [
+    "L11",
+    "Kindly go through Section 5(iv) of policy booklet for the applicable condition.",
+    "Kindly go through Section 5(iv) of policy booklet for the applicable condition."
+   ],
+   [
+    "L12",
+    "Kindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office.",
+    "Kindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office."
+   ],
+   [
+    "L13",
+    "If you do not agree with this decision, you may write to our Grievance Officer.",
+    "If you do not agree with this decision, you may write to our Grievance Officer."
+   ],
+   [
+    "L14",
+    "Yours faithfully,",
+    "Yours faithfully,"
+   ],
+   [
+    "L15",
+    "Manager (Health Claims)",
+    "Manager (Health Claims)"
+   ]
+  ],
+  "dates": {
+   "D1": "17 May 2026",
+   "D2": "26 March 2026",
+   "D3": "30 March 2026"
+  },
+  "cites": {
+   "C1": "Section 5(iv)"
+  },
+  "masked_text": "HEALTH CLAIMS DEPARTMENT\nHead Office\n\n17 May 2026\n\nTo,\n[PERSON 1]\n\nSubject: Claim No. [CLAIM 1] under policy [POLICY 1]\n\nDear Sir / Madam,\n\nWe refer to the claim papers submitted by you for the hospital stay from 26 March 2026 to 30 March 2026. The papers have been examined by our claims team and we regret to inform you that the claim is not payable. The patient was requested on three occasions to appear before our panel doctor and has not turned up.\n\nKindly go through Section 5(iv) of policy booklet for the applicable condition.\n\nKindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office.\n\nIf you do not agree with this decision, you may write to our Grievance Officer.\n\nYours faithfully,\n\nManager (Health Claims)",
+  "hidden": 3,
+  "marks": {
+   "reason": "L10",
+   "cited": "L11",
+   "documents": "L12",
+   "letter_date": "D1"
+  },
+  "cited_clause": "Section 5(iv)"
+ }
+}

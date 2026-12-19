@@ -1,0 +1,276 @@
+{
+ "id": "blind2-084",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Farzana Qureshi"
+ ],
+ "page": {
+  "reason": "Assessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+  "cited": "Section 4(v)",
+  "status": "cited, not in your policy",
+  "clause": "Section 4(ix)",
+  "clause_text": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-06-08",
+  "safe_date": "2026-06-07"
+ },
+ "masked": {
+  "[PERSON 1]": "Farzana Qureshi",
+  "[CLAIM 1]": "CLM90778496",
+  "[POLICY 1]": "P/122394/31"
+ },
+ "calls": [
+  {
+   "key": "8cd59f6b06a263df1f91fe5a95fabad16c683470445b862668e2dcaf396446df",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: STATEMENT OF CLAIM ASSESSMENT\nL2: PARTICULARS            | REMARKS\nL3: -----------------------+-----------------------------------------\nL4: Name of insured        | [PERSON 1]\nL5: Policy                 | [POLICY 1]\nL6: Claim                  | [CLAIM 1]\nL7: Period of stay         | 03/05/2025 to 07/05/2025\nL8: Outcome                | Repudiated\nL9: Assessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.\nL10: Terms applied          | Please read Section 4(v) of the policy wording, under which the claim is not payable.\nL11: Further papers         |\nL12: Place: Regional Claims Hub\nL13: Dated: 08/06/2025\nL14: Authorised Signatory\n\nDATES\nD1: 03/05/2025   in: \"Period of stay         | 03/05/2025 to 07/05/2025\"\nD2: 07/05/2025   in: \"Period of stay         | 03/05/2025 to 07/05/2025\"\nD3: 08/06/2025   in: \"Dated: 08/06/2025\"\n\nCLAUSE NUMBERS\nC1: Section 4(v)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment (stem cell injections for autism) not covered as experimental/trial stage",
+    "reason": "L9",
+    "clause": "C1",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "e5c9fd982cee945c231486e8ca872798ecf266021c94b98a74fb64d18397ac53",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Assessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "49b1ebbe995c2477fa16475c83754ab44eb3c5106a4673e7b65bdd5db8e59633",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nAssessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Unproven or experimental treatment lacking established medical evidence",
+    "clause": "Section 4(ix)"
+   }
+  }
+ ],
+ "seconds": 8.0,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "STATEMENT OF CLAIM ASSESSMENT",
+    "STATEMENT OF CLAIM ASSESSMENT"
+   ],
+   [
+    "L2",
+    "PARTICULARS            | REMARKS",
+    "PARTICULARS            | REMARKS"
+   ],
+   [
+    "L3",
+    "-----------------------+-----------------------------------------",
+    "-----------------------+-----------------------------------------"
+   ],
+   [
+    "L4",
+    "Name of insured        | Farzana Qureshi",
+    "Name of insured        | [PERSON 1]"
+   ],
+   [
+    "L5",
+    "Policy                 | P/122394/31",
+    "Policy                 | [POLICY 1]"
+   ],
+   [
+    "L6",
+    "Claim                  | CLM90778496",
+    "Claim                  | [CLAIM 1]"
+   ],
+   [
+    "L7",
+    "Period of stay         | 03/05/2025 to 07/05/2025",
+    "Period of stay         | 03/05/2025 to 07/05/2025"
+   ],
+   [
+    "L8",
+    "Outcome                | Repudiated",
+    "Outcome                | Repudiated"
+   ],
+   [
+    "L9",
+    "Assessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+    "Assessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results."
+   ],
+   [
+    "L10",
+    "Terms applied          | Please read Section 4(v) of the policy wording, under which the claim is not payable.",
+    "Terms applied          | Please read Section 4(v) of the policy wording, under which the claim is not payable."
+   ],
+   [
+    "L11",
+    "Further papers         |",
+    "Further papers         |"
+   ],
+   [
+    "L12",
+    "Place: Regional Claims Hub",
+    "Place: Regional Claims Hub"
+   ],
+   [
+    "L13",
+    "Dated: 08/06/2025",
+    "Dated: 08/06/2025"
+   ],
+   [
+    "L14",
+    "Authorised Signatory",
+    "Authorised Signatory"
+   ]
+  ],
+  "dates": {
+   "D1": "03/05/2025",
+   "D2": "07/05/2025",
+   "D3": "08/06/2025"
+  },
+  "cites": {
+   "C1": "Section 4(v)"
+  },
+  "masked_text": "STATEMENT OF CLAIM ASSESSMENT\n\nPARTICULARS            | REMARKS\n-----------------------+-----------------------------------------\nName of insured        | [PERSON 1]\nPolicy                 | [POLICY 1]\nClaim                  | [CLAIM 1]\nPeriod of stay         | 03/05/2025 to 07/05/2025\nOutcome                | Repudiated\nAssessor's note        | The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.\nTerms applied          | Please read Section 4(v) of the policy wording, under which the claim is not payable.\nFurther papers         | \n\nPlace: Regional Claims Hub\nDated: 08/06/2025\n\nAuthorised Signatory",
+  "hidden": 3,
+  "marks": {
+   "reason": "L9",
+   "cited": "L10",
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "id": "blind2-099",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Anirban Chattopadhyay"
+ ],
+ "page": {
+  "reason": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+  "cited": "Section 6(ii)",
+  "status": "cited",
+  "clause": "Section 6(ii)",
+  "clause_text": "If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-05-11",
+  "safe_date": "2027-05-10"
+ },
+ "masked": {
+  "[PERSON 1]": "Anirban Chattopadhyay",
+  "[CLAIM 1]": "CLM30404484",
+  "[POLICY 1]": "P/533814/24"
+ },
+ "calls": [
+  {
+   "key": "b6583e8a579bbe31aa7d1cc004338e5d1fe1d3e8df78979301d6cec5f0c32482",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: OFFICE OF THE DIVISIONAL MANAGER\nL2: HEALTH VERTICAL\nL3: File No. [CLAIM 1]\nL4: MEMORANDUM\nL5: Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026.\nL6: The matter was placed before the Claims Review Committee at its sitting held on 10.05.2026.\nL7: The Committee has not found it possible to recommend payment.\nL8: The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.\nL9: The decision has been taken in terms of Section 6(ii) of your policy.\nL10: This memorandum is issued on 11.05.2026 with the approval of the competent authority.\nL11: Sd/-\nL12: Administrative Officer\nL13: Copy to: Branch Office, for information and record.\n\nDATES\nD1: 17.03.2026   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026.\"\nD2: 19.03.2026   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026.\"\nD3: 10.05.2026   in: \"2. The matter was placed before the Claims Review Committee at its sitting held on 10.05.2026.\"\nD4: 11.05.2026   in: \"5. This memorandum is issued on 11.05.2026 with the approval of the competent authority.\"\n\nCLAUSE NUMBERS\nC1: Section 6(ii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Claim rejected due to forged or fraudulent hospital records (made-up discharge stamp).",
+    "reason": "L8",
+    "clause": "C1",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "f2af1fcbc3ee287f135d60b29f19e3334e2503fb911087cb1998ebfd945f7aa3",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "papers_fault"
+   }
+  },
+  {
+   "key": "60ac3f79ba3bc87dde50087f7b4b53fadf2beb7a5431c32279cff8f6aa94f220",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Fraudulent or forged documentation in a claim",
+    "clause": "Section 6(ii)"
+   }
+  }
+ ],
+ "seconds": 8.4,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "OFFICE OF THE DIVISIONAL MANAGER",
+    "OFFICE OF THE DIVISIONAL MANAGER"
+   ],
+   [
+    "L2",
+    "HEALTH VERTICAL",
+    "HEALTH VERTICAL"
+   ],
+   [
+    "L3",
+    "File No. CLM30404484",
+    "File No. [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "MEMORANDUM",
+    "MEMORANDUM"
+   ],
+   [
+    "L5",
+    "Shri/Smt Anirban Chattopadhyay, holder of policy P/533814/24, has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026.",
+    "Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026."
+   ],
+   [
+    "L6",
+    "The matter was placed before the Claims Review Committee at its sitting held on 10.05.2026.",
+    "The matter was placed before the Claims Review Committee at its sitting held on 10.05.2026."
+   ],
+   [
+    "L7",
+    "The Committee has not found it possible to recommend payment.",
+    "The Committee has not found it possible to recommend payment."
+   ],
+   [
+    "L8",
+    "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+    "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp."
+   ],
+   [
+    "L9",
+    "The decision has been taken in terms of Section 6(ii) of your policy.",
+    "The decision has been taken in terms of Section 6(ii) of your policy."
+   ],
+   [
+    "L10",
+    "This memorandum is issued on 11.05.2026 with the approval of the competent authority.",
+    "This memorandum is issued on 11.05.2026 with the approval of the competent authority."
+   ],
+   [
+    "L11",
+    "Sd/-",
+    "Sd/-"
+   ],
+   [
+    "L12",
+    "Administrative Officer",
+    "Administrative Officer"
+   ],
+   [
+    "L13",
+    "Copy to: Branch Office, for information and record.",
+    "Copy to: Branch Office, for information and record."
+   ]
+  ],
+  "dates": {
+   "D1": "17.03.2026",
+   "D2": "19.03.2026",
+   "D3": "10.05.2026",
+   "D4": "11.05.2026"
+  },
+  "cites": {
+   "C1": "Section 6(ii)"
+  },
+  "masked_text": "OFFICE OF THE DIVISIONAL MANAGER\nHEALTH VERTICAL\n\nFile No. [CLAIM 1]\n\nMEMORANDUM\n\n1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 17.03.2026 to 19.03.2026.\n\n2. The matter was placed before the Claims Review Committee at its sitting held on 10.05.2026.\n\n3. The Committee has not found it possible to recommend payment. The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.\n\n4. The decision has been taken in terms of Section 6(ii) of your policy.\n\n5. This memorandum is issued on 11.05.2026 with the approval of the competent authority.\n\n\n\nSd/-\nAdministrative Officer\n\nCopy to: Branch Office, for information and record.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L8",
+   "cited": "L9",
+   "letter_date": "D4"
+  },
+  "cited_clause": "Section 6(ii)"
+ }
+}

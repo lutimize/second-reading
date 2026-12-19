@@ -1,0 +1,279 @@
+{
+ "id": "blind2-012",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Raghunath Deshpande"
+ ],
+ "page": {
+  "reason": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+  "cited": "clause 5.1.2",
+  "status": "cited, but it is about something else",
+  "clause": "2.1.3",
+  "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+  "says": null,
+  "check": null,
+  "documents": "Kindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office.",
+  "letter_date": "2026-03-15",
+  "safe_date": "2027-03-14"
+ },
+ "masked": {
+  "[PERSON 1]": "Raghunath Deshpande",
+  "[CLAIM 1]": "CLM72945695",
+  "[POLICY 1]": "P/178754/50"
+ },
+ "calls": [
+  {
+   "key": "e5f3f0612d24986d5c4d88663eee73494cdf791cb126b12488fcb14ac0492b4a",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: From: Health Claims Desk\nL2: To: [PERSON 1]\nL3: Sent: 15.03.2026\nL4: Subject: Update on your claim [CLAIM 1]\nL5: Hello,\nL6: Thank you for your patience.\nL7: We opened your file on 13.03.2026 and have now finished looking at it.\nL8: As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.\nL9: This falls under clause 5.1.2 of the terms and conditions issued to you along with the schedule.\nL10: This means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under [POLICY 1].\nL11: Kindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office.\nL12: This mailbox is not monitored, so please do not reply to this e-mail.\nL13: You can raise a ticket from the Help page of the customer portal.\nL14: Team Health Claims\n\nDATES\nD1: 15.03.2026   in: \"Sent: 15.03.2026\"\nD2: 13.03.2026   in: \"Thank you for your patience. We opened your file on 13.03.2026 and have now finished looking at it.\"\nD3: 05.02.2026   in: \"This means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under [POLICY 1].\"\nD4: 12.02.2026   in: \"This means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under [POLICY 1].\"\n\nCLAUSE NUMBERS\nC1: clause 5.1.2",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient's stay was deemed insufficient for proper admission (only 14 hours).",
+    "reason": "L8",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "L11"
+   }
+  },
+  {
+   "key": "c00363a7d59eba1e556d2c664dcf74f8e139e8820441aeb7ac43fd266ec2e965",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "fcb3048a926205c4ea1b03011af0516fb88d9216ca887043fb6bd6e67f39a64d",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nAs per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Short hospital stay (less than 24 hours) not meeting in-patient criteria",
+    "clause": "2.1.3"
+   }
+  }
+ ],
+ "seconds": 9.1,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "From: Health Claims Desk",
+    "From: Health Claims Desk"
+   ],
+   [
+    "L2",
+    "To: Raghunath Deshpande",
+    "To: [PERSON 1]"
+   ],
+   [
+    "L3",
+    "Sent: 15.03.2026",
+    "Sent: 15.03.2026"
+   ],
+   [
+    "L4",
+    "Subject: Update on your claim CLM72945695",
+    "Subject: Update on your claim [CLAIM 1]"
+   ],
+   [
+    "L5",
+    "Hello,",
+    "Hello,"
+   ],
+   [
+    "L6",
+    "Thank you for your patience.",
+    "Thank you for your patience."
+   ],
+   [
+    "L7",
+    "We opened your file on 13.03.2026 and have now finished looking at it.",
+    "We opened your file on 13.03.2026 and have now finished looking at it."
+   ],
+   [
+    "L8",
+    "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+    "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission."
+   ],
+   [
+    "L9",
+    "This falls under clause 5.1.2 of the terms and conditions issued to you along with the schedule.",
+    "This falls under clause 5.1.2 of the terms and conditions issued to you along with the schedule."
+   ],
+   [
+    "L10",
+    "This means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under P/178754/50.",
+    "This means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under [POLICY 1]."
+   ],
+   [
+    "L11",
+    "Kindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office.",
+    "Kindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office."
+   ],
+   [
+    "L12",
+    "This mailbox is not monitored, so please do not reply to this e-mail.",
+    "This mailbox is not monitored, so please do not reply to this e-mail."
+   ],
+   [
+    "L13",
+    "You can raise a ticket from the Help page of the customer portal.",
+    "You can raise a ticket from the Help page of the customer portal."
+   ],
+   [
+    "L14",
+    "Team Health Claims",
+    "Team Health Claims"
+   ]
+  ],
+  "dates": {
+   "D1": "15.03.2026",
+   "D2": "13.03.2026",
+   "D3": "05.02.2026",
+   "D4": "12.02.2026"
+  },
+  "cites": {
+   "C1": "clause 5.1.2"
+  },
+  "masked_text": "From: Health Claims Desk\nTo: [PERSON 1]\nSent: 15.03.2026\nSubject: Update on your claim [CLAIM 1]\n\nHello,\n\nThank you for your patience. We opened your file on 13.03.2026 and have now finished looking at it.\n\nAs per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission. This falls under clause 5.1.2 of the terms and conditions issued to you along with the schedule.\n\nThis means that no payment will be made for the stay between 05.02.2026 and 12.02.2026 under [POLICY 1].\n\nKindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office.\n\nThis mailbox is not monitored, so please do not reply to this e-mail. You can raise a ticket from the Help page of the customer portal.\n\nTeam Health Claims",
+  "hidden": 3,
+  "marks": {
+   "reason": "L8",
+   "cited": "L9",
+   "documents": "L11",
+   "letter_date": "D1"
+  },
+  "cited_clause": "5.1.2"
+ }
+}

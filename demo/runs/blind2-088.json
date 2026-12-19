@@ -1,0 +1,461 @@
+{
+ "id": "blind2-088",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Anirban Chattopadhyay"
+ ],
+ "page": {
+  "reason": null,
+  "cited": null,
+  "status": "no clause given",
+  "clause": null,
+  "clause_text": null,
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-01-12",
+  "safe_date": "2026-01-11"
+ },
+ "masked": {
+  "[PERSON 1]": "Anirban Chattopadhyay",
+  "[CLAIM 1]": "CLM68081477",
+  "[POLICY 1]": "P/487311/68"
+ },
+ "calls": [
+  {
+   "key": "05444c8dc765221b666c54b7a3e9a0c62b7eeeb6532e4ec37b64ee72ae511ef7",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: OFFICE OF THE DIVISIONAL MANAGER\nL2: HEALTH VERTICAL\nL3: File No. [CLAIM 1]\nL4: MEMORANDUM\nL5: Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\nL6: The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.\nL7: The Committee has not found it possible to recommend payment.\nL8: The decision is in line with the conditions on which the insurance was issued.\nL9: This memorandum is issued on 12.01.2025 with the approval of the competent authority.\nL10: Sd/-\nL11: Administrative Officer\nL12: Copy to: Branch Office, for information and record.\n\nDATES\nD1: 31.10.2024   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\"\nD2: 04.11.2024   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\"\nD3: 13.12.2024   in: \"2. The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.\"\nD4: 12.01.2025   in: \"5. This memorandum is issued on 12.01.2025 with the approval of the competent authority.\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Claim denied due to non-compliance with policy conditions during the specified dates.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D4",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "87384189a5e2b6c02dada91b3cfdc52ed829aa4be3456c1ad9127de790f52f37",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "OFFICE OF THE DIVISIONAL MANAGER",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {}
+  },
+  {
+   "key": "577e7b4ba9d45fc30f46f719a578ab1b75f4c048a6bc07e3cfe46c9a2a4ea8a8",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "stay"
+   }
+  },
+  {
+   "key": "16e66115de838299b368b3c558959046fd6285ee4e3eeac03036ec42d10c5b6f",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "2f07ac69d191eca7c8c642ba45b2e5fb5644752484c9212c253ff47e796fcf09",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The Committee has not found it possible to recommend payment.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "refusal"
+   }
+  },
+  {
+   "key": "bdf998bf853bc1a446124b50d90e1e832ae6987c15e8f683a1c82cfd58f43fbf",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The decision is in line with the conditions on which the insurance was issued.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "c7bd2544b389d5c401cebe49c798cf8a9d89f5c7b122952e48bb14c45e3d5303",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "This memorandum is issued on 12.01.2025 with the approval of the competent authority.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "26c77bc6d8b4f49c9727917dece94484b0434852790b198cf2f6618d760922d6",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Copy to: Branch Office, for information and record.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "9a3ee263ac57afda11c74660a4604a503ad910a183fbafa920b15b1a57159a56",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: OFFICE OF THE DIVISIONAL MANAGER\nL6: The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.\nL7: The Committee has not found it possible to recommend payment.\nL8: The decision is in line with the conditions on which the insurance was issued.\n\nDATES\nD1: 31.10.2024   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\"\nD2: 04.11.2024   in: \"1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\"\nD3: 13.12.2024   in: \"2. The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.\"\nD4: 12.01.2025   in: \"5. This memorandum is issued on 12.01.2025 with the approval of the competent authority.\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L6",
+       "L7",
+       "L8",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "D4",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L6",
+       "L7",
+       "L8",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment deemed non-covered under policy terms, likely due to pre-existing condition or lack of pre-authorization.",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "none",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 17.7,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "OFFICE OF THE DIVISIONAL MANAGER",
+    "OFFICE OF THE DIVISIONAL MANAGER"
+   ],
+   [
+    "L2",
+    "HEALTH VERTICAL",
+    "HEALTH VERTICAL"
+   ],
+   [
+    "L3",
+    "File No. CLM68081477",
+    "File No. [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "MEMORANDUM",
+    "MEMORANDUM"
+   ],
+   [
+    "L5",
+    "Shri/Smt Anirban Chattopadhyay, holder of policy P/487311/68, has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.",
+    "Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024."
+   ],
+   [
+    "L6",
+    "The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.",
+    "The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024."
+   ],
+   [
+    "L7",
+    "The Committee has not found it possible to recommend payment.",
+    "The Committee has not found it possible to recommend payment."
+   ],
+   [
+    "L8",
+    "The decision is in line with the conditions on which the insurance was issued.",
+    "The decision is in line with the conditions on which the insurance was issued."
+   ],
+   [
+    "L9",
+    "This memorandum is issued on 12.01.2025 with the approval of the competent authority.",
+    "This memorandum is issued on 12.01.2025 with the approval of the competent authority."
+   ],
+   [
+    "L10",
+    "Sd/-",
+    "Sd/-"
+   ],
+   [
+    "L11",
+    "Administrative Officer",
+    "Administrative Officer"
+   ],
+   [
+    "L12",
+    "Copy to: Branch Office, for information and record.",
+    "Copy to: Branch Office, for information and record."
+   ]
+  ],
+  "dates": {
+   "D1": "31.10.2024",
+   "D2": "04.11.2024",
+   "D3": "13.12.2024",
+   "D4": "12.01.2025"
+  },
+  "cites": {},
+  "masked_text": "OFFICE OF THE DIVISIONAL MANAGER\nHEALTH VERTICAL\n\nFile No. [CLAIM 1]\n\nMEMORANDUM\n\n1. Shri/Smt [PERSON 1], holder of policy [POLICY 1], has preferred a claim for hospital expenses for the period 31.10.2024 to 04.11.2024.\n\n2. The matter was placed before the Claims Review Committee at its sitting held on 13.12.2024.\n\n3. The Committee has not found it possible to recommend payment. \n\n4. The decision is in line with the conditions on which the insurance was issued.\n\n5. This memorandum is issued on 12.01.2025 with the approval of the competent authority.\n\n\n\nSd/-\nAdministrative Officer\n\nCopy to: Branch Office, for information and record.",
+  "hidden": 3,
+  "marks": {
+   "letter_date": "D4"
+  },
+  "cited_clause": null
+ }
+}

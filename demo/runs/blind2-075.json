@@ -1,0 +1,298 @@
+{
+ "id": "blind2-075",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Farzana Qureshi"
+ ],
+ "page": {
+  "reason": "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+  "cited": "clause 5.2.3",
+  "status": "cited",
+  "clause": "5.2.3",
+  "clause_text": "The company must be given notice of a planned admission at least 72 hours beforehand.",
+  "says": null,
+  "check": null,
+  "documents": "If you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it.",
+  "letter_date": "2025-07-16",
+  "safe_date": "2026-07-15"
+ },
+ "masked": {
+  "[PERSON 1]": "Farzana Qureshi",
+  "[CLAIM 1]": "CLM14803027",
+  "[POLICY 1]": "P/710925/73"
+ },
+ "calls": [
+  {
+   "key": "024c8a009c2cb76ac9260da9730f08a012c10a4e26ff8509ccc39566afd33aba",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: REGRET LETTER\nL2: Claim: [CLAIM 1]                                   Date: 16-07-2025\nL3: Policy: [POLICY 1]\nL4: Dear [PERSON 1],\nL5: Your request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below.\nL6: No call, mail or form was received from your side before the elective sinus surgery was taken up.\nL7: Please read clause 5.2.3 of the policy wording, under which the claim is not payable.\nL8: If you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it.\nL9: Assuring you of our best services at all times.\nL10: Claims Processing Centre\nL11: ____________________________________________\nL12: Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search\nL13: Insurance is the subject matter of solicitation.\nL14: For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.\nL15: BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS.\nL16: IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums.\nL17: Public receiving such phone calls are requested to lodge a police complaint.\n\nDATES\nD1: 16-07-2025   in: \"Claim: [CLAIM 1]                                   Date: 16-07-2025\"\nD2: 14-06-2025   in: \"Your request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below.\"\nD3: 15-06-2025   in: \"Your request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below.\"\n\nCLAUSE NUMBERS\nC1: clause 5.2.3",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "L17",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "L17",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Elective sinus surgery was performed without prior authorization or notice from the insured.",
+    "reason": "L6",
+    "clause": "C1",
+    "letter_date": "D1",
+    "documents": "L8"
+   }
+  },
+  {
+   "key": "2b539211f6d5ea84128b7f7068e0c40e897893caec64fce5c967c470b6532629",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "papers_fault"
+   }
+  },
+  {
+   "key": "2d68cac60693833b87c2a6405b936be29d584058df3f241a798b993649e68258",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nNo call, mail or form was received from your side before the elective sinus surgery was taken up.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Failure to provide prior notice of elective surgery",
+    "clause": "5.2.3"
+   }
+  }
+ ],
+ "seconds": 9.5,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "REGRET LETTER",
+    "REGRET LETTER"
+   ],
+   [
+    "L2",
+    "Claim: CLM14803027                                   Date: 16-07-2025",
+    "Claim: [CLAIM 1]                                   Date: 16-07-2025"
+   ],
+   [
+    "L3",
+    "Policy: P/710925/73",
+    "Policy: [POLICY 1]"
+   ],
+   [
+    "L4",
+    "Dear Farzana Qureshi,",
+    "Dear [PERSON 1],"
+   ],
+   [
+    "L5",
+    "Your request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below.",
+    "Your request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below."
+   ],
+   [
+    "L6",
+    "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+    "No call, mail or form was received from your side before the elective sinus surgery was taken up."
+   ],
+   [
+    "L7",
+    "Please read clause 5.2.3 of the policy wording, under which the claim is not payable.",
+    "Please read clause 5.2.3 of the policy wording, under which the claim is not payable."
+   ],
+   [
+    "L8",
+    "If you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it.",
+    "If you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it."
+   ],
+   [
+    "L9",
+    "Assuring you of our best services at all times.",
+    "Assuring you of our best services at all times."
+   ],
+   [
+    "L10",
+    "Claims Processing Centre",
+    "Claims Processing Centre"
+   ],
+   [
+    "L11",
+    "____________________________________________",
+    "____________________________________________"
+   ],
+   [
+    "L12",
+    "Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search",
+    "Toll-free helpline open on all days | Download our mobile app for e-cards and network hospital search"
+   ],
+   [
+    "L13",
+    "Insurance is the subject matter of solicitation.",
+    "Insurance is the subject matter of solicitation."
+   ],
+   [
+    "L14",
+    "For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.",
+    "For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale."
+   ],
+   [
+    "L15",
+    "BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS.",
+    "BEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS."
+   ],
+   [
+    "L16",
+    "IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums.",
+    "IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums."
+   ],
+   [
+    "L17",
+    "Public receiving such phone calls are requested to lodge a police complaint.",
+    "Public receiving such phone calls are requested to lodge a police complaint."
+   ]
+  ],
+  "dates": {
+   "D1": "16-07-2025",
+   "D2": "14-06-2025",
+   "D3": "15-06-2025"
+  },
+  "cites": {
+   "C1": "clause 5.2.3"
+  },
+  "masked_text": "REGRET LETTER\n\nClaim: [CLAIM 1]                                   Date: 16-07-2025\nPolicy: [POLICY 1]\n\nDear [PERSON 1],\n\nYour request for payment of the hospital expenses incurred from 14-06-2025 to 15-06-2025 has been declined for the reason stated below.\n\nNo call, mail or form was received from your side before the elective sinus surgery was taken up.\n\nPlease read clause 5.2.3 of the policy wording, under which the claim is not payable.\n\nIf you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it.\n\nAssuring you of our best services at all times.\n\nClaims Processing Centre\n\n____________________________________________\nToll-free helpline open on all days | Download our mobile app for e-cards and network hospital search\nInsurance is the subject matter of solicitation. For more details on risk factors, terms and conditions please read the sales brochure carefully before concluding a sale.\nBEWARE OF SPURIOUS PHONE CALLS AND FICTITIOUS OFFERS. IRDAI is not involved in activities like selling insurance policies, announcing bonus or investment of premiums. Public receiving such phone calls are requested to lodge a police complaint.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L6",
+   "cited": "L7",
+   "documents": "L8",
+   "letter_date": "D1"
+  },
+  "cited_clause": "5.2.3"
+ }
+}

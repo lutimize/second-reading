@@ -1,0 +1,328 @@
+{
+ "id": "blind2-033",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Thangam Muthuvel"
+ ],
+ "page": {
+  "reason": "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+  "cited": "Section 3(iv)",
+  "status": "cited, reason not found",
+  "clause": "Section 3(iv)",
+  "clause_text": "Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.",
+  "says": null,
+  "check": null,
+  "documents": "Kindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office.",
+  "letter_date": null,
+  "safe_date": null
+ },
+ "masked": {
+  "[PERSON 1]": "Thangam Muthuvel",
+  "[CLAIM 1]": "CLM88549458",
+  "[POLICY 1]": "P/692949/50"
+ },
+ "calls": [
+  {
+   "key": "367eccbce9d3eba95a05f7f794e2d918bd0dc8467d53c1f10169e5c63fc8d517",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\nL2: (Third Party Administrator, for and on behalf of the insurer)\nL3: Our Ref.: [CLAIM 1]\nL4: Letter Dt.: [illegible]\nL5: Kind Attn.: [PERSON 1]\nL6: Sub.: Claim lodged under [POLICY 1]\nL7: Respected Sir/Madam,\nL8: This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.2025.\nL9: We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\nL10: The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.\nL11: We invite your attention to Section 3(iv), which governs the matter.\nL12: The insurer has accordingly expressed its inability to pay the claim.\nL13: Kindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office.\nL14: Please note that we are only a facilitator and the final decision on any claim rests with the insurer.\nL15: Thanking you,\nL16: For Sahayak Health Services (TPA) Pvt Ltd\nL17: Claims Executive\n\nDATES\nD1: 28.05.2025   in: \"This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.202\"\nD2: 29.04.2025   in: \"This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.202\"\nD3: 04.05.2025   in: \"This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.202\"\n\nCLAUSE NUMBERS\nC1: Section 3(iv)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "L17",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "L16",
+       "L17",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment was deemed non-medical (nature cure resort stay with non-medical therapies).",
+    "reason": "L10",
+    "clause": "C1",
+    "letter_date": "none",
+    "documents": "L13"
+   }
+  },
+  {
+   "key": "e5b5dadec5cd8ab3a6a600d8ca130c9791a3b5e34514ec386a79110ea68a4d05",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "a218d77aa6b7885b9cac3d54505e66bf49e9d1f40175a707b40fb843553ee1f7",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {}
+  },
+  {
+   "key": "fec9d4898b8efb912351f41d8b12fb4502d665ce8904a97d8a2b5c1fc8e9ac52",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {}
+  }
+ ],
+ "seconds": 15.2,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED",
+    "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED"
+   ],
+   [
+    "L2",
+    "(Third Party Administrator, for and on behalf of the insurer)",
+    "(Third Party Administrator, for and on behalf of the insurer)"
+   ],
+   [
+    "L3",
+    "Our Ref.: CLM88549458",
+    "Our Ref.: [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Letter Dt.: [illegible]",
+    "Letter Dt.: [illegible]"
+   ],
+   [
+    "L5",
+    "Kind Attn.: Thangam Muthuvel",
+    "Kind Attn.: [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Sub.: Claim lodged under P/692949/50",
+    "Sub.: Claim lodged under [POLICY 1]"
+   ],
+   [
+    "L7",
+    "Respected Sir/Madam,",
+    "Respected Sir/Madam,"
+   ],
+   [
+    "L8",
+    "This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.2025.",
+    "This has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.2025."
+   ],
+   [
+    "L9",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.",
+    "We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under."
+   ],
+   [
+    "L10",
+    "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+    "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness."
+   ],
+   [
+    "L11",
+    "We invite your attention to Section 3(iv), which governs the matter.",
+    "We invite your attention to Section 3(iv), which governs the matter."
+   ],
+   [
+    "L12",
+    "The insurer has accordingly expressed its inability to pay the claim.",
+    "The insurer has accordingly expressed its inability to pay the claim."
+   ],
+   [
+    "L13",
+    "Kindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office.",
+    "Kindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office."
+   ],
+   [
+    "L14",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer.",
+    "Please note that we are only a facilitator and the final decision on any claim rests with the insurer."
+   ],
+   [
+    "L15",
+    "Thanking you,",
+    "Thanking you,"
+   ],
+   [
+    "L16",
+    "For Sahayak Health Services (TPA) Pvt Ltd",
+    "For Sahayak Health Services (TPA) Pvt Ltd"
+   ],
+   [
+    "L17",
+    "Claims Executive",
+    "Claims Executive"
+   ]
+  ],
+  "dates": {
+   "D1": "28.05.2025",
+   "D2": "29.04.2025",
+   "D3": "04.05.2025"
+  },
+  "cites": {
+   "C1": "Section 3(iv)"
+  },
+  "masked_text": "SAHAYAK HEALTH SERVICES (TPA) PRIVATE LIMITED\n(Third Party Administrator, for and on behalf of the insurer)\n\nOur Ref.: [CLAIM 1]\nLetter Dt.: [illegible]\n\nKind Attn.: [PERSON 1]\n\nSub.: Claim lodged under [POLICY 1]\n\nRespected Sir/Madam,\n\nThis has reference to the documents received at our office on 28.05.2025 in connection with the hospitalisation from 29.04.2025 to 04.05.2025. We have scrutinised the same and placed our findings before the insurer, who has directed us to convey as under.\n\nThe stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.\nWe invite your attention to Section 3(iv), which governs the matter.\n\nThe insurer has accordingly expressed its inability to pay the claim.\n\nKindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office.\n\nPlease note that we are only a facilitator and the final decision on any claim rests with the insurer.\n\nThanking you,\nFor Sahayak Health Services (TPA) Pvt Ltd\nClaims Executive",
+  "hidden": 3,
+  "marks": {
+   "reason": "L10",
+   "cited": "L11",
+   "documents": "L13"
+  },
+  "cited_clause": "Section 3(iv)"
+ }
+}

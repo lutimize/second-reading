@@ -1,0 +1,513 @@
+{
+ "id": "blind2-016",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Venkata Ramana Pasupuleti"
+ ],
+ "page": {
+  "reason": "After careful consideration the claim has been found to be inadmissible and our file is being closed.",
+  "cited": null,
+  "status": "no clause given",
+  "clause": "Section 1(iii)",
+  "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+  "says": null,
+  "check": null,
+  "documents": "If you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it.",
+  "letter_date": "2026-06-29",
+  "safe_date": "2027-06-28"
+ },
+ "masked": {
+  "[PERSON 1]": "Venkata Ramana Pasupuleti",
+  "[CLAIM 1]": "CLM65312671",
+  "[POLICY 1]": "P/165088/76"
+ },
+ "calls": [
+  {
+   "key": "e683f056070f831641cbefc93158f216b5b5bd39d28fd6ae6f3ad894e5cbb775",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: Dear [PERSON 1],\nL2: Greetings from the claims family!\nL3: At the outset we wish to thank you for the trust that you have placed in us.\nL4: It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.\nL5: Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.\nL6: We take this responsibility seriously, because we know that behind each file there is a family.\nL7: It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you hold the policy [POLICY 1].\nL8: After careful consideration the claim has been found to be inadmissible and our file is being closed.\nL9: The claim is not admissible as per policy terms and conditions.\nL10: If you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it.\nL11: We understand that this is not the answer you had hoped for, and we wish the patient good health.\nL12: Warm regards,\nL13: Head, Customer Claims\nL14: Letter issued on 29.06.2026\n\nDATES\nD1: 09.04.2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you\"\nD2: 11.04.2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you\"\nD3: 29.06.2026   in: \"Letter issued on 29.06.2026\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment was deemed not covered under policy terms",
+    "reason": "none",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "L10"
+   }
+  },
+  {
+   "key": "ee6d9c3f2248599ac7718353d73ae3d0e80b9a0ffda765de2358d8c802d33a7e",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Greetings from the claims family!",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "50449df8e422a59d1975c891515a9c52124b5b045f7f5992516b13743036265b",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "At the outset we wish to thank you for the trust that you have placed in us.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "f88ab44cd8f154775a1c69506d83c59a503e533588886615c759863d4970fed0",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "82adfabf0a9d98cc498d5f1399359589a3921e85ac36e15a148227c5b53dab07",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "bf4da79c1142bc454464e702e06f2200d96e64fa5a60967d7506c81900476b8f",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "We take this responsibility seriously, because we know that behind each file there is a family.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "ff6bc6b0e09e0065c68c6d5af62465031e4f80b703775f72427c5445f1eaa7b1",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you hold the policy [POLICY 1].",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "stay"
+   }
+  },
+  {
+   "key": "423ce90346d58cab89237e80a8340781dcac2df3bd4cffb26ebe943bfd91e18e",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "After careful consideration the claim has been found to be inadmissible and our file is being closed.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "refusal"
+   }
+  },
+  {
+   "key": "5209d439a5bda2166f5f829ff3274b915cf9373d8e495247a4f1cf4b9f5b587a",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "We understand that this is not the answer you had hoped for, and we wish the patient good health.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "69d94299f1147b282f2460d15495a9f8244c4530c5e939a0c24ccf80a54dba34",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Letter issued on 29.06.2026",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "a584426ee6074805786471377d19f1655ee1e3824058729de6d8e7b39f077883",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nAfter careful consideration the claim has been found to be inadmissible and our file is being closed.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Claim involves a **close relative** of the insured person treating the insured’s condition",
+    "clause": "Section 1(iii)"
+   }
+  }
+ ],
+ "seconds": 16.4,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "Dear Venkata Ramana Pasupuleti,",
+    "Dear [PERSON 1],"
+   ],
+   [
+    "L2",
+    "Greetings from the claims family!",
+    "Greetings from the claims family!"
+   ],
+   [
+    "L3",
+    "At the outset we wish to thank you for the trust that you have placed in us.",
+    "At the outset we wish to thank you for the trust that you have placed in us."
+   ],
+   [
+    "L4",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner."
+   ],
+   [
+    "L5",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed."
+   ],
+   [
+    "L6",
+    "We take this responsibility seriously, because we know that behind each file there is a family.",
+    "We take this responsibility seriously, because we know that behind each file there is a family."
+   ],
+   [
+    "L7",
+    "It is with this approach that we have considered your claim CLM65312671 for the treatment taken from 09.04.2026 till 11.04.2026, for which you hold the policy P/165088/76.",
+    "It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you hold the policy [POLICY 1]."
+   ],
+   [
+    "L8",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed.",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed."
+   ],
+   [
+    "L9",
+    "The claim is not admissible as per policy terms and conditions.",
+    "The claim is not admissible as per policy terms and conditions."
+   ],
+   [
+    "L10",
+    "If you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it.",
+    "If you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it."
+   ],
+   [
+    "L11",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health.",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health."
+   ],
+   [
+    "L12",
+    "Warm regards,",
+    "Warm regards,"
+   ],
+   [
+    "L13",
+    "Head, Customer Claims",
+    "Head, Customer Claims"
+   ],
+   [
+    "L14",
+    "Letter issued on 29.06.2026",
+    "Letter issued on 29.06.2026"
+   ]
+  ],
+  "dates": {
+   "D1": "09.04.2026",
+   "D2": "11.04.2026",
+   "D3": "29.06.2026"
+  },
+  "cites": {},
+  "masked_text": "Dear [PERSON 1],\n\nGreetings from the claims family!\n\nAt the outset we wish to thank you for the trust that you have placed in us. It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner. Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed. We take this responsibility seriously, because we know that behind each file there is a family.\n\nIt is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 09.04.2026 till 11.04.2026, for which you hold the policy [POLICY 1]. After careful consideration the claim has been found to be inadmissible and our file is being closed.\n\nThe claim is not admissible as per policy terms and conditions. \n\nIf you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it.\n\nWe understand that this is not the answer you had hoped for, and we wish the patient good health.\n\nWarm regards,\nHead, Customer Claims\n\nLetter issued on 29.06.2026",
+  "hidden": 3,
+  "marks": {
+   "reason": "L8",
+   "documents": "L10",
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

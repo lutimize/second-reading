@@ -1,0 +1,367 @@
+{
+ "id": "blind2-057",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Lalrinpuii Sailo"
+ ],
+ "page": {
+  "reason": null,
+  "cited": "Section 5(iv)",
+  "status": "cited, reason not found",
+  "clause": "Section 5(iv)",
+  "clause_text": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+  "says": null,
+  "check": null,
+  "documents": "Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+  "letter_date": "2025-06-18",
+  "safe_date": "2026-06-17"
+ },
+ "masked": {
+  "[PERSON 1]": "Lalrinpuii Sailo",
+  "[CLAIM 1]": "CLM48252991",
+  "[POLICY 1]": "P/307913/58"
+ },
+ "calls": [
+  {
+   "key": "4911f7314b8c268f933e4d90acd32816d4d1026ddf4b9a5e24e384370c492d62",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED.\nL2: Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.\nL3: The provision attracted in the present case is Section 5(iv).\nL4: Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.\nL5: Msg sent 18/06/2025.\nL6: For details login to our app or call the helpline.\nL7: Do not share OTP with anyone. -HLTCLM\n\nDATES\nD1: 15/03/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\nD2: 22/03/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\nD3: 18/06/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\n\nCLAUSE NUMBERS\nC1: Section 5(iv)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient refused to provide statement during field verification, leading to claim rejection.",
+    "reason": "none",
+    "clause": "C1",
+    "letter_date": "D3",
+    "documents": "L4"
+   }
+  },
+  {
+   "key": "f37be8fff434ed75224413b278d41f2788e704a69e0502017aa1c1ab619da59c",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "refusal"
+   }
+  },
+  {
+   "key": "e4696269235c1589ed4d1e66e9c3bd25591f1f5612f85bbb19c7e3ee89b411cc",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {}
+  },
+  {
+   "key": "75cbdfe686eea2629c2d81cf59d6a3ea2c2b310097424d8f310ca9a8368800a8",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The provision attracted in the present case is Section 5(iv).",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "terms"
+   }
+  },
+  {
+   "key": "3356e3a50474c8321887e99069dcba764f23034759515152a42d0caad91a2b1a",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "For details login to our app or call the helpline.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "ce8b3ddce9fe42e745ef581767e98cd67c22e436ab66e482411bb8459dcd008d",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Do not share OTP with anyone. -HLTCLM",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "contact"
+   }
+  },
+  {
+   "key": "7e73f766d760382ee1a0f01a111523ba306a493c2b872032f8c41e393bc08d0c",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED.\nL2: Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.\nL3: The provision attracted in the present case is Section 5(iv).\n\nDATES\nD1: 15/03/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\nD2: 22/03/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\nD3: 18/06/2025   in: \"Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your hous\"\n\nCLAUSE NUMBERS\nC1: Section 5(iv)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient refused to provide statement during field officer visits, preventing verification of hospitalization details.",
+    "reason": "none",
+    "clause": "C1",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  }
+ ],
+ "seconds": 17.9,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "Dear Lalrinpuii Sailo, ur claim CLM48252991 (policy P/307913/58, hosp stay 15/03/2025 to 22/03/2025) is REJECTED.",
+    "Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED."
+   ],
+   [
+    "L2",
+    "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.",
+    "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given."
+   ],
+   [
+    "L3",
+    "The provision attracted in the present case is Section 5(iv).",
+    "The provision attracted in the present case is Section 5(iv)."
+   ],
+   [
+    "L4",
+    "Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest."
+   ],
+   [
+    "L5",
+    "Msg sent 18/06/2025.",
+    "Msg sent 18/06/2025."
+   ],
+   [
+    "L6",
+    "For details login to our app or call the helpline.",
+    "For details login to our app or call the helpline."
+   ],
+   [
+    "L7",
+    "Do not share OTP with anyone. -HLTCLM",
+    "Do not share OTP with anyone. -HLTCLM"
+   ]
+  ],
+  "dates": {
+   "D1": "15/03/2025",
+   "D2": "22/03/2025",
+   "D3": "18/06/2025"
+  },
+  "cites": {
+   "C1": "Section 5(iv)"
+  },
+  "masked_text": "Dear [PERSON 1], ur claim [CLAIM 1] (policy [POLICY 1], hosp stay 15/03/2025 to 22/03/2025) is REJECTED. Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given. The provision attracted in the present case is Section 5(iv). Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest. Msg sent 18/06/2025. For details login to our app or call the helpline. Do not share OTP with anyone. -HLTCLM",
+  "hidden": 3,
+  "marks": {
+   "cited": "L3",
+   "documents": "L4",
+   "letter_date": "D3"
+  },
+  "cited_clause": "Section 5(iv)"
+ }
+}

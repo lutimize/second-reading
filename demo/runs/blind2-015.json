@@ -1,0 +1,276 @@
+{
+ "id": "blind2-015",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Farzana Qureshi"
+ ],
+ "page": {
+  "reason": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+  "cited": "Section 7(iii)",
+  "status": "cited, but it is about something else",
+  "clause": "Section 1(iii)",
+  "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-07-30",
+  "safe_date": "2027-07-29"
+ },
+ "masked": {
+  "[PERSON 1]": "Farzana Qureshi",
+  "[CLAIM 1]": "CLM53829128",
+  "[POLICY 1]": "P/967483/80"
+ },
+ "calls": [
+  {
+   "key": "b25a437bde69028aaf9cbe2acb5f3653dbd93e5c2b9f7cf834df969e9fb7a3b1",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: Dear [PERSON 1],\nL2: Greetings from the claims family!\nL3: At the outset we wish to thank you for the trust that you have placed in us.\nL4: It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.\nL5: Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.\nL6: We take this responsibility seriously, because we know that behind each file there is a family.\nL7: It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 10.05.2026 till 12.05.2026, for which you hold the policy [POLICY 1].\nL8: After careful consideration the claim has been found to be inadmissible and our file is being closed.\nL9: The decision has been taken in terms of Section 7(iii) of your policy.\nL10: The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.\nL11: We understand that this is not the answer you had hoped for, and we wish the patient good health.\nL12: Warm regards,\nL13: Head, Customer Claims\nL14: Letter issued on 30.07.2026\n\nDATES\nD1: 10.05.2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 10.05.2026 till 12.05.2026, for which you\"\nD2: 12.05.2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 10.05.2026 till 12.05.2026, for which you\"\nD3: 30.07.2026   in: \"Letter issued on 30.07.2026\"\n\nCLAUSE NUMBERS\nC1: Section 7(iii)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Treatment provided by the patient's own family member was not reimbursed.",
+    "reason": "L10",
+    "clause": "C1",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "75c13ba5e59e40c7b691b7cbde9342370353a904c7322f0c93c92d3be9f33346",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "e9c5437a8d1f9e2cdddcfd40cd5e5163b98384da9baa82d36b03543569364af2",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nThe person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Treatment by a non-qualified medical practitioner (insured person or close relative)",
+    "clause": "Section 1(iii)"
+   }
+  }
+ ],
+ "seconds": 9.2,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "Dear Farzana Qureshi,",
+    "Dear [PERSON 1],"
+   ],
+   [
+    "L2",
+    "Greetings from the claims family!",
+    "Greetings from the claims family!"
+   ],
+   [
+    "L3",
+    "At the outset we wish to thank you for the trust that you have placed in us.",
+    "At the outset we wish to thank you for the trust that you have placed in us."
+   ],
+   [
+    "L4",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner."
+   ],
+   [
+    "L5",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed."
+   ],
+   [
+    "L6",
+    "We take this responsibility seriously, because we know that behind each file there is a family.",
+    "We take this responsibility seriously, because we know that behind each file there is a family."
+   ],
+   [
+    "L7",
+    "It is with this approach that we have considered your claim CLM53829128 for the treatment taken from 10.05.2026 till 12.05.2026, for which you hold the policy P/967483/80.",
+    "It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 10.05.2026 till 12.05.2026, for which you hold the policy [POLICY 1]."
+   ],
+   [
+    "L8",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed.",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed."
+   ],
+   [
+    "L9",
+    "The decision has been taken in terms of Section 7(iii) of your policy.",
+    "The decision has been taken in terms of Section 7(iii) of your policy."
+   ],
+   [
+    "L10",
+    "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+    "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account."
+   ],
+   [
+    "L11",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health.",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health."
+   ],
+   [
+    "L12",
+    "Warm regards,",
+    "Warm regards,"
+   ],
+   [
+    "L13",
+    "Head, Customer Claims",
+    "Head, Customer Claims"
+   ],
+   [
+    "L14",
+    "Letter issued on 30.07.2026",
+    "Letter issued on 30.07.2026"
+   ]
+  ],
+  "dates": {
+   "D1": "10.05.2026",
+   "D2": "12.05.2026",
+   "D3": "30.07.2026"
+  },
+  "cites": {
+   "C1": "Section 7(iii)"
+  },
+  "masked_text": "Dear [PERSON 1],\n\nGreetings from the claims family!\n\nAt the outset we wish to thank you for the trust that you have placed in us. It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner. Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed. We take this responsibility seriously, because we know that behind each file there is a family.\n\nIt is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from 10.05.2026 till 12.05.2026, for which you hold the policy [POLICY 1]. After careful consideration the claim has been found to be inadmissible and our file is being closed.\n\nThe decision has been taken in terms of Section 7(iii) of your policy. The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.\n\n\n\nWe understand that this is not the answer you had hoped for, and we wish the patient good health.\n\nWarm regards,\nHead, Customer Claims\n\nLetter issued on 30.07.2026",
+  "hidden": 3,
+  "marks": {
+   "cited": "L9",
+   "reason": "L10",
+   "letter_date": "D3"
+  },
+  "cited_clause": "Section 7(iii)"
+ }
+}

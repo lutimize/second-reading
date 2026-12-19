@@ -1,0 +1,272 @@
+{
+ "id": "blind2-069",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Raghunath Deshpande"
+ ],
+ "page": {
+  "reason": "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+  "cited": null,
+  "status": "no clause given",
+  "clause": "4.3.4",
+  "clause_text": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-04-07",
+  "safe_date": "2027-04-06"
+ },
+ "masked": {
+  "[PERSON 1]": "Raghunath Deshpande",
+  "[CLAIM 1]": "CLM51670459",
+  "[POLICY 1]": "P/725252/66"
+ },
+ "calls": [
+  {
+   "key": "c0d0c4ad1100c3d2f5d28069ced93495218c74457413f735bdc17f9dde2ff5a6",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: Dear [PERSON 1],\nL2: Greetings from the claims family!\nL3: At the outset we wish to thank you for the trust that you have placed in us.\nL4: It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.\nL5: Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.\nL6: We take this responsibility seriously, because we know that behind each file there is a family.\nL7: It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which you hold the policy [POLICY 1].\nL8: After careful consideration the claim has been found to be inadmissible and our file is being closed.\nL9: We regret our inability to settle the claim within the terms of the contract of insurance.\nL10: The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.\nL11: We understand that this is not the answer you had hoped for, and we wish the patient good health.\nL12: Warm regards,\nL13: Head, Customer Claims\nL14: Letter issued on Apr 7, 2026\n\nDATES\nD1: Mar 3, 2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which y\"\nD2: Mar 6, 2026   in: \"It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which y\"\nD3: Apr 7, 2026   in: \"Letter issued on Apr 7, 2026\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Patient was involved in a bank robbery and received a bullet wound during the incident.",
+    "reason": "L10",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "5dcf3a87d4d0343cdfd75a70d6461a022616167cae5f97d63c43d55d465e37ef",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "459d586df6a3c070dd83e3ab63ef9b764eddff27c2736a2d0f8e996e1a0f6f08",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nThe bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Injury from criminal activity",
+    "clause": "4.3.4"
+   }
+  }
+ ],
+ "seconds": 10.0,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "Dear Raghunath Deshpande,",
+    "Dear [PERSON 1],"
+   ],
+   [
+    "L2",
+    "Greetings from the claims family!",
+    "Greetings from the claims family!"
+   ],
+   [
+    "L3",
+    "At the outset we wish to thank you for the trust that you have placed in us.",
+    "At the outset we wish to thank you for the trust that you have placed in us."
+   ],
+   [
+    "L4",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner.",
+    "It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner."
+   ],
+   [
+    "L5",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed.",
+    "Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed."
+   ],
+   [
+    "L6",
+    "We take this responsibility seriously, because we know that behind each file there is a family.",
+    "We take this responsibility seriously, because we know that behind each file there is a family."
+   ],
+   [
+    "L7",
+    "It is with this approach that we have considered your claim CLM51670459 for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which you hold the policy P/725252/66.",
+    "It is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which you hold the policy [POLICY 1]."
+   ],
+   [
+    "L8",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed.",
+    "After careful consideration the claim has been found to be inadmissible and our file is being closed."
+   ],
+   [
+    "L9",
+    "We regret our inability to settle the claim within the terms of the contract of insurance.",
+    "We regret our inability to settle the claim within the terms of the contract of insurance."
+   ],
+   [
+    "L10",
+    "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+    "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part."
+   ],
+   [
+    "L11",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health.",
+    "We understand that this is not the answer you had hoped for, and we wish the patient good health."
+   ],
+   [
+    "L12",
+    "Warm regards,",
+    "Warm regards,"
+   ],
+   [
+    "L13",
+    "Head, Customer Claims",
+    "Head, Customer Claims"
+   ],
+   [
+    "L14",
+    "Letter issued on Apr 7, 2026",
+    "Letter issued on Apr 7, 2026"
+   ]
+  ],
+  "dates": {
+   "D1": "Mar 3, 2026",
+   "D2": "Mar 6, 2026",
+   "D3": "Apr 7, 2026"
+  },
+  "cites": {},
+  "masked_text": "Dear [PERSON 1],\n\nGreetings from the claims family!\n\nAt the outset we wish to thank you for the trust that you have placed in us. It has always been our endeavour to stand by our customers at the time of need and to deal with each request in a fair and transparent manner. Every claim that comes to us is first read by a claims officer and thereafter by a doctor on our panel, and it is then discussed by a senior team before any decision is conveyed. We take this responsibility seriously, because we know that behind each file there is a family.\n\nIt is with this approach that we have considered your claim [CLAIM 1] for the treatment taken from Mar 3, 2026 till Mar 6, 2026, for which you hold the policy [POLICY 1]. After careful consideration the claim has been found to be inadmissible and our file is being closed.\n\nWe regret our inability to settle the claim within the terms of the contract of insurance. The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.\n\n\n\nWe understand that this is not the answer you had hoped for, and we wish the patient good health.\n\nWarm regards,\nHead, Customer Claims\n\nLetter issued on Apr 7, 2026",
+  "hidden": 3,
+  "marks": {
+   "reason": "L10",
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "blind2-027",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Lalrinpuii Sailo"
+ ],
+ "page": {
+  "reason": "Assessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+  "cited": null,
+  "status": "no clause given",
+  "clause": "Section 2(ii)",
+  "clause_text": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2026-08-15",
+  "safe_date": "2027-08-14"
+ },
+ "masked": {
+  "[PERSON 1]": "Lalrinpuii Sailo",
+  "[CLAIM 1]": "CLM29752715",
+  "[POLICY 1]": "P/553400/15"
+ },
+ "calls": [
+  {
+   "key": "25a40f750cbd28826469ee43f7bf8db76ff9f3354927c97fb2b544a9156ece5d",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: STATEMENT OF CLAIM ASSESSMENT\nL2: PARTICULARS            | REMARKS\nL3: -----------------------+-----------------------------------------\nL4: Name of insured        | [PERSON 1]\nL5: Policy                 | [POLICY 1]\nL6: Claim                  | [CLAIM 1]\nL7: Period of stay         | Jun 29, 2026 to Jun 30, 2026\nL8: Outcome                | Repudiated\nL9: Assessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.\nL10: Terms applied          | The claim is not admissible as per policy terms and conditions.\nL11: Further papers         |\nL12: Place: Regional Claims Hub\nL13: Dated: Aug 15, 2026\nL14: Authorised Signatory\n\nDATES\nD1: Jun 29, 2026   in: \"Period of stay         | Jun 29, 2026 to Jun 30, 2026\"\nD2: Jun 30, 2026   in: \"Period of stay         | Jun 29, 2026 to Jun 30, 2026\"\nD3: Aug 15, 2026   in: \"Dated: Aug 15, 2026\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "ICU bed charges exceeded policy-allowed limit",
+    "reason": "L9",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "746d68ae834db2b7946ab572ea800a4a3334f20bc9c1164e16f8d9ecca968db9",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Assessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "c41638ee6a06abcaaefc2cfe5930c218488e6875ea6cff3184aca07459a11b6a",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nAssessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Exceeding the daily ICU limit",
+    "clause": "Section 2(ii)"
+   }
+  }
+ ],
+ "seconds": 7.4,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "STATEMENT OF CLAIM ASSESSMENT",
+    "STATEMENT OF CLAIM ASSESSMENT"
+   ],
+   [
+    "L2",
+    "PARTICULARS            | REMARKS",
+    "PARTICULARS            | REMARKS"
+   ],
+   [
+    "L3",
+    "-----------------------+-----------------------------------------",
+    "-----------------------+-----------------------------------------"
+   ],
+   [
+    "L4",
+    "Name of insured        | Lalrinpuii Sailo",
+    "Name of insured        | [PERSON 1]"
+   ],
+   [
+    "L5",
+    "Policy                 | P/553400/15",
+    "Policy                 | [POLICY 1]"
+   ],
+   [
+    "L6",
+    "Claim                  | CLM29752715",
+    "Claim                  | [CLAIM 1]"
+   ],
+   [
+    "L7",
+    "Period of stay         | Jun 29, 2026 to Jun 30, 2026",
+    "Period of stay         | Jun 29, 2026 to Jun 30, 2026"
+   ],
+   [
+    "L8",
+    "Outcome                | Repudiated",
+    "Outcome                | Repudiated"
+   ],
+   [
+    "L9",
+    "Assessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+    "Assessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure."
+   ],
+   [
+    "L10",
+    "Terms applied          | The claim is not admissible as per policy terms and conditions.",
+    "Terms applied          | The claim is not admissible as per policy terms and conditions."
+   ],
+   [
+    "L11",
+    "Further papers         |",
+    "Further papers         |"
+   ],
+   [
+    "L12",
+    "Place: Regional Claims Hub",
+    "Place: Regional Claims Hub"
+   ],
+   [
+    "L13",
+    "Dated: Aug 15, 2026",
+    "Dated: Aug 15, 2026"
+   ],
+   [
+    "L14",
+    "Authorised Signatory",
+    "Authorised Signatory"
+   ]
+  ],
+  "dates": {
+   "D1": "Jun 29, 2026",
+   "D2": "Jun 30, 2026",
+   "D3": "Aug 15, 2026"
+  },
+  "cites": {},
+  "masked_text": "STATEMENT OF CLAIM ASSESSMENT\n\nPARTICULARS            | REMARKS\n-----------------------+-----------------------------------------\nName of insured        | [PERSON 1]\nPolicy                 | [POLICY 1]\nClaim                  | [CLAIM 1]\nPeriod of stay         | Jun 29, 2026 to Jun 30, 2026\nOutcome                | Repudiated\nAssessor's note        | The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.\nTerms applied          | The claim is not admissible as per policy terms and conditions.\nFurther papers         | \n\nPlace: Regional Claims Hub\nDated: Aug 15, 2026\n\nAuthorised Signatory",
+  "hidden": 3,
+  "marks": {
+   "reason": "L9",
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

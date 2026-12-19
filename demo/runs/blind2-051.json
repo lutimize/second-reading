@@ -1,0 +1,272 @@
+{
+ "id": "blind2-051",
+ "policy": "TULSI-GUARD",
+ "names": [
+  "Raghunath Deshpande"
+ ],
+ "page": {
+  "reason": "Assessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+  "cited": null,
+  "status": "no clause given",
+  "clause": "5.1.2",
+  "clause_text": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+  "says": null,
+  "check": null,
+  "documents": null,
+  "letter_date": "2025-08-16",
+  "safe_date": "2026-08-15"
+ },
+ "masked": {
+  "[PERSON 1]": "Raghunath Deshpande",
+  "[CLAIM 1]": "CLM22928757",
+  "[POLICY 1]": "P/943205/81"
+ },
+ "calls": [
+  {
+   "key": "6be14baa1fa2409ff4642ee0650839e89d0e3a914e940c08fd62ad2eef64305c",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: STATEMENT OF CLAIM ASSESSMENT\nL2: PARTICULARS            | REMARKS\nL3: -----------------------+-----------------------------------------\nL4: Name of insured        | [PERSON 1]\nL5: Policy                 | [POLICY 1]\nL6: Claim                  | [CLAIM 1]\nL7: Period of stay         | 07.06.2025 to 09.06.2025\nL8: Outcome                | Repudiated\nL9: Assessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.\nL10: Terms applied          | We regret our inability to settle the claim within the terms of the contract of insurance.\nL11: Further papers         |\nL12: Place: Regional Claims Hub\nL13: Dated: 16.08.2025\nL14: Authorised Signatory\n\nDATES\nD1: 07.06.2025   in: \"Period of stay         | 07.06.2025 to 09.06.2025\"\nD2: 09.06.2025   in: \"Period of stay         | 07.06.2025 to 09.06.2025\"\nD3: 16.08.2025   in: \"Dated: 16.08.2025\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Hospital billed an unusually high amount for an appendix operation compared to other local facilities.",
+    "reason": "L9",
+    "clause": "none",
+    "letter_date": "D3",
+    "documents": "none"
+   }
+  },
+  {
+   "key": "f5f79cb509c491970520fb33414e7b651672d50d6f868c5a0fb16828300d2982",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Assessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "6995ad3f785fd45abc8b418231c638119c79bf3e281cdf810f11593e9fbe377a",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[2.1.3] In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.\n[2.3.1] Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.\n[3.1.2] Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.\n[3.2.5] The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.\n[4.1.1] A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.\n[4.1.3] Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.\n[4.2.2] Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.\n[4.2.6] Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.\n[4.3.1] The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.\n[4.3.4] Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.\n[5.1.2] Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.\n[5.2.3] The company must be given notice of a planned admission at least 72 hours beforehand.\n[6.1.4] The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.\n\nREASON\nAssessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "2.1.3",
+       "2.3.1",
+       "3.1.2",
+       "3.2.5",
+       "4.1.1",
+       "4.1.3",
+       "4.2.2",
+       "4.2.6",
+       "4.3.1",
+       "4.3.4",
+       "5.1.2",
+       "5.2.3",
+       "6.1.4"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Hospital charges exceed reasonable and customary rates",
+    "clause": "5.1.2"
+   }
+  }
+ ],
+ "seconds": 9.3,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "STATEMENT OF CLAIM ASSESSMENT",
+    "STATEMENT OF CLAIM ASSESSMENT"
+   ],
+   [
+    "L2",
+    "PARTICULARS            | REMARKS",
+    "PARTICULARS            | REMARKS"
+   ],
+   [
+    "L3",
+    "-----------------------+-----------------------------------------",
+    "-----------------------+-----------------------------------------"
+   ],
+   [
+    "L4",
+    "Name of insured        | Raghunath Deshpande",
+    "Name of insured        | [PERSON 1]"
+   ],
+   [
+    "L5",
+    "Policy                 | P/943205/81",
+    "Policy                 | [POLICY 1]"
+   ],
+   [
+    "L6",
+    "Claim                  | CLM22928757",
+    "Claim                  | [CLAIM 1]"
+   ],
+   [
+    "L7",
+    "Period of stay         | 07.06.2025 to 09.06.2025",
+    "Period of stay         | 07.06.2025 to 09.06.2025"
+   ],
+   [
+    "L8",
+    "Outcome                | Repudiated",
+    "Outcome                | Repudiated"
+   ],
+   [
+    "L9",
+    "Assessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+    "Assessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference."
+   ],
+   [
+    "L10",
+    "Terms applied          | We regret our inability to settle the claim within the terms of the contract of insurance.",
+    "Terms applied          | We regret our inability to settle the claim within the terms of the contract of insurance."
+   ],
+   [
+    "L11",
+    "Further papers         |",
+    "Further papers         |"
+   ],
+   [
+    "L12",
+    "Place: Regional Claims Hub",
+    "Place: Regional Claims Hub"
+   ],
+   [
+    "L13",
+    "Dated: 16.08.2025",
+    "Dated: 16.08.2025"
+   ],
+   [
+    "L14",
+    "Authorised Signatory",
+    "Authorised Signatory"
+   ]
+  ],
+  "dates": {
+   "D1": "07.06.2025",
+   "D2": "09.06.2025",
+   "D3": "16.08.2025"
+  },
+  "cites": {},
+  "masked_text": "STATEMENT OF CLAIM ASSESSMENT\n\nPARTICULARS            | REMARKS\n-----------------------+-----------------------------------------\nName of insured        | [PERSON 1]\nPolicy                 | [POLICY 1]\nClaim                  | [CLAIM 1]\nPeriod of stay         | 07.06.2025 to 09.06.2025\nOutcome                | Repudiated\nAssessor's note        | Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.\nTerms applied          | We regret our inability to settle the claim within the terms of the contract of insurance.\nFurther papers         | \n\nPlace: Regional Claims Hub\nDated: 16.08.2025\n\nAuthorised Signatory",
+  "hidden": 3,
+  "marks": {
+   "reason": "L9",
+   "letter_date": "D3"
+  },
+  "cited_clause": null
+ }
+}

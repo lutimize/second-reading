@@ -1,0 +1,279 @@
+{
+ "id": "blind2-060",
+ "policy": "HIMGIRI-MEDISAFE",
+ "names": [
+  "Venkata Ramana Pasupuleti"
+ ],
+ "page": {
+  "reason": "Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+  "cited": null,
+  "status": "no clause given",
+  "clause": "Section 3(i)",
+  "clause_text": "An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.",
+  "says": null,
+  "check": null,
+  "documents": "Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary.",
+  "letter_date": null,
+  "safe_date": null
+ },
+ "masked": {
+  "[PERSON 1]": "Venkata Ramana Pasupuleti",
+  "[CLAIM 1]": "CLM49766298",
+  "[POLICY 1]": "P/144443/68"
+ },
+ "calls": [
+  {
+   "key": "d86ecefd89e1912e9a3e6959fb4f71fa1b89e6c8ebcc4da5420345091d27ef01",
+   "system": "You read a health insurance refusal letter. Its lines, dates and clause numbers are listed with labels. Answer with labels only. Answer \"none\" when the letter does not say it.\nwhy: first write, in a few words, what happened with this patient or this bill that made the insurer say no.\nreason: the label of the line that says this. It is the line with the concrete fact about this patient, this treatment or this bill because of which the claim is refused. Not a general line such as \"not admissible as per policy terms\", not a greeting, not a request for papers. Answer \"none\" when the letter only says that the claim is not admissible, without any fact.\nclause: the policy clause or section that the letter names as its ground.\nletter_date: the date on which the letter was written. Not the admission, not the discharge.\ndocuments: the line that asks for papers still missing.",
+   "user": "LINES\nL1: CLAIM DECISION SHEET\nL2: ==================================================\nL3: Claim No.             : [CLAIM 1]\nL4: Policy                : [POLICY 1]\nL5: Insured               : [PERSON 1]\nL6: Date of admission     : 27.03.2026\nL7: Date of discharge     : 02.04.2026\nL8: Claim registered on   : 14.04.2026\nL9: Decision              : NOT ADMITTED\nL10: Decision issued on    : [illegible]\nL11: --------------------------------------------------\nL12: Remarks               : Patient has fallen ill with typhoid when the policy was hardly three weeks old.\nL13: Policy terms          : Liability of the company does not arise under the captioned policy.\nL14: Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary.\nL15: This is a computer generated sheet and does not need a signature.\n\nDATES\nD1: 27.03.2026   in: \"Date of admission     : 27.03.2026\"\nD2: 02.04.2026   in: \"Date of discharge     : 02.04.2026\"\nD3: 14.04.2026   in: \"Claim registered on   : 14.04.2026\"\n\nCLAUSE NUMBERS\n(nothing)",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "reason": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "none"
+      ]
+     },
+     "letter_date": {
+      "type": "string",
+      "enum": [
+       "D1",
+       "D2",
+       "D3",
+       "none"
+      ]
+     },
+     "documents": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4",
+       "L5",
+       "L6",
+       "L7",
+       "L8",
+       "L9",
+       "L10",
+       "L11",
+       "L12",
+       "L13",
+       "L14",
+       "L15",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "why",
+     "reason",
+     "clause",
+     "letter_date",
+     "documents"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 200,
+   "answer": {
+    "why": "Policy was too new for coverage of typhoid illness",
+    "reason": "L12",
+    "clause": "none",
+    "letter_date": "none",
+    "documents": "L14"
+   }
+  },
+  {
+   "key": "c889f1543971fcbbf437a933fba28ae42525e7f5e3efb7079dc4f05a60c9c6a4",
+   "system": "Sort one line of a letter from a health insurer into one kind.\nstay: says from when to when the patient was in hospital, or that the claim was looked at\nrefusal: only says that the claim is refused, rejected, closed or not admissible\nterms: only says that policy terms, conditions or a clause apply\npapers_wanted: asks for papers that are still missing\npapers_fault: says that the papers sent were late, copies or wrong\ncontact: greeting, help, signature, contact\nreason: says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent",
+   "user": "Remarks               : Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "refusal",
+       "terms",
+       "papers_wanted",
+       "papers_fault",
+       "contact",
+       "reason"
+      ]
+     }
+    },
+    "required": [
+     "kind"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 30,
+   "answer": {
+    "kind": "reason"
+   }
+  },
+  {
+   "key": "45149158850107dc153871dd1694e85bdc371eb0881682524d8c10a7ea39f79f",
+   "system": "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause.",
+   "user": "POLICY\n[Section 1(iii)] Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.\n[Section 2(ii)] Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.\n[Section 2(v)] When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.\n[Section 3(i)] An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.\n[Section 3(iv)] Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.\n[Section 4(ii)] Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.\n[Section 4(vi)] Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.\n[Section 4(ix)] Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.\n[Section 5(i)] All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.\n[Section 5(iv)] The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.\n[Section 6(ii)] If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.\n[Section 6(v)] If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.\n[Section 7(iii)] If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.\n\nREASON\nPatient has fallen ill with typhoid when the policy was hardly three weeks old.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "about": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "clause": {
+      "type": "string",
+      "enum": [
+       "Section 1(iii)",
+       "Section 2(ii)",
+       "Section 2(v)",
+       "Section 3(i)",
+       "Section 3(iv)",
+       "Section 4(ii)",
+       "Section 4(vi)",
+       "Section 4(ix)",
+       "Section 5(i)",
+       "Section 5(iv)",
+       "Section 6(ii)",
+       "Section 6(v)",
+       "Section 7(iii)"
+      ]
+     }
+    },
+    "required": [
+     "about",
+     "clause"
+    ],
+    "additionalProperties": false
+   },
+   "max_tokens": 160,
+   "answer": {
+    "about": "Illness occurring within the initial 30-day policy period (before coverage starts)",
+    "clause": "Section 3(i)"
+   }
+  }
+ ],
+ "seconds": 9.3,
+ "same_as_results_blind2": true,
+ "view": {
+  "lines": [
+   [
+    "L1",
+    "CLAIM DECISION SHEET",
+    "CLAIM DECISION SHEET"
+   ],
+   [
+    "L2",
+    "==================================================",
+    "=================================================="
+   ],
+   [
+    "L3",
+    "Claim No.             : CLM49766298",
+    "Claim No.             : [CLAIM 1]"
+   ],
+   [
+    "L4",
+    "Policy                : P/144443/68",
+    "Policy                : [POLICY 1]"
+   ],
+   [
+    "L5",
+    "Insured               : Venkata Ramana Pasupuleti",
+    "Insured               : [PERSON 1]"
+   ],
+   [
+    "L6",
+    "Date of admission     : 27.03.2026",
+    "Date of admission     : 27.03.2026"
+   ],
+   [
+    "L7",
+    "Date of discharge     : 02.04.2026",
+    "Date of discharge     : 02.04.2026"
+   ],
+   [
+    "L8",
+    "Claim registered on   : 14.04.2026",
+    "Claim registered on   : 14.04.2026"
+   ],
+   [
+    "L9",
+    "Decision              : NOT ADMITTED",
+    "Decision              : NOT ADMITTED"
+   ],
+   [
+    "L10",
+    "Decision issued on    : [illegible]",
+    "Decision issued on    : [illegible]"
+   ],
+   [
+    "L11",
+    "--------------------------------------------------",
+    "--------------------------------------------------"
+   ],
+   [
+    "L12",
+    "Remarks               : Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+    "Remarks               : Patient has fallen ill with typhoid when the policy was hardly three weeks old."
+   ],
+   [
+    "L13",
+    "Policy terms          : Liability of the company does not arise under the captioned policy.",
+    "Policy terms          : Liability of the company does not arise under the captioned policy."
+   ],
+   [
+    "L14",
+    "Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary.",
+    "Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary."
+   ],
+   [
+    "L15",
+    "This is a computer generated sheet and does not need a signature.",
+    "This is a computer generated sheet and does not need a signature."
+   ]
+  ],
+  "dates": {
+   "D1": "27.03.2026",
+   "D2": "02.04.2026",
+   "D3": "14.04.2026"
+  },
+  "cites": {},
+  "masked_text": "CLAIM DECISION SHEET\n==================================================\nClaim No.             : [CLAIM 1]\nPolicy                : [POLICY 1]\nInsured               : [PERSON 1]\nDate of admission     : 27.03.2026\nDate of discharge     : 02.04.2026\nClaim registered on   : 14.04.2026\nDecision              : NOT ADMITTED\nDecision issued on    : [illegible]\n--------------------------------------------------\nRemarks               : Patient has fallen ill with typhoid when the policy was hardly three weeks old.\nPolicy terms          : Liability of the company does not arise under the captioned policy.\nPapers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary.\n==================================================\nThis is a computer generated sheet and does not need a signature.",
+  "hidden": 3,
+  "marks": {
+   "reason": "L12",
+   "documents": "L14"
+  },
+  "cited_clause": null
+ }
+}
