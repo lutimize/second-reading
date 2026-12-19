@@ -296,3 +296,20 @@ def test_code_alone_reads_the_letter_date_of_the_spent_letters(split):
     for letter, k, _ in spent(split):
         got = rules.read_date(own_date.letter_date(mask(letter["text"], (k["private"][0],))[0], None, {}) or "")
         assert (got and got.isoformat()) == k["letter_date"], letter["id"]
+
+# The third blind test, layout 1: the reason sat in a cell of a table row, and the whole row was shown (0 of 10).
+@pytest.mark.parametrize("line, want", [
+    ("| CLM771 | 26.05.2026 | 27.05.2026 | 1,46,250 | 0 | Repudiated | The stay in hospital was less than 24 hours. |", "The stay in hospital was less than 24 hours."),
+    ("CLM771\t26.05.2026\tRepudiated\tThe stay in hospital was less than 24 hours.", "The stay in hospital was less than 24 hours."),
+    ("Remarks          The stay in hospital was less than 24 hours.", "The stay in hospital was less than 24 hours."),
+    ("| Knee replacement at a hospital in Nashik | Repudiated | The waiting period of two years has not passed. | Papers were sent in time |", "The waiting period of two years has not passed."),
+    ("| Claim No | DOA | DOD | Status | Remarks |", "DOA | DOD | Status | Remarks"),  # no cell says anything: as before
+    ("The stay in hospital was less than 24 hours.", "The stay in hospital was less than 24 hours.")])
+def test_of_a_table_row_only_the_cell_that_says_something_is_the_reason(line, want):
+    assert read.body(line) == want and want in line
+
+def test_the_reason_in_a_cell_of_a_table_row_is_shown_without_the_row(monkeypatch):
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "reason"} if system == read.AGAIN else {"why": "co-payment for age above 60", "reason": "L3", "clause": "none", "letter_date": "none", "documents": "none"})
+    text = "Documents received : 22-06-2026\n| Claim No | DOA | DOD | Amount Claimed (Rs) | Status | Remarks |\n| CLM1 | 18-06-2026 | 19-06-2026 | 1,46,250 | Repudiated | Co-payment for insured persons above 60 years of age has been deducted and the balance is not payable. |"
+    page = read.point(text)
+    assert page["reason"] == "Co-payment for insured persons above 60 years of age has been deducted and the balance is not payable." and find(page["reason"], text)

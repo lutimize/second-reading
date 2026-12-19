@@ -45,9 +45,15 @@ def own_words(line: str) -> int:
 
 LABEL = r"[A-Z][A-Za-z'\u2019/().&-]*(?: [A-Za-z'\u2019/().&-]+){0,3}"  # at most four words: "Remarks", "Assessor's note", "Date of admission"
 
+CELL = r"\s*\|\s*|\t+| {3,}"  # the bar of a table, a tab, or the wide gap of a form
+
 def body(line: str) -> str:
-    """Without a label in front ("Observation:", or a table cell "Remarks   |") and without a closing table bar."""
-    return re.sub(r"\s*\|\s*$", "", re.sub(rf"^(?:\|\s*)?(?:[-*\u2022] *)?(?:{LABEL}\s*[:|]\s+)?", "", line))
+    """Without a label in front ("Observation:", or a table cell "Remarks   |") and without a closing table bar.
+    Of a table row, only the cell that says something: of the cells that read as a sentence, the one with the most words of its own (blind3 layout 1: the claim number, dates and amount of the row were shown with the reason)."""
+    line = re.sub(r"\s*\|\s*$", "", re.sub(rf"^(?:\|\s*)?(?:[-*\u2022] *)?(?:{LABEL}\s*[:|]\s+)?", "", line))
+    cells = [c.strip() for c in re.split(CELL, line) if c.strip()]
+    telling = [c for c in cells[::-1] if len(c.split()) >= 4]
+    return max(telling, key=own_words) if len(cells) > 1 and telling else line
 
 WHY_COMMON = set("cover covered deemed denied deny due lack non not patient rejection refusal".split())  # words the model uses to say that any claim was refused
 stem = lambda w: re.sub(r"(?:ing|ed|es|s)$", "", w) if len(w) > 4 else w
