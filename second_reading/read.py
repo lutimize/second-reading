@@ -24,7 +24,7 @@ CLAUSE = r"(?i:\b(?:clause|section|condition|exclusion)s?\.? )(?:no\.? )?[A-Z]?\
 
 def pieces(text: str) -> tuple[dict, dict, dict]:
     """Lines, dates and clause numbers of the letter, each with a label. The model points at a label. Code copies the words, so a quote cannot be invented."""
-    lines = [s.strip() for s in re.split(r"\n+|(?<=[.!?]) +(?=[A-Z(])", text) if len(s.strip()) > 2]
+    lines = [s.strip() for s in re.split(r"\n+|(?<=[.!?]) +(?=[A-Z(])|(?<=[.!?]\)) +(?=[A-Z])", text) if len(s.strip()) > 2]
     label = lambda tag, xs: {f"{tag}{i + 1}": x for i, x in enumerate(dict.fromkeys(xs))}
     return label("L", lines), label("D", re.findall(DATE, text)), label("C", re.findall(CLAUSE, text))
 
@@ -40,9 +40,20 @@ def own_words(line: str) -> int:
     left = re.sub(r"\[[^\]]*\]", " ", re.sub(CLAUSE, " ", re.sub(DATE, " ", line)))
     return len({w for w in re.findall(r"[a-z]{2,}", left.lower()) if w not in COMMON})
 
+LABEL = r"[A-Z][A-Za-z'\u2019/().&-]*(?: [A-Za-z'\u2019/().&-]+){0,3}"  # at most four words: "Remarks", "Assessor's note", "Date of admission"
+
 def body(line: str) -> str:
-    """Without a label in front ("Observation:") and without a clause number in brackets."""
-    return re.sub(r"^(?:[-*\u2022] *)?(?:[A-Z][A-Za-z /]{2,28}: )?", "", line)
+    """Without a label in front ("Observation:", or a table cell "Remarks   |") and without a closing table bar."""
+    return re.sub(r"\s*\|\s*$", "", re.sub(rf"^(?:\|\s*)?(?:[-*\u2022] *)?(?:{LABEL}\s*[:|]\s+)?", "", line))
+
+WHY_COMMON = set("cover covered deemed denied deny due lack non not patient rejection refusal".split())  # words the model uses to say that any claim was refused
+stem = lambda w: re.sub(r"(?:ing|ed|es|s)$", "", w) if len(w) > 4 else w
+STEMS = {stem(w) for w in COMMON | WHY_COMMON}
+
+def said(text: str) -> set:
+    """The telling words of a text, roughly stemmed: not dates, clause numbers, hidden values or words that every refusal has."""
+    left = re.sub(r"\[[^\]]*\]", " ", re.sub(CLAUSE, " ", re.sub(DATE, " ", text)))
+    return {stem(w) for w in re.findall(r"[a-z]{3,}", left.lower())} - STEMS
 
 EVENT = r"(?i)admi(?:ssion|tted)|discharg|hospitali[sz]|treat(?:ment|ed)|stay|birth|\bdob\b|recei[pv]|regist|submi|intimat|lodged|inception|commenc|expir|renew|valid|\bfrom\b|\bto\b|between"
 LATER = r"(?i)\b(?:before|by|until|till|within|latest|expir\w*|valid\w*|renew\w*)\W*(?:\w+\W+){0,2}$"
@@ -68,15 +79,33 @@ def point(text: str) -> dict:
     request = lambda d: ask(READ, "\n\n".join([show("LINES", d), show("DATES", around), show("CLAUSE NUMBERS", cites)]), obj(why={"type": "string", "maxLength": 160}, reason=choose([k for k in d if k in reasons]), clause=choose(cites), letter_date=choose(dates), documents=choose(d)), 200)
     a = request(lines)
     bare = lambda v: re.sub(rf"\([^()]*{CLAUSE}[^()]*\) *", "", v)
+    kinds = {}
+    def kind(v):
+        if v not in kinds: kinds[v] = ask(AGAIN, bare(v), obj(kind={"type": "string", "enum": list(KINDS)}), 30).get("kind")
+        return kinds[v]
     def is_reason(v):
         own = own_words(body(v))
         if not own or len(body(v).split()) < 4: return False
-        kind = ask(AGAIN, bare(v), obj(kind={"type": "string", "enum": list(KINDS)}), 30).get("kind")
-        return kind in ("reason", "papers_fault") or own > 1 and kind in ("refusal", "terms", None)  # with words of its own, a refusing sentence also says why
+        return kind(v) in ("reason", "papers_fault") or own > 1 and kind(v) in ("refusal", "terms", None)  # with words of its own, a refusing sentence also says why
+    docs = lines.get(a.get("documents"))
     reason = lines.get(a.get("reason"))
-    if reason is None or not is_reason(reason):  # a second question checks the choice; when it fails, every other line is asked about
-        left = {k: v for k, v in reasons.items() if v not in (reason, lines.get(a.get("documents"))) and is_reason(v)}
-        reason = next(iter(left.values())) if len(left) == 1 else left.get(request(left).get("reason")) if left else None
+    if "why" not in a:  # nothing of the model's own to compare with (an empty answer): the second question alone decides, as before
+        if reason is None or not is_reason(reason):
+            left = {k: v for k, v in reasons.items() if v not in (reason, docs) and is_reason(v)}
+            reason = next(iter(left.values())) if len(left) == 1 else left.get(request(left).get("reason")) if left else None
+    else:
+        can = [v for k, v in lines.items() if k in reasons and (v != docs or v == reason) and own_words(body(v)) and len(body(v).split()) >= 4]  # the line asking for papers only when the model calls it the reason too
+        why = said(a["why"])  # the model's own words are never shown; code only compares them with the lines
+        agree = lambda v: len(why & said(body(v)))
+        strong = lambda v: kind(v) in ("reason", "papers_fault")
+        best = max(map(agree, can), default=0)
+        top = [v for v in can if agree(v) == best]
+        if reason in can and (agree(reason) or strong(reason)): pass  # the model's line, backed by its own words or by a second question
+        elif best >= 2 and len(top) == 1 and kind(top[0]) not in ("stay", "contact", "papers_wanted"): reason = top[0]  # the one line that says what the model wrote in its own words
+        elif reason in can and is_reason(reason): pass
+        else:  # one line that the second question calls a reason and that shares a word with the model's own; otherwise "no reason given"
+            backed = [v for v in can if v != reason and agree(v) and strong(v)]
+            reason = backed[0] if len(backed) == 1 else None
     reason = reason and body(reason)
     return {"reason": reason, "cited": cites.get(a.get("clause")), "letter_date": letter_date(text, a.get("letter_date"), dates), "documents": lines.get(a.get("documents"))}
 
