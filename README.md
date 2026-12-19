@@ -14,16 +14,16 @@ It shows all 100 letters of the second blind test. The page does not run the lan
 
 ## Results
 
-Two blind tests of 100 letters each. The second one was written down before the run ([PREREGISTRATION.md](PREREGISTRATION.md)) and run once.
+Three blind tests of 100 letters each. The second and the third were written down before the run ([PREREGISTRATION.md](PREREGISTRATION.md)) and run once.
 
-| | Target | First test | Second test |
-| --- | --- | --- | --- |
-| Sentences shown without a word-for-word quote | 0 | 0 | 0 |
-| Missing, wrong or invented clauses caught | 95% or more | 59/65 | 65/65 |
-| False alarms on letters that cite the right clause | 5% or less | 3/35 | 0/35 |
-| Safe date equal to the hand calculation | 100% | 79/100 | 100/100 |
-| Reason sentence exactly right | no target | 48/100 | 78/100 |
-| Right clause found | no target | 72/100 | 89/100 |
+| | Target | First test | Second test | Third test |
+| --- | --- | --- | --- | --- |
+| Sentences shown without a word-for-word quote | 0 | 0 | 0 | 0 |
+| Missing, wrong or invented clauses caught | 95% or more | 59/65 | 65/65 | 65/65 |
+| False alarms on letters that cite the right clause | 5% or less | 3/35 | 0/35 | 19/35 |
+| Safe date equal to the hand calculation | 100% | 79/100 | 100/100 | 93/100 |
+| Reason sentence exactly right | no target | 48/100 | 78/100 | 85/100 |
+| Right clause found | no target | 72/100 | 89/100 | 91/100 |
 
 In the second test the same model without the checks found the right clause in 65 letters and the right date in 46. A keyword search found the right clause in 34.
 
@@ -31,13 +31,15 @@ Known failures: letters laid out as a table (reason right in 2 of 9), letters th
 
 The code was changed after the second test to fix these, with its letters (and those of the earlier sets) in view, so its numbers on those letters prove nothing. On the second test's letters the reason sentence is now right in 97 of 100 (`results/blind2_after_v3.json`, a development run). Only new letters can measure the change.
 
+The third test (`results/blind3.json`) measured the changed code on 100 new letters, and it missed two of its four targets. One of the two new policies numbers its clauses like "Part II(b)", with no digit, and the tool does not read such a number as a clause: in all 34 letters of that policy that cite a clause it said "no clause given". That gave 18 false alarms on the 35 correctly cited letters (19 with one other), and 16 of the 30 letters with a wrong or invented clause were flagged only because the tool missed the citation, not because it checked it. The safe date was withheld in 4 letters, and was too late in 3: twice the letter date could not be read and the tool used another date in the letter, once it took a date inside the reason sentence. Of the three earlier weak spots, "cited, reason not found" fell to 0 of 35 and the general sentence on letters without a reason to 3 of 15, but on letters laid out as a table the reason was right in 28 of 40, and in 0 of the 10 where the reason sits in a table cell (the whole row was shown). The same model without the checks found the right clause in 83 letters and the right date in 48; a keyword search found the right clause in 79. A second run of the same code gave the same page for all 100 letters (`results/blind3_second_run.json`).
+
 ## Files
 
 - `second_reading/read.py`: one letter and one policy in, one checked page out
 - `second_reading/rules.py`: the dates, with their source
 - `second_reading/topics.py`: the 17 explanations, written for people to review
 - `data/`: the invented policies and letters, with answer keys. All names, numbers and insurers are made up.
-- `results/`: every run, including the bad ones. `test.json` is the first blind test, `blind2.json` the second. The `rerun` files are the first test's letters after the code had been changed with them in view, so they prove nothing.
+- `results/`: every run, including the bad ones. `test.json` is the first blind test, `blind2.json` the second, `blind3.json` the third. The `rerun` files are the first test's letters after the code had been changed with them in view, so they prove nothing.
 - `results/dev_v3.json`, `results/blind2_after_v3.json`, `results/test_after_v3.json`: the code as changed after the second test, on letters it was changed with in view (development runs). `rerun.py` runs the same code a second time and lists the letters whose page differs (`*_second_run.json`).
 
 ## Run it

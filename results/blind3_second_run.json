@@ -1,0 +1,1611 @@
+{
+ "summary": {
+  "split": "blind3",
+  "first_run": "blind3.json",
+  "letters": 100,
+  "same_page": "100/100",
+  "differs": []
+ },
+ "rows": [
+  {
+   "id": "blind3-001",
+   "page": {
+    "reason": "Treatment was completed in less than 24 hours and the procedure performed is not one of the listed day care procedures; the claim is therefore not admissible.",
+    "cited": "clause 2.5.4",
+    "status": "cited",
+    "clause": "2.5.4",
+    "clause_text": "Day care procedures listed in Annexure III are covered even if hospitalisation is less than 24 hours. Procedures not listed in Annexure III are payable only on completion of 24 hours of inpatient stay.",
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the investigation reports and the indoor case papers to the claims department for reconsideration.",
+    "letter_date": "2026-08-13",
+    "safe_date": "2027-08-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-002",
+   "page": {
+    "reason": "The admission was primarily for investigation and evaluation purposes, with no active line of treatment given during the stay, and such expenses are excluded.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.3",
+    "clause_text": "Expenses for admission primarily for diagnostics and evaluation purposes only are excluded, as are diagnostic expenses not related or incidental to the current diagnosis and treatment.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the indoor case papers within 15 days of this letter.",
+    "letter_date": "2026-01-10",
+    "safe_date": "2027-01-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-003",
+   "page": {
+    "reason": "Claims arising within the first thirty days of cover, other than accidental injuries, are not payable, and the present claim falls within that period.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(a)",
+    "clause_text": "No claim is payable for any illness first diagnosed or treated within 30 days of commencement of the first policy, except hospitalisation following an accident. Not applicable on continuous renewal.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-27",
+    "safe_date": "2027-01-26"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-004",
+   "page": {
+    "reason": "The date of admission, 21-10-2026, falls within 30 days of commencement of the first policy on 29-09-2026, and the illness is not a result of an accident.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(a)",
+    "clause_text": "No claim is payable for any illness first diagnosed or treated within 30 days of commencement of the first policy, except hospitalisation following an accident. Not applicable on continuous renewal.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-005",
+   "page": {
+    "reason": "The insured has a documented history of rheumatoid arthritis since 2020, prior to inception, and the 48-month waiting period for pre-existing conditions is not over.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-04",
+    "safe_date": "2026-06-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-006",
+   "page": {
+    "reason": "The Ayurvedic treatment was taken at a wellness centre that is not a government recognised AYUSH hospital or teaching institution, so the claim is not admissible.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(e)",
+    "clause_text": "Inpatient AYUSH treatment is payable only in a government recognised AYUSH hospital or teaching hospital with at least five inpatient beds and qualified practitioners in charge round the clock.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-07",
+    "safe_date": "2027-01-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-007",
+   "page": {
+    "reason": "The procedure undergone, namely lithotripsy performed on an outpatient basis, does not appear in the list of day care procedures annexed to the policy, hence not tenable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "2.5.4",
+    "clause_text": "Day care procedures listed in Annexure III are covered even if hospitalisation is less than 24 hours. Procedures not listed in Annexure III are payable only on completion of 24 hours of inpatient stay.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the discharge summary.",
+    "letter_date": "2026-01-15",
+    "safe_date": "2027-01-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-008",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-02",
+    "safe_date": "2027-07-01"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-009",
+   "page": {
+    "reason": "Premium lens and cataract surgery charges beyond the eye-wise limit stated in the policy schedule have been disallowed in full.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(b)",
+    "clause_text": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-08",
+    "safe_date": "2026-09-07"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-010",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-011",
+   "page": {
+    "reason": "The proposal form answered 'No' to all medical history questions, whereas records establish a known case of epilepsy on regular medication before inception.",
+    "cited": "clause 6.2.5",
+    "status": "cited",
+    "clause": "6.2.5",
+    "clause_text": "If any material fact is misrepresented, misdescribed or not disclosed in the proposal form, the policy shall be void, all premium forfeited, and no claim under the policy shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-26",
+    "safe_date": "2027-08-25"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-012",
+   "page": {
+    "reason": "The hospital bills submitted were found altered on verification with the provider, and the claim is rejected for misrepresentation and fraudulent intent.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(b)",
+    "clause_text": "The policy is issued on the basis of the proposal and declarations. Any non-disclosure, misrepresentation or fraud, including inflated or altered bills, shall make the claim and the policy void.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-23",
+    "safe_date": "2026-04-22"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-013",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the original final hospital bill with break-up within 15 days of this letter.",
+    "letter_date": "2025-12-20",
+    "safe_date": "2026-12-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-014",
+   "page": {
+    "reason": "Treatment for inguinal hernia falls under the list of specified illnesses having a two-year waiting period, which has not been completed in this case.",
+    "cited": "clause 3.1.3",
+    "status": "cited",
+    "clause": "3.1.3",
+    "clause_text": "Listed conditions such as cataract, hernia, hydrocele, benign prostatic hypertrophy, joint replacement and varicose veins are excluded until 24 months of continuous coverage have elapsed.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-10",
+    "safe_date": "2027-05-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-015",
+   "page": {
+    "reason": "Expenses incurred primarily for investigation and evaluation of the complaint, without any positive findings leading to treatment, are not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(g)",
+    "clause_text": "Expenses for hospitalisation primarily for investigation and evaluation are excluded where no active treatment is given and the tests do not lead to a positive diagnosis requiring inpatient care.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the original final hospital bill with break-up and the signed claim form with KYC documents.",
+    "letter_date": "2025-07-22",
+    "safe_date": "2026-07-21"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-016",
+   "page": {
+    "reason": "CLM66573298 | 26.05.2026 | 27.05.2026 | 1,46,250 | 0 | Repudiated | The amount claimed for phacoemulsification of the right eye is Rs 68,000, against the maximum payable of Rs 40,000 per eye, and the excess is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(b)",
+    "clause_text": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-017",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the treating doctor's certificate on duration of ailment.",
+    "letter_date": "2025-07-17",
+    "safe_date": "2026-07-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-018",
+   "page": {
+    "reason": "The total duration of the hospital stay was under 24 hours and the treatment taken is not a listed day care procedure, so the claim is not admissible.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(b)",
+    "clause_text": "Hospitalisation means admission for a minimum of 24 consecutive inpatient care hours, except for listed day care procedures. Admission for observation only shall not be treated as hospitalisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-10-29",
+    "safe_date": "2026-10-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-019",
+   "page": {
+    "reason": "At the time of proposal the insured did not disclose an earlier hospitalisation for pancreatitis in 2024, which is a material fact relevant to underwriting.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-28",
+    "safe_date": "2026-02-27"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-020",
+   "page": {
+    "reason": "Since the insured opted for Zone B pricing but availed treatment in a metro city of Zone A, the zone-based co-payment applies and that share is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(d)",
+    "clause_text": "Premium is charged by residence zone. If treatment is taken in a higher-cost zone than the zone opted, a co-payment of 15% (Zone B) or 25% (Zone C) shall apply to each admissible claim.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the signed claim form with KYC documents and the MLC/FIR copy may be sent to us for review of this decision.",
+    "letter_date": "2026-03-18",
+    "safe_date": "2027-03-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-021",
+   "page": {
+    "reason": "Non-payable items as per the IRDAI list of excluded items have also been disallowed wherever applicable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(d)",
+    "clause_text": "Treatment for intentional self-inflicted injury or attempted suicide, and for injuries arising from participation in hazardous or adventure sports or any professional sport, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the original final hospital bill with break-up and the signed claim form with KYC documents.",
+    "letter_date": "2025-07-30",
+    "safe_date": "2026-07-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-022",
+   "page": {
+    "reason": "The discharge summary records alcoholic liver disease with history of chronic alcohol intake, and treatment arising from alcohol abuse is excluded from cover.",
+    "cited": "clause 3.1.5",
+    "status": "cited, not in your policy",
+    "clause": "4.2.11",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences, including injuries sustained under the influence of alcohol or drugs, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-24",
+    "safe_date": "2027-04-23"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-023",
+   "page": {
+    "reason": "CLM44257628 | 18-06-2026 | 19-06-2026 | 1,46,250 | 0 | Repudiated | Co-payment applicable to insured persons above 60 years of age has been deducted from the admissible amount and the balance is not payable.",
+    "cited": "clause 5.3.1",
+    "status": "cited",
+    "clause": "5.3.1",
+    "clause_text": "Where the insured person is aged 61 years or above on the date of admission, a co-payment of 20% shall apply on each admissible claim, and the Company's liability is restricted to the balance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-09",
+    "safe_date": "2027-07-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-024",
+   "page": {
+    "reason": "The admission was mainly for diagnostic tests such as CT abdomen and upper GI endoscopy, and the claim does not involve any active line of management.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(g)",
+    "clause_text": "Expenses for hospitalisation primarily for investigation and evaluation are excluded where no active treatment is given and the tests do not lead to a positive diagnosis requiring inpatient care.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the treating doctor's certificate on duration of ailment and the signed claim form with KYC documents.",
+    "letter_date": "2025-12-06",
+    "safe_date": "2026-12-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-025",
+   "page": {
+    "reason": "CLM23836296 | Dec 7, 2025 | Dec 10, 2025 | 1,46,250 | 0 | Repudiated | The insured person is aged 64 years at the time of admission, and a co-payment of 20% of the admissible claim amount of Rs 1,18,400 has been applied.",
+    "cited": "clause 5.3.1",
+    "status": "cited",
+    "clause": "5.3.1",
+    "clause_text": "Where the insured person is aged 61 years or above on the date of admission, a co-payment of 20% shall apply on each admissible claim, and the Company's liability is restricted to the balance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-026",
+   "page": {
+    "reason": "The insured underwent laparoscopic sleeve gastrectomy for weight reduction; BMI on record is 34.2 without documented co-morbidities, so the treatment is excluded.",
+    "cited": "clause 4.2.7",
+    "status": "cited",
+    "clause": "4.2.7",
+    "clause_text": "Surgical treatment of obesity is excluded unless BMI is 40 or more, or 35 or more with severe co-morbidities. Cosmetic or plastic surgery is excluded unless needed for reconstruction after accident, burns or cancer.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-17",
+    "safe_date": "2027-04-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-027",
+   "page": {
+    "reason": "The ailment treated is a pre-existing disease and the policy has not completed 36 months of continuous coverage since first inception with us.",
+    "cited": "clause 4.2.14",
+    "status": "cited, but it is about something else",
+    "clause": "3.1.2",
+    "clause_text": "Expenses related to treatment of a pre-existing disease and its direct complications are excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-27",
+    "safe_date": "2027-06-26"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-028",
+   "page": {
+    "reason": "Records indicate the patient was admitted only for MRI brain, EEG and blood investigations, which could have been carried out on an OPD basis.",
+    "cited": "clause 4.2.3",
+    "status": "cited",
+    "clause": "4.2.3",
+    "clause_text": "Expenses for admission primarily for diagnostics and evaluation purposes only are excluded, as are diagnostic expenses not related or incidental to the current diagnosis and treatment.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the treating doctor's certificate on duration of ailment and the discharge summary may be sent to us for review of this decision.",
+    "letter_date": "2026-05-20",
+    "safe_date": "2027-05-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-029",
+   "page": {
+    "reason": "Investigation shows the insured smoked 20 cigarettes a day, declared as nil in the proposal form, which amounts to suppression of material facts.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(b)",
+    "clause_text": "The policy is issued on the basis of the proposal and declarations. Any non-disclosure, misrepresentation or fraud, including inflated or altered bills, shall make the claim and the policy void.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-10-02",
+    "safe_date": "2026-10-01"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-030",
+   "page": {
+    "reason": "Hospitalisation has occurred within the initial waiting period from the first policy inception date and the ailment is not accident related.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "3.1.1",
+    "clause_text": "Expenses for any illness contracted within 30 days from the first policy commencement date are excluded, except claims arising from an accident. This exclusion does not apply on continuous renewals.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the original final hospital bill with break-up and the discharge summary within 15 days of this letter.",
+    "letter_date": "2026-07-19",
+    "safe_date": "2027-07-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-031",
+   "page": {
+    "reason": "CLM28357555 | 05/03/2026 | 06/03/2026 | 1,46,250 | 0 | Repudiated | Room rent claimed exceeds the per-day entitlement and the difference, along with linked nursing and doctor visit charges, is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "2.3.1",
+    "clause_text": "Room rent, boarding and nursing expenses are payable up to 1% of the Sum Insured per day for a normal room and 2% per day for ICU. Where a higher room is occupied, associated expenses are paid proportionately.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-30",
+    "safe_date": "2027-05-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-032",
+   "page": {
+    "reason": "The treatment was taken at Ninefold Care Nursing Home, which is on the list of providers from which claims are not payable except in life-threatening emergencies.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(a)",
+    "clause_text": "No claim is payable for treatment at an excluded provider notified on the Company website, except for stabilisation in a life-threatening emergency, up to the point of stabilisation only.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the treating doctor's certificate on duration of ailment may be sent to us for review of this decision.",
+    "letter_date": "2026-03-01",
+    "safe_date": "2027-02-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-033",
+   "page": {
+    "reason": "Day care claim for intravitreal injection has been examined; the said procedure is not part of the approved day care list applicable to your plan.",
+    "cited": "clause 3.1.5",
+    "status": "cited, not in your policy",
+    "clause": "2.5.4",
+    "clause_text": "Day care procedures listed in Annexure III are covered even if hospitalisation is less than 24 hours. Procedures not listed in Annexure III are payable only on completion of 24 hours of inpatient stay.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-12-29",
+    "safe_date": "2026-12-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-034",
+   "page": {
+    "reason": "Hospitalisation for less than one day for observation and IV fluids cannot be considered as inpatient treatment as per the policy.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(b)",
+    "clause_text": "Hospitalisation means admission for a minimum of 24 consecutive inpatient care hours, except for listed day care procedures. Admission for observation only shall not be treated as hospitalisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-17",
+    "safe_date": "2026-03-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-035",
+   "page": {
+    "reason": "Intimation of the planned hospitalisation was not given at least 72 hours prior to admission, and no reasonable justification for the delay has been furnished.",
+    "cited": "clause 5.1.2",
+    "status": "cited",
+    "clause": "5.1.2",
+    "clause_text": "The insured shall notify the Company or its TPA within 48 hours of an emergency admission and at least 72 hours before a planned admission. Delay may be condoned if reasons beyond control are shown.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-03",
+    "safe_date": "2027-04-02"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-036",
+   "page": {
+    "reason": "CLM13741363 | Aug 17, 2025 | Aug 19, 2025 | 1,46,250 | 0 | Repudiated | The claim is for dental surgery that was not necessitated by accidental bodily injury, and hence it falls outside the scope of the policy.",
+    "cited": "clause 4.2.14",
+    "status": "cited",
+    "clause": "4.2.14",
+    "clause_text": "Dental treatment or surgery of any kind is excluded unless necessitated due to an accident and requiring hospitalisation. Dentures, implants and orthodontic treatment are excluded in all cases.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the original final hospital bill with break-up and the treating doctor's certificate on duration of ailment may be sent to us for review of this decision.",
+    "letter_date": "2025-10-10",
+    "safe_date": "2026-10-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-037",
+   "page": {
+    "reason": "The claim is for cataract surgery of the left eye, which is subject to a specific waiting period of 24 months, and the policy is in its first year of cover.",
+    "cited": "clause 4.2.7",
+    "status": "cited, but it is about something else",
+    "clause": "3.1.3",
+    "clause_text": "Listed conditions such as cataract, hernia, hydrocele, benign prostatic hypertrophy, joint replacement and varicose veins are excluded until 24 months of continuous coverage have elapsed.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-26",
+    "safe_date": "2026-02-25"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-038",
+   "page": {
+    "reason": "Robotic-assisted prostatectomy is a modern treatment payable only up to 50% of the Sum Insured, which has been exhausted by the amount already settled.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(d)",
+    "clause_text": "Modern treatment methods including robotic surgery, intravitreal injections, oral chemotherapy, immunotherapy and stem cell therapy are covered up to 50% of the Sum Insured in a policy year.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-11",
+    "safe_date": "2026-03-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-039",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the original final hospital bill with break-up.",
+    "letter_date": "2025-08-01",
+    "safe_date": "2026-07-31"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-040",
+   "page": {
+    "reason": "The hospitalisation was intimated on 14-11-2026, which is 9 days after the date of admission, against the required intimation within 48 hours of an emergency admission.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "5.1.2",
+    "clause_text": "The insured shall notify the Company or its TPA within 48 hours of an emergency admission and at least 72 hours before a planned admission. Delay may be condoned if reasons beyond control are shown.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-041",
+   "page": {
+    "reason": "The insured occupied a single private AC room at Rs 7,500 per day against an eligible room rent of Rs 3,000 per day; proportionate deduction is applied.",
+    "cited": "clause 5.3.1",
+    "status": "cited, but it is about something else",
+    "clause": "2.3.1",
+    "clause_text": "Room rent, boarding and nursing expenses are payable up to 1% of the Sum Insured per day for a normal room and 2% per day for ICU. Where a higher room is occupied, associated expenses are paid proportionately.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-26",
+    "safe_date": "2026-05-25"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-042",
+   "page": {
+    "reason": "Room category opted is above the eligible limit, hence associated medical expenses have been deducted proportionately and the balance claim is not payable.",
+    "cited": "clause 5.1.4",
+    "status": "cited, but it is about something else",
+    "clause": "2.3.1",
+    "clause_text": "Room rent, boarding and nursing expenses are payable up to 1% of the Sum Insured per day for a normal room and 2% per day for ICU. Where a higher room is occupied, associated expenses are paid proportionately.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-06",
+    "safe_date": "2027-08-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-043",
+   "page": {
+    "reason": "The illness for which treatment was taken manifested within the first 30 days of inception of the policy, other than by accident, and is therefore not covered.",
+    "cited": "clause 3.1.1",
+    "status": "cited",
+    "clause": "3.1.1",
+    "clause_text": "Expenses for any illness contracted within 30 days from the first policy commencement date are excluded, except claims arising from an accident. This exclusion does not apply on continuous renewals.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-15",
+    "safe_date": "2026-07-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-044",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the investigation reports.",
+    "letter_date": "2025-03-09",
+    "safe_date": "2026-03-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-045",
+   "page": {
+    "reason": "Panchakarma therapy availed at the facility does not qualify as AYUSH inpatient treatment as the facility does not meet the minimum criteria laid down.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(e)",
+    "clause_text": "Inpatient AYUSH treatment is payable only in a government recognised AYUSH hospital or teaching hospital with at least five inpatient beds and qualified practitioners in charge round the clock.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-07",
+    "safe_date": "2027-02-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-046",
+   "page": {
+    "reason": "Despite two reminders, the original hospital bills, indoor case papers and investigation reports were not submitted, and the claim is closed for want of documents.",
+    "cited": "clause 6.2.2",
+    "status": "cited, not in your policy",
+    "clause": "5.1.4",
+    "clause_text": "All claim documents for reimbursement must be submitted within 30 days of the date of discharge. The Company may condone delay on merits where it is proved to be for reasons beyond the insured's control.",
+    "says": null,
+    "check": null,
+    "documents": "Despite two reminders, the original hospital bills, indoor case papers and investigation reports were not submitted, and the claim is closed for want of documents.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-047",
+   "page": {
+    "reason": "The hospitalisation was for evaluation of abdominal pain and all reports were within normal limits; no treatment requiring inpatient care was given.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(g)",
+    "clause_text": "Expenses for hospitalisation primarily for investigation and evaluation are excluded where no active treatment is given and the tests do not lead to a positive diagnosis requiring inpatient care.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the signed claim form with KYC documents may be sent to us for review of this decision.",
+    "letter_date": "2025-03-05",
+    "safe_date": "2026-03-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-048",
+   "page": {
+    "reason": "As per records, the policy commenced on 02-09-2026 and the first symptoms of dengue fever were noted on 19-09-2026, which falls within the initial waiting period.",
+    "cited": "clause 2.5.4",
+    "status": "cited, but it is about something else",
+    "clause": "3.1.1",
+    "clause_text": "Expenses for any illness contracted within 30 days from the first policy commencement date are excluded, except claims arising from an accident. This exclusion does not apply on continuous renewals.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-09-19",
+    "safe_date": "2027-09-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-049",
+   "page": {
+    "reason": "There has been non-disclosure of material facts at the time of proposal, namely a prior history of coronary angioplasty, and the claim stands repudiated.",
+    "cited": "clause 6.2.5",
+    "status": "cited",
+    "clause": "6.2.5",
+    "clause_text": "If any material fact is misrepresented, misdescribed or not disclosed in the proposal form, the policy shall be void, all premium forfeited, and no claim under the policy shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-17",
+    "safe_date": "2026-02-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-050",
+   "page": {
+    "reason": "CLM48280510 | 12 January 2026 | 18 January 2026 | 1,46,250 | 0 | Repudiated | As the hospitalisation was for de-addiction and alcohol withdrawal management, the expenses incurred are not payable under the policy.",
+    "cited": "clause 2.3.4",
+    "status": "cited, not in your policy",
+    "clause": "4.2.11",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences, including injuries sustained under the influence of alcohol or drugs, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the discharge summary and the first consultation prescription within 15 days of this letter.",
+    "letter_date": "2026-03-18",
+    "safe_date": "2027-03-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-051",
+   "page": {
+    "reason": "Rhinoplasty performed in this case is cosmetic in nature and was not necessitated by an accident or for reconstruction following cancer or burns.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.7",
+    "clause_text": "Surgical treatment of obesity is excluded unless BMI is 40 or more, or 35 or more with severe co-morbidities. Cosmetic or plastic surgery is excluded unless needed for reconstruction after accident, burns or cancer.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-12",
+    "safe_date": "2027-07-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-052",
+   "page": {
+    "reason": "No pre-authorisation request or claim intimation was received during the hospital stay and the reasons given for the delay are not acceptable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part V(a)",
+    "clause_text": "The insured or hospital must intimate the claim within 24 hours of an emergency admission or 48 hours before a planned admission. Claims intimated late may be rejected unless the delay is justified.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the first consultation prescription within 15 days of this letter.",
+    "letter_date": "2025-12-13",
+    "safe_date": "2026-12-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-053",
+   "page": {
+    "reason": "CLM52426800 | 31 July 2025 | 3 August 2025 | 1,46,250 | 0 | Repudiated | The treating doctor's certificate confirms that the condition existed for three years before the policy start date, and therefore the claim is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the past treatment records for the last three years may be sent to us for review of this decision.",
+    "letter_date": "2025-08-31",
+    "safe_date": "2026-08-30"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-054",
+   "page": {
+    "reason": "Delay in claim intimation has prevented the company from verifying the admission and treatment, and the claim is therefore not considered.",
+    "cited": "clause 5.1.2",
+    "status": "cited, but it is about something else",
+    "clause": "5.1.4",
+    "clause_text": "All claim documents for reimbursement must be submitted within 30 days of the date of discharge. The Company may condone delay on merits where it is proved to be for reasons beyond the insured's control.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the signed claim form with KYC documents and the investigation reports may be sent to us for review of this decision.",
+    "letter_date": "2026-07-20",
+    "safe_date": "2027-07-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-055",
+   "page": {
+    "reason": "The MLC and police report indicate an intentional self-inflicted injury, and treatment for such injuries is not covered under the policy.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(d)",
+    "clause_text": "Treatment for intentional self-inflicted injury or attempted suicide, and for injuries arising from participation in hazardous or adventure sports or any professional sport, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the MLC/FIR copy and the original final hospital bill with break-up may be sent to us for review of this decision.",
+    "letter_date": "2025-12-20",
+    "safe_date": "2026-12-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-056",
+   "page": {
+    "reason": "No active treatment was administered during hospitalisation; the stay was for diagnostic workup only and the claim does not fall within the scope of cover.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.3",
+    "clause_text": "Expenses for admission primarily for diagnostics and evaluation purposes only are excluded, as are diagnostic expenses not related or incidental to the current diagnosis and treatment.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the discharge summary and the pharmacy bills with prescriptions.",
+    "letter_date": "2025-07-18",
+    "safe_date": "2026-07-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-057",
+   "page": {
+    "reason": "CLM45123431 | 5 May 2025 | 6 May 2025 | 1,46,250 | 0 | Repudiated | Dental treatment, including root canal and extraction of the impacted third molar, is not payable unless it requires hospitalisation due to an accident.",
+    "cited": "clause 4.2.14",
+    "status": "cited",
+    "clause": "4.2.14",
+    "clause_text": "Dental treatment or surgery of any kind is excluded unless necessitated due to an accident and requiring hospitalisation. Dentures, implants and orthodontic treatment are excluded in all cases.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-17",
+    "safe_date": "2026-06-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-058",
+   "page": {
+    "reason": "Claim is for a pre-existing illness for which the required continuous coverage of four years with the Company has not been completed.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-19",
+    "safe_date": "2026-08-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-059",
+   "page": {
+    "reason": "Since this is the first year of the policy and the disease was contracted during the initial waiting period, the claim cannot be admitted.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(a)",
+    "clause_text": "No claim is payable for any illness first diagnosed or treated within 30 days of commencement of the first policy, except hospitalisation following an accident. Not applicable on continuous renewal.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-14",
+    "safe_date": "2027-02-13"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-060",
+   "page": {
+    "reason": "Denial of cashless facility does not mean rejection of the claim; however, any reimbursement claim will be examined under the same policy terms and conditions.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "5.1.2",
+    "clause_text": "The insured shall notify the Company or its TPA within 48 hours of an emergency admission and at least 72 hours before a planned admission. Delay may be condoned if reasons beyond control are shown.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-04",
+    "safe_date": "2026-09-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-061",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the treating doctor's certificate on duration of ailment to the claims department for reconsideration.",
+    "letter_date": "2025-01-11",
+    "safe_date": "2026-01-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-062",
+   "page": {
+    "reason": "Treatment outside the opted zone attracts a co-payment, and the amount of Rs 21,600 representing this share has been deducted from the claim.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(d)",
+    "clause_text": "Premium is charged by residence zone. If treatment is taken in a higher-cost zone than the zone opted, a co-payment of 15% (Zone B) or 25% (Zone C) shall apply to each admissible claim.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-01-13",
+    "safe_date": "2026-01-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-063",
+   "page": {
+    "reason": "Emergency admission was required to be intimated within 24 hours, but the first intimation was received only after discharge, on 07-11-2026.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part V(a)",
+    "clause_text": "The insured or hospital must intimate the claim within 24 hours of an emergency admission or 48 hours before a planned admission. Claims intimated late may be rejected unless the delay is justified.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-064",
+   "page": {
+    "reason": "Total knee replacement is listed among the specified procedures with a waiting period that has not yet elapsed for the insured person.",
+    "cited": "clause 3.1.3",
+    "status": "cited",
+    "clause": "3.1.3",
+    "clause_text": "Listed conditions such as cataract, hernia, hydrocele, benign prostatic hypertrophy, joint replacement and varicose veins are excluded until 24 months of continuous coverage have elapsed.",
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the indoor case papers and the signed claim form with KYC documents to the claims department for reconsideration.",
+    "letter_date": "2024-12-18",
+    "safe_date": "2025-12-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-065",
+   "page": {
+    "reason": "Injuries were sustained during a paragliding activity at a hill station, which is a hazardous adventure sport, and treatment arising from it is excluded.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(d)",
+    "clause_text": "Treatment for intentional self-inflicted injury or attempted suicide, and for injuries arising from participation in hazardous or adventure sports or any professional sport, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-04",
+    "safe_date": "2027-04-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-066",
+   "page": {
+    "reason": "The hospital where the insured was treated has been de-empanelled and placed on the excluded provider list notified on our website; the claim is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(a)",
+    "clause_text": "No claim is payable for treatment at an excluded provider notified on the Company website, except for stabilisation in a life-threatening emergency, up to the point of stabilisation only.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-20",
+    "safe_date": "2027-02-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-067",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the treating doctor's certificate on duration of ailment and the investigation reports may be sent to us for review of this decision.",
+    "letter_date": "2025-02-09",
+    "safe_date": "2026-02-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-068",
+   "page": {
+    "reason": "The insured was admitted at 10:40 hrs and discharged at 20:15 hrs on the same day, which is less than the minimum 24 hours of hospitalisation required.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(b)",
+    "clause_text": "Hospitalisation means admission for a minimum of 24 consecutive inpatient care hours, except for listed day care procedures. Admission for observation only shall not be treated as hospitalisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-14",
+    "safe_date": "2026-04-13"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-069",
+   "page": {
+    "reason": "The Claims Review Committee has re-examined the file, including the additional papers you furnished.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(b)",
+    "clause_text": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-08",
+    "safe_date": "2027-06-07"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-070",
+   "page": {
+    "reason": "Expenses for dental implants and related hospital charges are excluded, as no accidental injury has been established from the records submitted.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.14",
+    "clause_text": "Dental treatment or surgery of any kind is excluded unless necessitated due to an accident and requiring hospitalisation. Dentures, implants and orthodontic treatment are excluded in all cases.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the pharmacy bills with prescriptions and the MLC/FIR copy.",
+    "letter_date": "2025-08-19",
+    "safe_date": "2026-08-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-071",
+   "page": {
+    "reason": "The injuries were sustained while the insured was under the influence of alcohol as per the MLC report, and such claims are not admissible.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.11",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences, including injuries sustained under the influence of alcohol or drugs, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish us to reconsider, please submit the discharge summary and the past treatment records for the last three years within 15 days of this letter.",
+    "letter_date": "2025-11-25",
+    "safe_date": "2026-11-24"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-072",
+   "page": {
+    "reason": "The claim relates to treatment for obesity and weight control, which is not payable unless the stated medical criteria are fully met.",
+    "cited": "clause 2.3.4",
+    "status": "cited, not in your policy",
+    "clause": "4.2.7",
+    "clause_text": "Surgical treatment of obesity is excluded unless BMI is 40 or more, or 35 or more with severe co-morbidities. Cosmetic or plastic surgery is excluded unless needed for reconstruction after accident, burns or cancer.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-29",
+    "safe_date": "2026-05-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-073",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-05",
+    "safe_date": "2026-09-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-074",
+   "page": {
+    "reason": "CLM77247271 | 02-05-2026 | 07-05-2026 | 1,46,250 | 0 | Repudiated | Cataract surgery expenses are subject to a fixed sub-limit per eye; the sub-limit for the left eye has already been utilised in an earlier claim this year.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(b)",
+    "clause_text": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-25",
+    "safe_date": "2027-07-24"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-075",
+   "page": {
+    "reason": "The fracture occurred while participating in a motor rally as a professional, and losses from hazardous or adventure sports are excluded.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(d)",
+    "clause_text": "Treatment for intentional self-inflicted injury or attempted suicide, and for injuries arising from participation in hazardous or adventure sports or any professional sport, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-27",
+    "safe_date": "2026-06-26"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-076",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the original final hospital bill with break-up and the investigation reports to the claims department for reconsideration.",
+    "letter_date": "2025-05-16",
+    "safe_date": "2026-05-15"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-077",
+   "page": {
+    "reason": "Expenses for oral chemotherapy and immunotherapy beyond the specified limit for advanced treatment procedures cannot be considered.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(d)",
+    "clause_text": "Modern treatment methods including robotic surgery, intravitreal injections, oral chemotherapy, immunotherapy and stem cell therapy are covered up to 50% of the Sum Insured in a policy year.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-06",
+    "safe_date": "2027-02-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-078",
+   "page": {
+    "reason": "The policy was issued under Zone C premium and treatment was taken in a Zone A city; a co-payment of 25% on the admissible amount has been applied.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(d)",
+    "clause_text": "Premium is charged by residence zone. If treatment is taken in a higher-cost zone than the zone opted, a co-payment of 15% (Zone B) or 25% (Zone C) shall apply to each admissible claim.",
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the first consultation prescription to the claims department for reconsideration.",
+    "letter_date": "2025-12-09",
+    "safe_date": "2026-12-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-079",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-080",
+   "page": {
+    "reason": "The admission was primarily for investigation and evaluation purposes, with no active line of treatment given during the stay, and such expenses are excluded.",
+    "cited": "clause 2.3.4",
+    "status": "cited, not in your policy",
+    "clause": "4.2.3",
+    "clause_text": "Expenses for admission primarily for diagnostics and evaluation purposes only are excluded, as are diagnostic expenses not related or incidental to the current diagnosis and treatment.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the treating doctor's certificate on duration of ailment and the MLC/FIR copy.",
+    "letter_date": "2026-05-29",
+    "safe_date": "2027-05-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-081",
+   "page": {
+    "reason": "Claims arising within the first thirty days of cover, other than accidental injuries, are not payable, and the present claim falls within that period.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(a)",
+    "clause_text": "No claim is payable for any illness first diagnosed or treated within 30 days of commencement of the first policy, except hospitalisation following an accident. Not applicable on continuous renewal.",
+    "says": null,
+    "check": null,
+    "documents": "For any review, the following must accompany your request: the original final hospital bill with break-up.",
+    "letter_date": "2025-01-13",
+    "safe_date": "2026-01-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-082",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-083",
+   "page": {
+    "reason": "The insured has a documented history of rheumatoid arthritis since 2020, prior to inception, and the 48-month waiting period for pre-existing conditions is not over.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-06",
+    "safe_date": "2026-05-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-084",
+   "page": {
+    "reason": "The Ayurvedic treatment was taken at a wellness centre that is not a government recognised AYUSH hospital or teaching institution, so the claim is not admissible.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(e)",
+    "clause_text": "Inpatient AYUSH treatment is payable only in a government recognised AYUSH hospital or teaching hospital with at least five inpatient beds and qualified practitioners in charge round the clock.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly note that the signed claim form with KYC documents and the past treatment records for the last three years may be sent to us for review of this decision.",
+    "letter_date": "2026-01-20",
+    "safe_date": "2027-01-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-085",
+   "page": {
+    "reason": "The procedure undergone, namely lithotripsy performed on an outpatient basis, does not appear in the list of day care procedures annexed to the policy, hence not tenable.",
+    "cited": "clause 2.5.4",
+    "status": "cited",
+    "clause": "2.5.4",
+    "clause_text": "Day care procedures listed in Annexure III are covered even if hospitalisation is less than 24 hours. Procedures not listed in Annexure III are payable only on completion of 24 hours of inpatient stay.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-26",
+    "safe_date": "2026-11-25"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-086",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-21",
+    "safe_date": "2027-08-20"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-087",
+   "page": {
+    "reason": "Premium lens and cataract surgery charges beyond the eye-wise limit stated in the policy schedule have been disallowed in full.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(b)",
+    "clause_text": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": "You may furnish the first consultation prescription and the discharge summary to the claims department for reconsideration.",
+    "letter_date": "2025-12-24",
+    "safe_date": "2026-12-23"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-088",
+   "page": {
+    "reason": "Medical records show the patient is a known case of type 2 diabetes mellitus for 6 years, which predates the policy, and the present admission is a complication of it.",
+    "cited": "clause 5.1.4",
+    "status": "cited, but it is about something else",
+    "clause": "3.1.2",
+    "clause_text": "Expenses related to treatment of a pre-existing disease and its direct complications are excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-23",
+    "safe_date": "2026-06-22"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-089",
+   "page": {
+    "reason": "The proposal form answered 'No' to all medical history questions, whereas records establish a known case of epilepsy on regular medication before inception.",
+    "cited": "clause 6.2.5",
+    "status": "cited",
+    "clause": "6.2.5",
+    "clause_text": "If any material fact is misrepresented, misdescribed or not disclosed in the proposal form, the policy shall be void, all premium forfeited, and no claim under the policy shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-01-17",
+    "safe_date": "2026-01-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-090",
+   "page": {
+    "reason": "The hospital bills submitted were found altered on verification with the provider, and the claim is rejected for misrepresentation and fraudulent intent.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(b)",
+    "clause_text": "The policy is issued on the basis of the proposal and declarations. Any non-disclosure, misrepresentation or fraud, including inflated or altered bills, shall make the claim and the policy void.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-22",
+    "safe_date": "2026-03-21"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-091",
+   "page": {
+    "reason": "As per the age of the insured on the date of admission, 20 percent of every admissible claim is to be borne by the insured and has been deducted.",
+    "cited": "clause 5.1.3",
+    "status": "cited, not in your policy",
+    "clause": "5.3.1",
+    "clause_text": "Where the insured person is aged 61 years or above on the date of admission, a co-payment of 20% shall apply on each admissible claim, and the Company's liability is restricted to the balance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-12-02",
+    "safe_date": "2026-12-01"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-092",
+   "page": {
+    "reason": "Treatment for inguinal hernia falls under the list of specified illnesses having a two-year waiting period, which has not been completed in this case.",
+    "cited": "clause 4.2.3",
+    "status": "cited, but it is about something else",
+    "clause": "3.1.3",
+    "clause_text": "Listed conditions such as cataract, hernia, hydrocele, benign prostatic hypertrophy, joint replacement and varicose veins are excluded until 24 months of continuous coverage have elapsed.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-01",
+    "safe_date": "2026-07-31"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-093",
+   "page": {
+    "reason": "Expenses incurred primarily for investigation and evaluation of the complaint, without any positive findings leading to treatment, are not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(g)",
+    "clause_text": "Expenses for hospitalisation primarily for investigation and evaluation are excluded where no active treatment is given and the tests do not lead to a positive diagnosis requiring inpatient care.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-12-15",
+    "safe_date": "2026-12-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-094",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-19",
+    "safe_date": "2026-08-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-095",
+   "page": {
+    "reason": "The claim for intravitreal anti-VEGF injections exceeds the limit applicable to modern and advanced treatment methods under your plan.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part II(d)",
+    "clause_text": "Modern treatment methods including robotic surgery, intravitreal injections, oral chemotherapy, immunotherapy and stem cell therapy are covered up to 50% of the Sum Insured in a policy year.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-096",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-12-30",
+    "safe_date": "2026-12-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-097",
+   "page": {
+    "reason": "At the time of proposal the insured did not disclose an earlier hospitalisation for pancreatitis in 2024, which is a material fact relevant to underwriting.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part III(c)",
+    "clause_text": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-15",
+    "safe_date": "2027-02-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-098",
+   "page": {
+    "reason": "Since the insured opted for Zone B pricing but availed treatment in a metro city of Zone A, the zone-based co-payment applies and that share is not payable.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part VI(d)",
+    "clause_text": "Premium is charged by residence zone. If treatment is taken in a higher-cost zone than the zone opted, a co-payment of 15% (Zone B) or 25% (Zone C) shall apply to each admissible claim.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-19",
+    "safe_date": "2027-01-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-099",
+   "page": {
+    "reason": "The claim has been raised from a hospital listed as an excluded provider, and the admission does not qualify as an emergency for stabilisation.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Part IV(a)",
+    "clause_text": "No claim is payable for treatment at an excluded provider notified on the Company website, except for stabilisation in a life-threatening emergency, up to the point of stabilisation only.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind3-100",
+   "page": {
+    "reason": "The discharge summary records alcoholic liver disease with history of chronic alcohol intake, and treatment arising from alcohol abuse is excluded from cover.",
+    "cited": "clause 4.2.11",
+    "status": "cited",
+    "clause": "4.2.11",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences, including injuries sustained under the influence of alcohol or drugs, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-04",
+    "safe_date": "2027-02-03"
+   },
+   "same": true
+  }
+ ]
+}
