@@ -229,7 +229,8 @@ function setupOwn() {
     const status = $("[data-photo-status]");
     status.textContent = "Reading the photo in this browser (the first time loads about 15 MB)…";
     try {
-      const { createWorker } = await import("https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.esm.min.js");
+      const mod = await import("https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.esm.min.js");
+      const createWorker = mod.createWorker || mod.default.createWorker;
       const ocr = await createWorker("eng"); const { data: { text } } = await ocr.recognize(file); await ocr.terminate();
       $("#own-text").value = text.trim();
       status.textContent = "Done. This text was read by OCR and may have mistakes: check every word, above all the dates and clause numbers, then press Read the letter.";
