@@ -1,0 +1,1895 @@
+[
+ {
+  "id": "blind4-001",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/324133/53",
+   "CLM43399130"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-002",
+  "kind": "none",
+  "reason": "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22. Only accidental injuries are payable in this period.",
+  "true_clause": "Exclusion E-03",
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/402734/95",
+   "CLM42846318"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-003",
+  "kind": "cited",
+  "reason": "The echo report dated 3 May 2022 already showed severe mitral stenosis. That is before the cover started, and the valve replacement now claimed is treatment of the same condition.",
+  "true_clause": "Exclusion E-01",
+  "cited": "Exclusion E-01",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/309039/13",
+   "CLM55584382"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-004",
+  "kind": "not_in_policy",
+  "reason": "The discharge summary gives the diagnosis as alcohol withdrawal syndrome with a history of daily alcohol intake for 12 years.",
+  "true_clause": "Article 7(14)(a)(ii)",
+  "cited": "Article 16",
+  "letter_date": "2025-11-13",
+  "docs": [
+   "the final bill with item-wise break-up"
+  ],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/463472/39",
+   "CLM72867151"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-005",
+  "kind": "not_in_policy",
+  "reason": "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost. The balance has been processed.",
+  "true_clause": "Article 14(1)(d)",
+  "cited": "Article 16",
+  "letter_date": "2025-10-15",
+  "docs": [
+   "the first consultation paper",
+   "the implant invoice with sticker"
+  ],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/594839/89",
+   "CLM79877609"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-006",
+  "kind": "cited",
+  "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+  "true_clause": "Exclusion E-17",
+  "cited": "Exclusion E-17",
+  "letter_date": "2025-01-28",
+  "docs": [],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/891313/91",
+   "CLM95178044"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-007",
+  "kind": "cited",
+  "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+  "true_clause": "Exclusion E-09",
+  "cited": "Exclusion E-09",
+  "letter_date": "2026-08-22",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/901575/95",
+   "CLM68355215"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-008",
+  "kind": "wrong_clause",
+  "reason": "The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission.",
+  "true_clause": "Benefit B-1.1",
+  "cited": "Definition D-11",
+  "letter_date": "2026-04-30",
+  "docs": [
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/204205/20",
+   "CLM35830790"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-009",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-11-06",
+  "docs": [
+   "the first consultation paper",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/597052/29",
+   "CLM68576317"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-010",
+  "kind": "none",
+  "reason": "The nursing home has only 6 in-patient beds and no operation theatre of its own, as confirmed during our visit.",
+  "true_clause": "Definition D-11",
+  "cited": null,
+  "letter_date": "2025-07-24",
+  "docs": [],
+  "private": [
+   "Ms. Lalrinpuii Hmar",
+   "P/824589/96",
+   "CLM81992139"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-011",
+  "kind": "none",
+  "reason": "Claim is for ureteric calculus removal (URSL) costing Rs. 86,400; the policy has run for 11 months only, which is short of the waiting period for stone disease.",
+  "true_clause": "Article 3(2)(b)",
+  "cited": null,
+  "letter_date": "2026-03-26",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/145610/69",
+   "CLM75728957"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-012",
+  "kind": "cited",
+  "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+  "true_clause": "Article 7(6)(c)",
+  "cited": "Article 7(6)(c)",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/263501/71",
+   "CLM89658451"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-013",
+  "kind": "wrong_clause",
+  "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+  "true_clause": "Exclusion E-14",
+  "cited": "Benefit B-5(c)",
+  "letter_date": "2025-08-18",
+  "docs": [],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/653134/38",
+   "CLM89851500"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-014",
+  "kind": "not_in_policy",
+  "reason": "We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge.",
+  "true_clause": "Article 9(2)(c)",
+  "cited": "Article 5(4)(c)",
+  "letter_date": "2025-02-14",
+  "docs": [
+   "the first consultation paper",
+   "the original discharge summary"
+  ],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/411275/43",
+   "CLM36328987"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-015",
+  "kind": "cited",
+  "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+  "true_clause": "Article 5(4)(a)",
+  "cited": "Article 5(4)(a)",
+  "letter_date": "2025-08-29",
+  "docs": [],
+  "private": [
+   "Smt. Meenakshi Sundaram",
+   "P/178170/73",
+   "CLM51001162"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-016",
+  "kind": "wrong_clause",
+  "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+  "true_clause": "Definition D-11",
+  "cited": "Benefit B-1.1",
+  "letter_date": "2026-01-12",
+  "docs": [
+   "the first consultation paper"
+  ],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/445834/23",
+   "CLM49920501"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-017",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-04-10",
+  "docs": [],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/182737/87",
+   "CLM71160529"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-018",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-06-29",
+  "docs": [],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/121804/87",
+   "CLM80859862"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-019",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/472811/13",
+   "CLM79861794"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-020",
+  "kind": "cited",
+  "reason": "Policy was not in force on the date of admission. Renewal was done only after the patient had been admitted.",
+  "true_clause": "Article 12(5)",
+  "cited": "Article 12(5)",
+  "letter_date": "2025-02-26",
+  "docs": [],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/744971/69",
+   "CLM42716903"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-021",
+  "kind": "not_in_policy",
+  "reason": "The pre-authorisation form does not give the duration of the present complaint or the past history, and the hospital has not answered our query raised on the portal.",
+  "true_clause": "Condition C-4(ii)",
+  "cited": "Condition C-4(v)",
+  "letter_date": "2026-08-03",
+  "docs": [
+   "indoor case papers with nursing charts",
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Smt. Meenakshi Sundaram",
+   "P/621072/47",
+   "CLM22802746"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-022",
+  "kind": "cited",
+  "reason": "The patient underwent FESS for chronic sinusitis. Since the cover began less than two years ago, the Rs. 1,12,000 claimed is not payable.",
+  "true_clause": "Exclusion E-02(b)",
+  "cited": "Exclusion E-02(b)",
+  "letter_date": "2026-04-07",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/199869/65",
+   "CLM43349899"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-023",
+  "kind": "none",
+  "reason": "Charges for PPE kit, sanitiser, diet for attendant and documentation are not payable items under the list of non-payables.",
+  "true_clause": "Article 14(1)(d)",
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/353987/83",
+   "CLM91862554"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-024",
+  "kind": "not_in_policy",
+  "reason": "The reimbursement claim documents were received 74 days after discharge, with no explanation for the delay.",
+  "true_clause": "Article 9(2)(c)",
+  "cited": "Article 3(2)(e)",
+  "letter_date": "2025-02-01",
+  "docs": [
+   "KYC documents of the insured (PAN and address proof)",
+   "past treatment records for the last three years"
+  ],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/718338/29",
+   "CLM78322573"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-025",
+  "kind": "none",
+  "reason": "The platelet-rich plasma therapy given for tendon pain is experimental in nature as per our medical panel.",
+  "true_clause": "Exclusion E-17",
+  "cited": null,
+  "letter_date": "2026-04-26",
+  "docs": [
+   "all investigation reports in original"
+  ],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/680784/40",
+   "CLM36857265"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-026",
+  "kind": "cited",
+  "reason": "Eligible room category is twin sharing; the patient stayed in a single private room, and Rs. 41,280 has been deducted proportionately from the hospital bill.",
+  "true_clause": "Article 5(4)(a)",
+  "cited": "Article 5(4)(a)",
+  "letter_date": "2025-07-17",
+  "docs": [],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/823021/17",
+   "CLM11671768"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-027",
+  "kind": "cited",
+  "reason": "Room rent entitlement is 1% of the sum insured (Rs. 3,000 per day) but the room billed was Rs. 6,000 per day. Hence only 50% of surgeon, anaesthetist, OT and investigation charges is payable.",
+  "true_clause": "Article 5(4)(a)",
+  "cited": "Article 5(4)(a)",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/273220/47",
+   "CLM25671989"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-028",
+  "kind": "wrong_clause",
+  "reason": "The claim relates to haemorrhoidectomy for grade III piles, while the policy is only in its second year of continuous cover.",
+  "true_clause": "Exclusion E-02(b)",
+  "cited": "Exclusion E-17",
+  "letter_date": "2025-04-16",
+  "docs": [
+   "the implant invoice with sticker"
+  ],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/453758/56",
+   "CLM68402860"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-029",
+  "kind": "not_in_policy",
+  "reason": "Total stay in hospital was under 24 hours and the treatment given was oral medication and observation only.",
+  "true_clause": "Article 5",
+  "cited": "Article 4(2)",
+  "letter_date": "2026-06-12",
+  "docs": [
+   "the implant invoice with sticker"
+  ],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/220479/69",
+   "CLM66474582"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-030",
+  "kind": "cited",
+  "reason": "The bills are for consultation, dressing and oral medicines taken without any admission to a ward.",
+  "true_clause": "Exclusion E-14",
+  "cited": "Exclusion E-14",
+  "letter_date": "2025-06-09",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/716917/75",
+   "CLM83556250"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-031",
+  "kind": "none",
+  "reason": "The proposal form signed on 12 January 2024 answered 'No' to the question on heart disease, although the insured had undergone coronary angioplasty in 2020.",
+  "true_clause": "Article 11",
+  "cited": null,
+  "letter_date": "2025-03-18",
+  "docs": [],
+  "private": [
+   "Smt. Meenakshi Sundaram",
+   "P/945962/29",
+   "CLM83284638"
+  ],
+  "layout": 0,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-032",
+  "kind": "wrong_clause",
+  "reason": "Claim intimation was given after the patient had already left the hospital. Papers were lodged 3 months late and the delay has not been satisfactorily explained.",
+  "true_clause": "Article 9(2)(c)",
+  "cited": "Article 3(3)",
+  "letter_date": "2025-05-23",
+  "docs": [
+   "all investigation reports in original"
+  ],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/853704/60",
+   "CLM94445917"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-033",
+  "kind": "not_in_policy",
+  "reason": "The treating hospital has been on the excluded providers list since 1 April 2023 and the admission was planned, not a life-threatening emergency.",
+  "true_clause": "Condition C-4",
+  "cited": "Exclusion E-12(c)",
+  "letter_date": "2025-02-13",
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/613983/38",
+   "CLM94356730"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-034",
+  "kind": "cited",
+  "reason": "The limit for robotic surgery in the policy year has already been used up by the payment made for the earlier claim.",
+  "true_clause": "Benefit B-2.3",
+  "cited": "Benefit B-2.3",
+  "letter_date": "2026-04-10",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/804414/66",
+   "CLM19020619"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-035",
+  "kind": "cited",
+  "reason": "Request for cashless was received after the patient had already been discharged.",
+  "true_clause": "Condition C-4(ii)",
+  "cited": "Condition C-4(ii)",
+  "letter_date": "2025-09-10",
+  "docs": [],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/579744/23",
+   "CLM72978259"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-036",
+  "kind": "cited",
+  "reason": "Admission and discharge are recorded within seven hours of each other. Dressing of a superficial wound is not a listed day care procedure.",
+  "true_clause": "Article 5",
+  "cited": "Article 5",
+  "letter_date": "2026-06-20",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/214027/37",
+   "CLM51740451"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-037",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-04-07",
+  "docs": [
+   "the original discharge summary"
+  ],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/409733/61",
+   "CLM84511346"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-038",
+  "kind": "wrong_clause",
+  "reason": "Revision of an old healed forearm scar is intended to improve appearance. The records do not show that it was required to restore function after an accident, burn or cancer.",
+  "true_clause": "Article 7(6)(c)",
+  "cited": "Article 12(5)",
+  "letter_date": "2025-08-17",
+  "docs": [],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/789773/91",
+   "CLM61453164"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-039",
+  "kind": "cited",
+  "reason": "The history sheet shows chronic kidney disease on treatment for 4 years prior to policy inception; the present dialysis-related admission arises out of the same ailment.",
+  "true_clause": "Article 3(3)",
+  "cited": "Article 3(3)",
+  "letter_date": "2025-04-03",
+  "docs": [],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/905892/65",
+   "CLM94086420"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-040",
+  "kind": "cited",
+  "reason": "Co-pay deducted: Rs. 31,940. This is the insured's share because of age at entry.",
+  "true_clause": "Benefit B-5(c)",
+  "cited": "Benefit B-5(c)",
+  "letter_date": "2025-06-10",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/501882/69",
+   "CLM12285285"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-041",
+  "kind": "not_in_policy",
+  "reason": "Past history of bronchial asthma on regular inhalers for 8 years was not declared in the proposal at the time of taking the policy.",
+  "true_clause": "Article 11",
+  "cited": "Article 4(2)",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/871612/36",
+   "CLM55934484"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-042",
+  "kind": "cited",
+  "reason": "The pharmacy invoices totalling Rs. 62,340 were confirmed by the issuing chemist to be fabricated.",
+  "true_clause": "Article 11(3)",
+  "cited": "Article 11(3)",
+  "letter_date": "2025-10-27",
+  "docs": [
+   "the treating doctor's certificate on duration of illness"
+  ],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/537932/60",
+   "CLM35512036"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-043",
+  "kind": "cited",
+  "reason": "As per the discharge summary the complaints began within the first month of the policy. Illness claims in this window are not payable.",
+  "true_clause": "Article 3(1)",
+  "cited": "Article 3(1)",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/283838/97",
+   "CLM43622278"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-044",
+  "kind": "cited",
+  "reason": "The insured entered the policy at the age of 63, so 20% of the admissible amount is to be borne by the insured.",
+  "true_clause": "Benefit B-5(c)",
+  "cited": "Benefit B-5(c)",
+  "letter_date": "2026-04-19",
+  "docs": [
+   "past treatment records for the last three years",
+   "all investigation reports in original"
+  ],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/112326/32",
+   "CLM74607346"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-045",
+  "kind": "none",
+  "reason": "Hospital records note that the insured has been a known case of hypertension since 2017, and the current admission is for hypertensive heart disease in the second policy year.",
+  "true_clause": "Article 3(3)",
+  "cited": null,
+  "letter_date": "2025-06-13",
+  "docs": [
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/884894/69",
+   "CLM91658655"
+  ],
+  "layout": 0,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-046",
+  "kind": "cited",
+  "reason": "Treatment was taken in a Zone A city while the premium paid is for Zone C; the additional co-pay has been applied to the admissible amount of Rs. 2,14,600.",
+  "true_clause": "Benefit B-5(c)",
+  "cited": "Benefit B-5(c)",
+  "letter_date": "2026-02-14",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/643590/51",
+   "CLM58362400"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-047",
+  "kind": "not_in_policy",
+  "reason": "The consultation paper dated 19.08.2021 records type 2 diabetes mellitus for six years, which pre-dates the first policy, and the present admission for diabetic foot is a direct complication of it.",
+  "true_clause": "Article 3(3)",
+  "cited": "Article 3(2)(e)",
+  "letter_date": "2026-08-24",
+  "docs": [],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/200149/56",
+   "CLM21367175"
+  ],
+  "layout": 0,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-048",
+  "kind": "wrong_clause",
+  "reason": "Laparoscopic cholecystectomy for gall stones was carried out in the 9th month of the policy.",
+  "true_clause": "Exclusion E-02(b)",
+  "cited": "Exclusion E-09",
+  "letter_date": "2025-02-17",
+  "docs": [],
+  "private": [
+   "Smt. Meenakshi Sundaram",
+   "P/525607/63",
+   "CLM25495028"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-049",
+  "kind": "none",
+  "reason": "Treatment taken is ovum pick-up and embryo transfer (IVF cycle), which is assisted conception.",
+  "true_clause": "Exclusion E-21(iv)",
+  "cited": null,
+  "letter_date": "2026-04-01",
+  "docs": [],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/261265/68",
+   "CLM32990913"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-050",
+  "kind": "cited",
+  "reason": "The insured was admitted for acute gastroenteritis on the 19th day after the first policy commenced, and the illness is not accidental in origin.",
+  "true_clause": "Article 3(1)",
+  "cited": "Article 3(1)",
+  "letter_date": "2025-09-30",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/881574/82",
+   "CLM60283170"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-051",
+  "kind": "wrong_clause",
+  "reason": "The earlier policy expired on the due date and the renewal premium was paid 17 days later; the date of admission falls in this gap.",
+  "true_clause": "Article 12(5)",
+  "cited": "Article 3(2)(b)",
+  "letter_date": "2026-03-09",
+  "docs": [],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/282586/32",
+   "CLM27418708"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-052",
+  "kind": "none",
+  "reason": "Our empanelment audit of 9 October 2023 found the clinic running from two rooms with four beds. It does not meet the criteria of a hospital under the policy.",
+  "true_clause": "Definition D-11",
+  "cited": null,
+  "letter_date": "2025-04-14",
+  "docs": [],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/969552/79",
+   "CLM61294120"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-053",
+  "kind": "cited",
+  "reason": "Our verification found that the hospital's in-patient register has no entry for the patient on the dates claimed, and the bills submitted carry a registration number that does not belong to the hospital.",
+  "true_clause": "Article 11(3)",
+  "cited": "Article 11(3)",
+  "letter_date": null,
+  "docs": [
+   "the original discharge summary",
+   "the final bill with item-wise break-up"
+  ],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/719149/25",
+   "CLM92570891"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-054",
+  "kind": "none",
+  "reason": "Treating surgeon's notes describe the procedure as bilateral blepharoplasty for aesthetic reasons.",
+  "true_clause": "Article 7(6)(c)",
+  "cited": null,
+  "letter_date": null,
+  "docs": [
+   "the final bill with item-wise break-up"
+  ],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/494019/26",
+   "CLM12807977"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-055",
+  "kind": "cited",
+  "reason": "The bed-head ticket shows that the patient was under in-patient care for less than 24 consecutive hours, and the procedure performed (intravenous iron infusion) is not in the day care list.",
+  "true_clause": "Article 5",
+  "cited": "Article 5",
+  "letter_date": "2026-06-09",
+  "docs": [],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/634127/56",
+   "CLM27210430"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-056",
+  "kind": "cited",
+  "reason": "The hospital where treatment was taken is not on our network list, so cashless facility cannot be extended.",
+  "true_clause": "Condition C-4",
+  "cited": "Condition C-4",
+  "letter_date": "2025-04-01",
+  "docs": [
+   "KYC documents of the insured (PAN and address proof)",
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/161741/87",
+   "CLM41515642"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-057",
+  "kind": "not_in_policy",
+  "reason": "Cataract surgery is payable up to Rs. 40,000 per eye; the bill is for Rs. 78,500 and the excess of Rs. 38,500 has been deducted.",
+  "true_clause": "Benefit B-2.3",
+  "cited": "Condition C-4(v)",
+  "letter_date": "2026-04-01",
+  "docs": [],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/554880/21",
+   "CLM48799962"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-058",
+  "kind": "cited",
+  "reason": "The deficiency letter asked for the anaesthesia record and the pre-operative X-ray films. Neither has been received after the reminders, and the file is closed as non-compliant.",
+  "true_clause": "Condition C-10",
+  "cited": "Condition C-10",
+  "letter_date": "2026-03-06",
+  "docs": [
+   "the original discharge summary"
+  ],
+  "private": [
+   "Ms. Lalrinpuii Hmar",
+   "P/274867/75",
+   "CLM70168457"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-059",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-06-25",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/961875/65",
+   "CLM63429719"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-060",
+  "kind": "wrong_clause",
+  "reason": "The patient walked in for mild viral fever. No IV medication, monitoring or procedure was required over the three days billed (Rs. 29,650).",
+  "true_clause": "Benefit B-1.1",
+  "cited": "Benefit B-2.3",
+  "letter_date": "2025-04-29",
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/577156/74",
+   "CLM55191355"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-061",
+  "kind": "cited",
+  "reason": "Phacoemulsification with IOL implantation (left eye) was done after only 14 months of continuous cover.",
+  "true_clause": "Article 3(2)(b)",
+  "cited": "Article 3(2)(b)",
+  "letter_date": "2026-03-24",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/658816/42",
+   "CLM85834581"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-062",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2025-01-15",
+  "docs": [],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/130158/88",
+   "CLM41659890"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-063",
+  "kind": "wrong_clause",
+  "reason": "No premium had been received for the period in which the hospitalisation took place, the renewal cheque having been dishonoured by the bank.",
+  "true_clause": "Article 12(5)",
+  "cited": "Article 7(11)",
+  "letter_date": "2025-02-22",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/836318/45",
+   "CLM81954929"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-064",
+  "kind": "cited",
+  "reason": "The admission was for diagnostic hystero-laparoscopy as part of evaluation of primary infertility.",
+  "true_clause": "Exclusion E-21(iv)",
+  "cited": "Exclusion E-21(iv)",
+  "letter_date": "2026-02-19",
+  "docs": [],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/974717/82",
+   "CLM13809684"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-065",
+  "kind": "cited",
+  "reason": "The treating hospital used ozone therapy and chelation for coronary artery disease. These are not recognised lines of treatment and Rs. 73,900 billed for them cannot be paid.",
+  "true_clause": "Exclusion E-17",
+  "cited": "Exclusion E-17",
+  "letter_date": "2025-05-28",
+  "docs": [],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/471874/92",
+   "CLM62855899"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-066",
+  "kind": "none",
+  "reason": "The treating gynaecologist's certificate states that the procedure was done to investigate inability to conceive for 4 years. Such treatment is outside the scope of cover.",
+  "true_clause": "Exclusion E-21(iv)",
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Ms. Lalrinpuii Hmar",
+   "P/298007/68",
+   "CLM98792965"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-067",
+  "kind": "not_in_policy",
+  "reason": "The pre-auth for a planned knee replacement reached us only on the morning of surgery. Admissibility could not be established from the two pages sent, so cashless is declined at this stage.",
+  "true_clause": "Condition C-4(ii)",
+  "cited": "Definition D-27",
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/273702/11",
+   "CLM49274386"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-068",
+  "kind": "cited",
+  "reason": "The insured is a known case of rheumatoid arthritis since 2019 as per the rheumatology OPD card, and the policy is in its first year.",
+  "true_clause": "Exclusion E-01",
+  "cited": "Exclusion E-01",
+  "letter_date": "2025-07-18",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/218314/37",
+   "CLM71184077"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-069",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-04-13",
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/155524/37",
+   "CLM91694532"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-070",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-08-14",
+  "docs": [
+   "all investigation reports in original",
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/356232/52",
+   "CLM39246266"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-071",
+  "kind": "cited",
+  "reason": "Despite our query and two reminders, the pharmacy bills in original and the payment receipt have not been submitted.",
+  "true_clause": "Condition C-10",
+  "cited": "Condition C-10",
+  "letter_date": null,
+  "docs": [
+   "the original discharge summary",
+   "past treatment records for the last three years"
+  ],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/679430/72",
+   "CLM64823482"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-072",
+  "kind": "none",
+  "reason": "Cashless request has come from a non-empanelled nursing home. The insured may pay the bill and file for reimbursement, which will be examined on merits.",
+  "true_clause": "Condition C-4",
+  "cited": null,
+  "letter_date": "2025-08-23",
+  "docs": [],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/397522/94",
+   "CLM30986526"
+  ],
+  "layout": 3,
+  "table": true,
+  "reason_in_cell": true,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-073",
+  "kind": "wrong_clause",
+  "reason": "Surgical removal of a wisdom tooth with cyst enucleation is a dental procedure. No accidental injury to the jaw is documented and the Rs. 27,500 claimed cannot be admitted.",
+  "true_clause": "Article 7(11)",
+  "cited": "Article 9(2)(c)",
+  "letter_date": "2026-03-28",
+  "docs": [],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/650273/98",
+   "CLM60456135"
+  ],
+  "layout": 0,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-074",
+  "kind": "cited",
+  "reason": "The patient was admitted for evaluation of chronic headache; MRI brain, EEG and blood tests were all normal and no active line of treatment was given during the stay.",
+  "true_clause": "Article 7(2)",
+  "cited": "Article 7(2)",
+  "letter_date": "2025-11-23",
+  "docs": [],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/272990/61",
+   "CLM55569754"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-075",
+  "kind": "cited",
+  "reason": "The patient was treated for acute pancreatitis which the treating doctor has attributed to chronic alcohol consumption, and the admission notes record ethanol intake the night before admission.",
+  "true_clause": "Article 7(14)(a)(ii)",
+  "cited": "Article 7(14)(a)(ii)",
+  "letter_date": "2025-10-10",
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/438799/63",
+   "CLM40428758"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-076",
+  "kind": "wrong_clause",
+  "reason": "Vitals were stable throughout and the patient received only oral antibiotics and antipyretics, which could have been given at home.",
+  "true_clause": "Benefit B-1.1",
+  "cited": "Exclusion E-14",
+  "letter_date": null,
+  "docs": [
+   "KYC documents of the insured (PAN and address proof)",
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/400979/38",
+   "CLM55022460"
+  ],
+  "layout": 4,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-077",
+  "kind": "none",
+  "reason": "Records of an earlier hospital show treatment for seizure disorder since 2018. This was not disclosed when the policy was proposed, and it would have affected our underwriting decision.",
+  "true_clause": "Article 11",
+  "cited": null,
+  "letter_date": "2025-02-02",
+  "docs": [
+   "a cancelled cheque of the proposer",
+   "the first consultation paper"
+  ],
+  "private": [
+   "Mr. Gurpreet Singh Dhillon",
+   "P/575046/77",
+   "CLM98447054"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-078",
+  "kind": "cited",
+  "reason": "Only photocopies of the reports and bills were sent; originals called for have not been received till date.",
+  "true_clause": "Condition C-10",
+  "cited": "Condition C-10",
+  "letter_date": null,
+  "docs": [
+   "the treating doctor's certificate on duration of illness",
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Mr. Debashish Mohapatra",
+   "P/410716/80",
+   "CLM46132701"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-079",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Ms. Lalrinpuii Hmar",
+   "P/739130/94",
+   "CLM53810654"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-080",
+  "kind": "not_in_policy",
+  "reason": "Attendance records obtained during investigation show the patient at work during the claimed period of admission. The doctor named on the discharge summary has denied in writing that he issued it.",
+  "true_clause": "Article 11(3)",
+  "cited": "Article 16",
+  "letter_date": "2025-02-20",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/955284/63",
+   "CLM36193786"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-081",
+  "kind": "wrong_clause",
+  "reason": "The admission was primarily for investigations (CT abdomen, endoscopy, colonoscopy) which could have been carried out without admission.",
+  "true_clause": "Article 7(2)",
+  "cited": "Article 11(3)",
+  "letter_date": "2025-07-27",
+  "docs": [],
+  "private": [
+   "Mr. Joseph D'Souza",
+   "P/612016/73",
+   "CLM10674973"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-082",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-07-23",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/842718/56",
+   "CLM73222362"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-083",
+  "kind": "none",
+  "reason": "Date of first inception of cover and date of admission are only 3 weeks apart; fever with urinary tract infection is an illness, not an injury, and therefore falls in the initial waiting period.",
+  "true_clause": "Article 3(1)",
+  "cited": null,
+  "letter_date": "2025-02-22",
+  "docs": [],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/866269/12",
+   "CLM65815745"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-084",
+  "kind": "none",
+  "reason": "Only diagnostic work-up was done, with no positive finding leading to treatment. A bill of Rs. 38,700 for tests alone cannot be considered.",
+  "true_clause": "Article 7(2)",
+  "cited": null,
+  "letter_date": "2025-07-26",
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/162951/17",
+   "CLM57968625"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-085",
+  "kind": "not_in_policy",
+  "reason": "Admission for dengue fever took place 12 days after the policy start date, and the condition is not the result of an accident.",
+  "true_clause": "Exclusion E-03",
+  "cited": "Exclusion E-12(c)",
+  "letter_date": "2025-11-07",
+  "docs": [
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/121692/33",
+   "CLM28639448"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 1
+ },
+ {
+  "id": "blind4-086",
+  "kind": "not_in_policy",
+  "reason": "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22. Only accidental injuries are payable in this period.",
+  "true_clause": "Exclusion E-03",
+  "cited": "Definition D-27",
+  "letter_date": "2026-08-07",
+  "docs": [
+   "the original discharge summary",
+   "KYC documents of the insured (PAN and address proof)"
+  ],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/341090/49",
+   "CLM44969916"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-087",
+  "kind": "wrong_clause",
+  "reason": "The echo report dated 3 May 2022 already showed severe mitral stenosis. That is before the cover started, and the valve replacement now claimed is treatment of the same condition.",
+  "true_clause": "Exclusion E-01",
+  "cited": "Exclusion E-21(iv)",
+  "letter_date": "2026-06-03",
+  "docs": [],
+  "private": [
+   "Shri T. R. Venkataraman",
+   "P/822242/37",
+   "CLM67819181"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-088",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-06-29",
+  "docs": [
+   "the treating doctor's certificate on duration of illness",
+   "the first consultation paper"
+  ],
+  "private": [
+   "Ms. Ananya Bhattacharjee",
+   "P/123811/89",
+   "CLM24734558"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-089",
+  "kind": "cited",
+  "reason": "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost. The balance has been processed.",
+  "true_clause": "Article 14(1)(d)",
+  "cited": "Article 14(1)(d)",
+  "letter_date": null,
+  "docs": [
+   "the treating doctor's certificate on duration of illness"
+  ],
+  "private": [
+   "Mrs. Kamala Devi Rathore",
+   "P/343084/17",
+   "CLM69785647"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 2
+ },
+ {
+  "id": "blind4-090",
+  "kind": "none",
+  "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+  "true_clause": "Exclusion E-17",
+  "cited": null,
+  "letter_date": "2025-11-07",
+  "docs": [],
+  "private": [
+   "Master Aarav Deshpande",
+   "P/267549/58",
+   "CLM31123365"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-091",
+  "kind": "none",
+  "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+  "true_clause": "Exclusion E-09",
+  "cited": null,
+  "letter_date": null,
+  "docs": [],
+  "private": [
+   "Mrs. Rukhsana Begum Shaikh",
+   "P/795362/24",
+   "CLM55080974"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-092",
+  "kind": "none",
+  "reason": "The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission.",
+  "true_clause": "Benefit B-1.1",
+  "cited": null,
+  "letter_date": "2026-07-04",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/245618/79",
+   "CLM50143464"
+  ],
+  "layout": 2,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-093",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-04-14",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/687887/90",
+   "CLM56025188"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-094",
+  "kind": "no_reason",
+  "reason": null,
+  "true_clause": null,
+  "cited": null,
+  "letter_date": "2026-05-30",
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/216646/38",
+   "CLM46643497"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-095",
+  "kind": "none",
+  "reason": "Claim is for ureteric calculus removal (URSL) costing Rs. 86,400; the policy has run for 11 months only, which is short of the waiting period for stone disease.",
+  "true_clause": "Article 3(2)(b)",
+  "cited": null,
+  "letter_date": "2025-11-21",
+  "docs": [
+   "KYC documents of the insured (PAN and address proof)",
+   "past treatment records for the last three years"
+  ],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/960358/72",
+   "CLM30368151"
+  ],
+  "layout": 6,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 0
+ },
+ {
+  "id": "blind4-096",
+  "kind": "not_in_policy",
+  "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+  "true_clause": "Article 7(6)(c)",
+  "cited": "Article 5(4)(c)",
+  "letter_date": "2026-08-03",
+  "docs": [
+   "indoor case papers with nursing charts"
+  ],
+  "private": [
+   "Ms. Lalrinpuii Hmar",
+   "P/310639/81",
+   "CLM40780999"
+  ],
+  "layout": 9,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ },
+ {
+  "id": "blind4-097",
+  "kind": "cited",
+  "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+  "true_clause": "Exclusion E-14",
+  "cited": "Exclusion E-14",
+  "letter_date": "2025-08-21",
+  "docs": [],
+  "private": [
+   "Shri Bhupendra N. Solanki",
+   "P/546894/50",
+   "CLM52671015"
+  ],
+  "layout": 5,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-098",
+  "kind": "none",
+  "reason": "We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge.",
+  "true_clause": "Article 9(2)(c)",
+  "cited": null,
+  "letter_date": "2025-07-29",
+  "docs": [],
+  "private": [
+   "Kum. Nandini Hegde",
+   "P/832785/74",
+   "CLM88988031"
+  ],
+  "layout": 7,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-099",
+  "kind": "cited",
+  "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+  "true_clause": "Article 5(4)(a)",
+  "cited": "Article 5(4)(a)",
+  "letter_date": "2025-04-01",
+  "docs": [],
+  "private": [
+   "Mr. P. K. Thomas Kurian",
+   "P/856602/24",
+   "CLM46936550"
+  ],
+  "layout": 8,
+  "table": true,
+  "reason_in_cell": false,
+  "docs_intro": null
+ },
+ {
+  "id": "blind4-100",
+  "kind": "wrong_clause",
+  "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+  "true_clause": "Definition D-11",
+  "cited": "Benefit B-1.1",
+  "letter_date": "2026-03-03",
+  "docs": [
+   "the first consultation paper",
+   "a cancelled cheque of the proposer"
+  ],
+  "private": [
+   "Dr. Faisal Ahmed Qureshi",
+   "P/191488/41",
+   "CLM60849033"
+  ],
+  "layout": 1,
+  "table": false,
+  "reason_in_cell": false,
+  "docs_intro": 3
+ }
+]

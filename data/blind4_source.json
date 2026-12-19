@@ -1,0 +1,267 @@
+{
+  "policies": {
+    "NLG-31-SWASTHYA-CHHATRI": {
+      "name": "Nilgiri Swasthya Chhatri Family Floater Policy",
+      "clauses": {
+        "Article 3(1)": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded, except claims arising due to an accident. This exclusion shall not apply if the Insured Person has continuous coverage for more than twelve months.",
+        "Article 3(2)(b)": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+        "Article 3(3)": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+        "Article 5": "Hospitalisation means admission in a Hospital for a minimum period of 24 consecutive in-patient care hours. This time limit shall not apply to the Day Care Treatments listed in Annexure II.",
+        "Article 5(4)(a)": "Room rent including nursing is payable up to 1% of the Sum Insured per day. If the Insured Person occupies a room of a higher category than the eligible one, all associated medical expenses other than pharmacy and implants shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+        "Article 7(2)": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+        "Article 7(6)(c)": "Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burn or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the Insured Person.",
+        "Article 7(11)": "Dental treatment or surgery of any kind is excluded unless necessitated by an accident and requiring Hospitalisation.",
+        "Article 7(14)(a)(ii)": "Treatment for alcoholism, drug or substance abuse or any addictive condition, and the consequences thereof, is excluded.",
+        "Article 9(2)(c)": "In an emergency Hospitalisation the Company shall be notified within 48 hours of admission or before discharge, whichever is earlier. Reimbursement claim documents shall be submitted within 30 days of the date of discharge; delay may be condoned only where it is proved to be for reasons beyond the control of the Insured Person.",
+        "Article 11": "The policy shall be void and all premium paid thereon shall be forfeited to the Company in the event of misrepresentation, mis-description or non-disclosure of any material fact by the policyholder in the proposal form or any connected document.",
+        "Article 11(3)": "If any claim made by the Insured Person is in any respect fraudulent, or if any false statement or declaration is made or used in support thereof, all benefits under this policy and the premium paid shall be forfeited.",
+        "Article 12(5)": "The policy may be renewed within a Grace Period of 30 days from the due date to maintain continuity of benefits. Coverage is not available for the period for which no premium is received, and no claim arising in that period shall be payable.",
+        "Article 14(1)(d)": "The items listed in Annexure I (List of Non-Medical Expenses), including consumables, toiletries, administrative and documentation charges, are not payable."
+      }
+    },
+    "TPI-44-JEEVAN-DHAAL": {
+      "name": "Tapti Jeevan Dhaal Individual Health Policy",
+      "clauses": {
+        "Exclusion E-01": "Any condition, ailment or injury that was diagnosed, or for which medical advice or treatment was recommended or received, within 36 months before the first policy start date is not covered until the Insured Person has completed three continuous policy years with the Company.",
+        "Exclusion E-02(b)": "Treatment of benign prostatic hypertrophy, uterine fibroids, piles, fistula, fissure, chronic sinusitis, varicose veins and stones of the gall bladder or bile duct is not covered during the first 24 months of continuous cover.",
+        "Exclusion E-03": "Any illness contracted or treated during the first 30 days from the policy start date is not covered. This does not apply to injury caused by an Accident or to renewals without a break.",
+        "Exclusion E-09": "Expenses for admission primarily for enforced bed rest and not for receiving treatment, and for custodial care, rehabilitation, convalescence or respite care, whether at home or in a nursing facility, are not covered.",
+        "Exclusion E-14": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+        "Exclusion E-17": "Expenses related to any unproven treatment, service or supply are not covered. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+        "Exclusion E-21(iv)": "Expenses related to sterility and infertility are not covered, including any type of contraception or sterilisation, assisted reproduction services such as IVF, ZIFT, GIFT and ICSI, gestational surrogacy and reversal of sterilisation.",
+        "Condition C-4": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+        "Condition C-4(ii)": "A pre-authorisation request shall reach the TPA at least 72 hours before a planned admission and within 24 hours of an emergency admission. Where the information furnished is insufficient to establish admissibility, cashless authorisation may be declined without prejudice to a reimbursement claim.",
+        "Condition C-10": "The Insured Person shall furnish original bills, receipts and such other documents as the Company may reasonably require. If a deficiency is not complied with within 15 days of the Company's query and after two reminders, the claim shall be closed.",
+        "Benefit B-1.1": "In-patient Hospitalisation expenses are payable only where the admission is Medically Necessary and on the written advice of a Medical Practitioner. Treatment that can be given safely on an out-patient basis does not qualify.",
+        "Benefit B-2.3": "Cataract surgery is payable up to Rs. 40,000 per eye. Each of the listed modern treatments, including robotic surgery and intra-vitreal injections, is payable up to 25% of the Sum Insured in a policy year.",
+        "Benefit B-5(c)": "A co-payment of 20% applies to every admissible claim where the Insured Person was aged 61 years or above at entry. A further co-payment of 10% applies where treatment is taken in a zone higher than the zone for which premium was paid.",
+        "Definition D-11": "Hospital means an institution registered with the local authorities as a clinical establishment, having at least 10 in-patient beds in towns with a population of less than ten lakhs and 15 in all other places, qualified nursing staff round the clock and a fully equipped operation theatre of its own."
+      }
+    }
+  },
+  "reasons": {
+    "NLG-31-SWASTHYA-CHHATRI": {
+      "Article 3(1)": [
+        "The insured was admitted for acute gastroenteritis on the 19th day after the first policy commenced, and the illness is not accidental in origin.",
+        "Date of first inception of cover and date of admission are only 3 weeks apart; fever with urinary tract infection is an illness, not an injury, and therefore falls in the initial waiting period.",
+        "As per the discharge summary the complaints began within the first month of the policy. Illness claims in this window are not payable."
+      ],
+      "Article 3(2)(b)": [
+        "The patient underwent laparoscopic repair of a right inguinal hernia in the second policy year, whereas this surgery is covered only after two continuous years.",
+        "Phacoemulsification with IOL implantation (left eye) was done after only 14 months of continuous cover.",
+        "Claim is for ureteric calculus removal (URSL) costing Rs. 86,400; the policy has run for 11 months only, which is short of the waiting period for stone disease."
+      ],
+      "Article 3(3)": [
+        "The consultation paper dated 19.08.2021 records type 2 diabetes mellitus for six years, which pre-dates the first policy, and the present admission for diabetic foot is a direct complication of it.",
+        "Hospital records note that the insured has been a known case of hypertension since 2017, and the current admission is for hypertensive heart disease in the second policy year.",
+        "The history sheet shows chronic kidney disease on treatment for 4 years prior to policy inception; the present dialysis-related admission arises out of the same ailment."
+      ],
+      "Article 5": [
+        "The bed-head ticket shows that the patient was under in-patient care for less than 24 consecutive hours, and the procedure performed (intravenous iron infusion) is not in the day care list.",
+        "Total stay in hospital was under 24 hours and the treatment given was oral medication and observation only.",
+        "Admission and discharge are recorded within seven hours of each other. Dressing of a superficial wound is not a listed day care procedure."
+      ],
+      "Article 5(4)(a)": [
+        "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+        "Eligible room category is twin sharing; the patient stayed in a single private room, and Rs. 41,280 has been deducted proportionately from the hospital bill.",
+        "Room rent entitlement is 1% of the sum insured (Rs. 3,000 per day) but the room billed was Rs. 6,000 per day. Hence only 50% of surgeon, anaesthetist, OT and investigation charges is payable."
+      ],
+      "Article 7(2)": [
+        "The patient was admitted for evaluation of chronic headache; MRI brain, EEG and blood tests were all normal and no active line of treatment was given during the stay.",
+        "The admission was primarily for investigations (CT abdomen, endoscopy, colonoscopy) which could have been carried out without admission.",
+        "Only diagnostic work-up was done, with no positive finding leading to treatment. A bill of Rs. 38,700 for tests alone cannot be considered."
+      ],
+      "Article 7(6)(c)": [
+        "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+        "Treating surgeon's notes describe the procedure as bilateral blepharoplasty for aesthetic reasons.",
+        "Revision of an old healed forearm scar is intended to improve appearance. The records do not show that it was required to restore function after an accident, burn or cancer."
+      ],
+      "Article 7(11)": [
+        "The claim is for extraction of impacted third molars under general anaesthesia, which is dental treatment not arising out of an accident.",
+        "Bills pertain to root canal treatment and crown placement taken at a dental clinic; there is no history of injury.",
+        "Surgical removal of a wisdom tooth with cyst enucleation is a dental procedure. No accidental injury to the jaw is documented and the Rs. 27,500 claimed cannot be admitted."
+      ],
+      "Article 7(14)(a)(ii)": [
+        "The discharge summary gives the diagnosis as alcohol withdrawal syndrome with a history of daily alcohol intake for 12 years.",
+        "The patient was treated for acute pancreatitis which the treating doctor has attributed to chronic alcohol consumption, and the admission notes record ethanol intake the night before admission.",
+        "The patient has documented de-addiction treatment in 2022. The present admission is for alcoholic liver disease with ascites."
+      ],
+      "Article 9(2)(c)": [
+        "The reimbursement claim documents were received 74 days after discharge, with no explanation for the delay.",
+        "We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge.",
+        "Claim intimation was given after the patient had already left the hospital. Papers were lodged 3 months late and the delay has not been satisfactorily explained."
+      ],
+      "Article 11": [
+        "The proposal form signed on 12 January 2024 answered 'No' to the question on heart disease, although the insured had undergone coronary angioplasty in 2020.",
+        "Past history of bronchial asthma on regular inhalers for 8 years was not declared in the proposal at the time of taking the policy.",
+        "Records of an earlier hospital show treatment for seizure disorder since 2018. This was not disclosed when the policy was proposed, and it would have affected our underwriting decision."
+      ],
+      "Article 11(3)": [
+        "Our verification found that the hospital's in-patient register has no entry for the patient on the dates claimed, and the bills submitted carry a registration number that does not belong to the hospital.",
+        "The pharmacy invoices totalling Rs. 62,340 were confirmed by the issuing chemist to be fabricated.",
+        "Attendance records obtained during investigation show the patient at work during the claimed period of admission. The doctor named on the discharge summary has denied in writing that he issued it."
+      ],
+      "Article 12(5)": [
+        "The earlier policy expired on the due date and the renewal premium was paid 17 days later; the date of admission falls in this gap.",
+        "No premium had been received for the period in which the hospitalisation took place, the renewal cheque having been dishonoured by the bank.",
+        "Policy was not in force on the date of admission. Renewal was done only after the patient had been admitted."
+      ],
+      "Article 14(1)(d)": [
+        "An amount of Rs. 7,845 towards gloves, masks, disposable sheets, admission kit and file charges has been disallowed as these are non-medical items.",
+        "Charges for PPE kit, sanitiser, diet for attendant and documentation are not payable items under the list of non-payables.",
+        "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost. The balance has been processed."
+      ]
+    },
+    "TPI-44-JEEVAN-DHAAL": {
+      "Exclusion E-01": [
+        "The insured is a known case of rheumatoid arthritis since 2019 as per the rheumatology OPD card, and the policy is in its first year.",
+        "History sheet mentions hypothyroidism and ischaemic heart disease for the past 5 years; the present CABG arises from the latter and the policy has not completed the required continuous period.",
+        "The echo report dated 3 May 2022 already showed severe mitral stenosis. That is before the cover started, and the valve replacement now claimed is treatment of the same condition."
+      ],
+      "Exclusion E-02(b)": [
+        "Laparoscopic cholecystectomy for gall stones was carried out in the 9th month of the policy.",
+        "The claim relates to haemorrhoidectomy for grade III piles, while the policy is only in its second year of continuous cover.",
+        "The patient underwent FESS for chronic sinusitis. Since the cover began less than two years ago, the Rs. 1,12,000 claimed is not payable."
+      ],
+      "Exclusion E-03": [
+        "Admission for dengue fever took place 12 days after the policy start date, and the condition is not the result of an accident.",
+        "Symptoms of lower respiratory tract infection started in the second week of cover as recorded by the treating physician.",
+        "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22. Only accidental injuries are payable in this period."
+      ],
+      "Exclusion E-09": [
+        "The stay from the fourth day onwards was for physiotherapy and assisted daily living after stroke, with no active medical treatment recorded.",
+        "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+        "Admission notes state 'for rest and general strengthening'. No procedure or parenteral medication was given, and the bill of Rs. 54,000 is essentially for stay and nursing assistance."
+      ],
+      "Exclusion E-14": [
+        "The bills are for consultation, dressing and oral medicines taken without any admission to a ward.",
+        "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+        "Papers submitted are OPD prescriptions and pharmacy bills amounting to Rs. 6,480. There was no hospitalisation."
+      ],
+      "Exclusion E-17": [
+        "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+        "The platelet-rich plasma therapy given for tendon pain is experimental in nature as per our medical panel.",
+        "The treating hospital used ozone therapy and chelation for coronary artery disease. These are not recognised lines of treatment and Rs. 73,900 billed for them cannot be paid."
+      ],
+      "Exclusion E-21(iv)": [
+        "The admission was for diagnostic hystero-laparoscopy as part of evaluation of primary infertility.",
+        "Treatment taken is ovum pick-up and embryo transfer (IVF cycle), which is assisted conception.",
+        "The treating gynaecologist's certificate states that the procedure was done to investigate inability to conceive for 4 years. Such treatment is outside the scope of cover."
+      ],
+      "Condition C-4": [
+        "The hospital where treatment was taken is not on our network list, so cashless facility cannot be extended.",
+        "The treating hospital has been on the excluded providers list since 1 April 2023 and the admission was planned, not a life-threatening emergency.",
+        "Cashless request has come from a non-empanelled nursing home. The insured may pay the bill and file for reimbursement, which will be examined on merits."
+      ],
+      "Condition C-4(ii)": [
+        "The pre-authorisation form does not give the duration of the present complaint or the past history, and the hospital has not answered our query raised on the portal.",
+        "Request for cashless was received after the patient had already been discharged.",
+        "The pre-auth for a planned knee replacement reached us only on the morning of surgery. Admissibility could not be established from the two pages sent, so cashless is declined at this stage."
+      ],
+      "Condition C-10": [
+        "Despite our query and two reminders, the pharmacy bills in original and the payment receipt have not been submitted.",
+        "Only photocopies of the reports and bills were sent; originals called for have not been received till date.",
+        "The deficiency letter asked for the anaesthesia record and the pre-operative X-ray films. Neither has been received after the reminders, and the file is closed as non-compliant."
+      ],
+      "Benefit B-1.1": [
+        "Vitals were stable throughout and the patient received only oral antibiotics and antipyretics, which could have been given at home.",
+        "The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission.",
+        "The patient walked in for mild viral fever. No IV medication, monitoring or procedure was required over the three days billed (Rs. 29,650)."
+      ],
+      "Benefit B-2.3": [
+        "Cataract surgery is payable up to Rs. 40,000 per eye; the bill is for Rs. 78,500 and the excess of Rs. 38,500 has been deducted.",
+        "The limit for robotic surgery in the policy year has already been used up by the payment made for the earlier claim.",
+        "The insured chose a premium multifocal lens costing Rs. 62,000 for the right eye. Only the capped amount per eye is payable and the difference is to be borne by the insured."
+      ],
+      "Benefit B-5(c)": [
+        "The insured entered the policy at the age of 63, so 20% of the admissible amount is to be borne by the insured.",
+        "Treatment was taken in a Zone A city while the premium paid is for Zone C; the additional co-pay has been applied to the admissible amount of Rs. 2,14,600.",
+        "Co-pay deducted: Rs. 31,940. This is the insured's share because of age at entry."
+      ],
+      "Definition D-11": [
+        "The nursing home has only 6 in-patient beds and no operation theatre of its own, as confirmed during our visit.",
+        "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+        "Our empanelment audit of 9 October 2023 found the clinic running from two rooms with four beds. It does not meet the criteria of a hospital under the policy."
+      ]
+    }
+  },
+  "absent_clauses": {
+    "NLG-31-SWASTHYA-CHHATRI": [
+      "Article 4(2)",
+      "Article 3(2)(e)",
+      "Article 5(4)(c)",
+      "Article 13(1)",
+      "Article 16"
+    ],
+    "TPI-44-JEEVAN-DHAAL": [
+      "Exclusion E-05",
+      "Exclusion E-12(c)",
+      "Condition C-4(v)",
+      "Benefit B-6.2",
+      "Definition D-27"
+    ]
+  },
+  "layouts": [
+    "[Kaveri Health Assist | Verified business account]\nClaim update for {name}\nDear customer, your reimbursement claim {claim} under policy {pol} (hospital stay {adm} to {dis}) has been processed. Status: REJECTED.\n{reason}\n{basis}\n{docs}\nUpdated on: {date}\nYou can raise a grievance within 15 days at grievance@kaverihealthassist.example or call 1800-000-0142 (9 am to 7 pm). Standard terms and conditions apply. Do not share your OTP with anyone. This is a system-generated message; replies to this number are not monitored.\nTicket auto-closes in 7 days. Ref KHA/WA/558201.",
+    "SARYU GENERAL BIMA COMPANY LIMITED\nKshetriya Karyalaya / Regional Office: 3rd Floor, Hazrat Chambers, Lucknow 226001\nE-mail: dava.lucknow@saryugeneral.example\n\nPatra Sankhya / Letter No.   : SGB/LKO/HLT/REP/2291\nDinank / Date                : {date}\n\nSeva mein / To,\n{name}\n\nVishay / Subject: Dava asweekriti ki soochna / Intimation of repudiation of claim\n\nPolicy Sankhya / Policy No.          : {pol}\nDava Sankhya / Claim No.             : {claim}\nBharti ki tithi / Date of admission  : {adm}\nChhutti ki tithi / Date of discharge : {dis}\n\nMahoday / Mahodaya,\n\nAapke dwara prastut dava patravali ki jaanch hamare chikitsa panel dwara ki gayi hai. Humein khed hai ki aapka dava sweekar nahin kiya ja sakta.\nWe have examined the claim papers submitted by you through our medical panel. We regret that the claim cannot be accepted.\n\nKaran / Grounds: {reason} {basis}\n\n{docs}\n\nYadi aap is nirnay se santusht nahin hain, to is patra ki prapti ke 15 din ke bhitar hamare Shikayat Nivaran Adhikari ko likh sakte hain. / If you are not satisfied with this decision, you may write to our Grievance Redressal Officer within 15 days of receipt of this letter. Iske pashchat aap Bima Lokpal Niyam, 2017 ke Niyam 14 ke antargat Bima Lokpal se sampark kar sakte hain. / Thereafter you may approach the Insurance Ombudsman under Rule 14 of the Insurance Ombudsman Rules, 2017.\n\nBhavdiya / Yours faithfully,\nPradhikrit Hastaksharkarta / Authorised Signatory\nSwasthya Dava Vibhag / Health Claims Department",
+    "From: claims.desk@meghdoottpa.example\nTo: [registered e-mail of the insured]\nCc: nodal.officer@himadrihealthins.example\nSubject: RE: RE: Claim {claim} - status? [Ticket #MT-77410]\nSent: {date}\n\nDear {name},\n\nFurther to the trail below, the insurer's decision on the above claim (Policy {pol}; admission {adm}, discharge {dis}) has now been received and is being communicated to you.\n\n{reason} {basis}\n\n{docs}\n\nPlease note that this mailbox handles claim status only. For grievances write to the nodal officer marked in Cc. If no reply is received from the insurer within 14 days you may register the complaint on the regulator's Bima Bharosa portal.\n\nRegards,\nClaims Desk, Meghdoot TPA Services Pvt. Ltd. (acting on behalf of Himadri Health Insurance Co. Ltd.)\n\n> ----- Original message -----\n> From: claims.desk@meghdoottpa.example\n> Sent: {other_date}\n> Subject: RE: Claim status? [Ticket #MT-77410]\n>\n> Dear Customer, your file is under process and has been referred to the insurer's medical team for opinion. Claims are settled or rejected as per the terms and conditions of the policy. We will revert within 7 working days.\n>\n> > Sir/Madam, it is more than 3 weeks since I couriered all papers. Kindly tell me the status of my claim. I have already paid Rs. 1,48,000 to the hospital from my own pocket.",
+    "ARAVALLI HEALTH & GENERAL INSURANCE LTD.\nClaims Hub, Plot 18, Sector 44, Gurugram 122003 | care@aravallihgi.example | CIN U66000HR2011PLC000000\n\nDECISION SUMMARY\n\n| Field | Details |\n|---|---|\n| Insured / Patient | {name} |\n| Policy No. | {pol} |\n| Claim No. | {claim} |\n| Period of hospitalisation | {adm} to {dis} |\n| Claim documents received on | {other_date} |\n| Amount claimed | Rs. 1,86,450 |\n| Amount approved | Rs. 0 |\n| Decision | Repudiated |\n| Decision communicated on | {date} |\n| Remarks of claims committee | {reason} {basis} |\n| Escalation | Level 1: Grievance Cell within 15 days. Level 2: Insurance Ombudsman within one year of this decision. |\n\nDear Policyholder,\n\nThe summary above records the outcome of your reimbursement claim. All claims are assessed subject to the terms, conditions and exclusions of the policy issued to you.\n\n{docs}\n\nThis is a computer-generated communication and does not require a signature.",
+    "NARMADA TPA & HEALTH SERVICES PVT. LTD.\n(Licensed Third Party Administrator) | settlements@narmadatpa.example\n\nCLAIM SETTLEMENT / DISALLOWANCE ADVICE                       Advice date : {date}\n\nPatient       : {name}\nPolicy No.    : {pol}               Claim No.     : {claim}\nAdmitted on   : {adm}               Discharged on : {dis}\n\nSr  Bill head                    Claimed (Rs.)  Allowed (Rs.)  Disallowed (Rs.)  Remark\n1   Room and nursing                 36,000            0           36,000        Not payable as per policy\n2   Surgeon / consultant fees        55,000            0           55,000        As per terms and conditions\n3   Pharmacy and consumables         28,760            0           28,760        Not payable\n4   Investigations                   14,300            0           14,300        Refer note below\n5   Registration / file charges         850            0              850        Non-payable item\n    TOTAL                          1,34,910            0         1,34,910\n\nNote to the above: {reason} {basis}\n\n{docs}\n\nDisallowed amounts are to be borne by the insured. Any discount given by the hospital has been passed on. Queries on this advice may be raised within 30 days, quoting the claim number.\n\nFor Narmada TPA & Health Services Pvt. Ltd.\nAuthorised Signatory (Medical Audit)",
+    "VINDHYA SURAKSHA INSURANCE COMPANY LIMITED\nHealth Claims Processing Centre, 2nd Floor, Lakeview Arcade, Bhopal 462011\nToll free 1800-000-0177 | healthclaims@vindhyasuraksha.example\n\nRef: VSI/HCPC/RJ/04417                                        {date}\n\n{name}\n\nSub: Your claim no. {claim} under policy no. {pol}\n\nDear Sir / Madam,\n\nWe refer to the claim lodged for the hospitalisation from {adm} to {dis}. The claim documents were scrutinised by our in-house doctors and placed before the Claims Review Committee. We regret to inform you that the claim has not been found payable for the reason recorded in the committee's note.*\n\nEvery claim is decided strictly on the basis of the documents submitted and the terms, conditions and exclusions of the policy, a copy of which was sent to you at inception. This decision is without prejudice to the rights of the Company under the policy.\n\n{docs}\n\nIf you are aggrieved, you may write to the Grievance Redressal Officer at gro@vindhyasuraksha.example. In terms of Regulation 17 of the IRDAI (Protection of Policyholders' Interests) Regulations, 2017 a grievance is to be acknowledged promptly and resolved within 15 days.\n\nYours faithfully,\nManager (Health Claims)\n\n----\n* Committee's note: {reason} {basis}\nRegd. Office: 9 Residency Road, Indore 452001. Insurance is the subject matter of solicitation.",
+    "PANCHGANGA GENERAL INSURANCE CO. LTD.\nDivisional Office No. 4, Tarabai Park, Kolhapur 416003 | do4.kolhapur@panchgangagic.example\n\nDate: {date}\nBy Speed Post / E-mail\n\nTo\n{name}\n\nDear Policyholder,\n\nRe: Health claim no. {claim} | Policy no. {pol} | Hospitalisation {adm} to {dis}\n\nBefore we set out the decision, we are required to inform you of your rights. If you are not satisfied with the decision in this letter you may, within 15 days of receiving it, write to our Grievance Cell at grievance@panchgangagic.example; the Cell will acknowledge within 3 working days and reply within 14 days. If the reply is unsatisfactory or is not received within 30 days, you may approach the Office of the Insurance Ombudsman under Rule 13(1)(b) and Rule 14(3) of the Insurance Ombudsman Rules, 2017, provided the complaint is made within one year of the insurer's final reply and the amount in dispute does not exceed Rs. 50 lakhs. You may also register the complaint with the regulator under Regulation 17 of the IRDAI (Protection of Policyholders' Interests) Regulations, 2017. Our Claims Manual circular CM/2019/14 dated 03.04.2019 further permits one internal review of any repudiation by an officer senior to the deciding officer, if sought within 45 days.\n\nNow, as regards your claim: your papers were received at this office on {other_date} and were examined by our panel doctor. {reason} {basis}\n\n{docs}\n\nYours faithfully,\nSd/-\nDivisional Manager",
+    "GODAVARI AROGYA INSURANCE LIMITED\nCustomer Grievance & Review Unit | review@godavariarogya.example\n\nOur ref: GAI/CGRU/RC/1183\nYour ref: Representation received by e-mail\n\nDear {name},\n\nSubject: Request for reconsideration - Claim {claim}, Policy {pol}\n\nThis has reference to your representation against our earlier repudiation letter. Your representation, together with the additional papers enclosed with it, was placed before the Review Committee, which is independent of the team that took the original decision.\n\n| Event | Date |\n|---|---|\n| Admission | {adm} |\n| Discharge | {dis} |\n| Original repudiation letter | {other_date} |\n| Review decision (this letter) | {date} |\n\nThe Committee has gone through the file afresh. It finds no ground to interfere with the decision conveyed in the original repudiation letter, and the repudiation is upheld. {reason} {basis}\n\n{docs}\n\nThis reply may be treated as the final response of the Company for the purpose of approaching the Insurance Ombudsman, whose office address is printed overleaf. The complaint is to be filed within one year from the date of this reply.\n\nHead - Customer Grievance & Review Unit",
+    "SHIVALIK INSURANCE TPA LTD. - CASHLESS AUTHORISATION CELL\npreauth@shivaliktpa.example | Fax 000-0000-4410\n\nDENIAL OF CASHLESS AUTHORISATION (not a denial of treatment)\n\nTo: The Billing / TPA Desk of the treating hospital\n\nPatient name                 : {name}\nPolicy / UHID                : {pol}\nPre-auth / Claim ID          : {claim}\nDate of admission            : {adm}\nExpected / actual discharge  : {dis}\nPre-auth request received    : {other_date}\nEstimated cost               : Rs. 2,35,000        Authorised amount : NIL\nDate and time of this denial : {date}, 16:42 hrs\n\nWe have gone through the pre-authorisation request and the documents uploaded by the hospital. Cashless facility cannot be extended for this admission. {reason} {basis}\n\n{docs}\n\nDenial of cashless does not mean denial of treatment. The patient may continue treatment as advised by the treating doctor, settle the hospital bill directly, and submit the claim for reimbursement within 30 days of discharge; it will be examined on merits subject to policy terms and conditions. The hospital is requested not to collect any deposit beyond its published schedule of charges.\n\nMedical Officer (Pre-authorisation)",
+    "SMS from VM-TRVHLT\nDear {name}, claim {claim} under policy {pol} for hospitalisation {adm}-{dis} is REJECTED on {date}. {reason} {basis} {docs} T&C apply. Details: trivenihealth.example/c or call 1800-000-0196. -Triveni Health Insurance"
+  ],
+  "cite": [
+    "The claim is not admissible under {c} of the policy.",
+    "Accordingly, we regret that the claim stands repudiated in terms of {c}.",
+    "Your attention is invited to {c} of the policy wording, under which this liability is not covered.",
+    "{c} of the policy is attracted in this case and the claim is therefore not payable.",
+    "This falls squarely within the scope of {c}; we are unable to honour the claim.",
+    "Basis of decision: policy terms, read with {c}.",
+    "The competent authority has, after applying {c} to the facts on record, held that the amount claimed is not payable."
+  ],
+  "no_cite": [
+    "The claim is not payable as per policy terms and conditions.",
+    "We regret our inability to admit liability under the above policy.",
+    "After careful scrutiny by our medical panel, the claim has been found inadmissible.",
+    "This claim stands repudiated and no amount is payable under it.",
+    "The file has accordingly been closed as 'No Claim' in our records.",
+    "The competent authority has rejected the claim under the captioned policy."
+  ],
+  "docs_intro": [
+    "Kindly submit {docs} within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "Should you wish to have the decision reviewed, please send {docs} to the address given above.",
+    "Documents required for any further processing: {docs}. If these are not received within 21 days from the date of this letter, the matter will be treated as closed.",
+    "You may represent against this decision along with {docs}; representations received after 30 days will not be entertained."
+  ],
+  "docs": [
+    "the original discharge summary",
+    "indoor case papers with nursing charts",
+    "the first consultation paper",
+    "all investigation reports in original",
+    "the final bill with item-wise break-up",
+    "a cancelled cheque of the proposer",
+    "the treating doctor's certificate on duration of illness",
+    "KYC documents of the insured (PAN and address proof)",
+    "the implant invoice with sticker",
+    "past treatment records for the last three years"
+  ],
+  "names": [
+    "Mrs. Kamala Devi Rathore",
+    "Shri T. R. Venkataraman",
+    "Ms. Ananya Bhattacharjee",
+    "Mr. Gurpreet Singh Dhillon",
+    "Smt. Meenakshi Sundaram",
+    "Dr. Faisal Ahmed Qureshi",
+    "Master Aarav Deshpande",
+    "Mr. P. K. Thomas Kurian",
+    "Ms. Lalrinpuii Hmar",
+    "Shri Bhupendra N. Solanki",
+    "Mrs. Rukhsana Begum Shaikh",
+    "Mr. Debashish Mohapatra",
+    "Kum. Nandini Hegde",
+    "Mr. Joseph D'Souza"
+  ]
+}
