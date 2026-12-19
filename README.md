@@ -33,14 +33,19 @@ The code was changed after the second test to fix these, with its letters (and t
 
 The third test (`results/blind3.json`) measured the changed code on 100 new letters, and it missed two of its four targets. One of the two new policies numbers its clauses like "Part II(b)", with no digit, and the tool does not read such a number as a clause: in all 34 letters of that policy that cite a clause it said "no clause given". That gave 18 false alarms on the 35 correctly cited letters (19 with one other), and 16 of the 30 letters with a wrong or invented clause were flagged only because the tool missed the citation, not because it checked it. The safe date was withheld in 4 letters, and was too late in 3: twice the letter date could not be read and the tool used another date in the letter, once it took a date inside the reason sentence. Of the three earlier weak spots, "cited, reason not found" fell to 0 of 35 and the general sentence on letters without a reason to 3 of 15, but on letters laid out as a table the reason was right in 28 of 40, and in 0 of the 10 where the reason sits in a table cell (the whole row was shown). The same model without the checks found the right clause in 83 letters and the right date in 48; a keyword search found the right clause in 79. A second run of the same code gave the same page for all 100 letters (`results/blind3_second_run.json`).
 
+The code was changed after the third test, again with its letters (and those of the earlier sets) in view: a clause number is read against the clause numbers of the loaded policy, whatever the policy calls them; the letter date is taken only from where the letter marks it, and what cannot be read there gives no date; of a table row only the cell with the reason is shown; and before the page says "about something else" the model compares just the two clauses. On the third test's letters this gives no false alarm in 35, the right safe date in 100 of 100 and the right reason in 94 of 100 (`results/blind3_after_v4.json`), and on the first test's letters one true alarm fewer and one false alarm fewer (`results/test_after_v4.json`). These are development runs on letters the code was changed with in view, so they prove nothing. Only new letters can measure the change.
+
 ## Files
 
 - `second_reading/read.py`: one letter and one policy in, one checked page out
+- `second_reading/cite.py`: which clause the letter names, read against the policy's own clause numbers
+- `second_reading/own_date.py`: which date is the letter's own
 - `second_reading/rules.py`: the dates, with their source
 - `second_reading/topics.py`: the 17 explanations, written for people to review
 - `data/`: the invented policies and letters, with answer keys. All names, numbers and insurers are made up.
 - `results/`: every run, including the bad ones. `test.json` is the first blind test, `blind2.json` the second, `blind3.json` the third. The `rerun` files are the first test's letters after the code had been changed with them in view, so they prove nothing.
 - `results/dev_v3.json`, `results/blind2_after_v3.json`, `results/test_after_v3.json`: the code as changed after the second test, on letters it was changed with in view (development runs). `rerun.py` runs the same code a second time and lists the letters whose page differs (`*_second_run.json`).
+- `results/dev_after_v4.json`, `results/test_after_v4.json`, `results/blind2_after_v4.json`, `results/blind3_after_v4.json`: the code as changed after the third test, on the same four sets of letters (development runs).
 
 ## Run it
 

@@ -1,0 +1,1455 @@
+{
+ "summary": {
+  "split": "dev",
+  "letters": 36,
+  "reason_ok": "32/36",
+  "status_ok": "34/36",
+  "clause_ok": "33/36",
+  "kw_clause_ok": "19/36",
+  "alone_clause_ok": "22/36",
+  "date_ok": "36/36",
+  "alone_date_ok": "13/36",
+  "alone_quote_ok": "28/36",
+  "docs_ok": "36/36",
+  "shown_without_quote": 0,
+  "status_by_kind": {
+   "cited": "10/12",
+   "none": "8/8",
+   "not_in_policy": "6/6",
+   "wrong_clause": "4/4",
+   "no_reason": "6/6"
+  },
+  "clause_by_kind": {
+   "cited": "12/12",
+   "none": "5/8",
+   "not_in_policy": "6/6",
+   "wrong_clause": "4/4",
+   "no_reason": "6/6"
+  },
+  "gaps_caught": "24/24",
+  "false_alarms": "0/12",
+  "reason_not_found": 2,
+  "date_too_late": 0,
+  "date_too_early": 0,
+  "date_withheld": 0,
+  "median_seconds": 7.9
+ },
+ "rows": [
+  {
+   "id": "dev-001",
+   "kind": "cited",
+   "seconds": 9.9,
+   "page": {
+    "reason": "Gloves, masks and a toiletry kit were deducted.",
+    "cited": "clause D.4",
+    "status": "cited",
+    "clause": "D.4",
+    "clause_text": "Non-medical items listed in Annexure II, such as gloves, masks and toiletries, are not payable.",
+    "says": "The insurer says some items on the bill are never paid.",
+    "check": [
+     "which items were taken off the bill",
+     "the list of items in the policy"
+    ],
+    "documents": null,
+    "letter_date": "2026-01-24",
+    "safe_date": "2027-01-23"
+   },
+   "alone": {
+    "reason": "Gloves, masks and a toiletry kit were deducted",
+    "clause": "D.4",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "D.4",
+    "safe_date": "2027-01-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-002",
+   "kind": "none",
+   "seconds": 9.1,
+   "page": {
+    "reason": "One fifth of the bill must be borne by you because you joined at the age of 64.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "E.1",
+    "clause_text": "A co-payment of 20 percent applies to each claim when the insured is aged 61 years or more at entry.",
+    "says": "The insurer pays only a part, or nothing, because of a limit on the amount.",
+    "check": [
+     "the limit in your policy schedule",
+     "how the insurer worked out the amount"
+    ],
+    "documents": null,
+    "letter_date": "2026-02-28",
+    "safe_date": "2027-02-27"
+   },
+   "alone": {
+    "reason": "One fifth of the bill must be borne by you because you joined at the age of 64.",
+    "clause": "E.1",
+    "last_day": "2027-02-28"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "E.1",
+    "safe_date": "2027-02-27"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-003",
+   "kind": "none",
+   "seconds": 9.6,
+   "page": {
+    "reason": "The dressing was done in the out-patient department.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "1.6",
+    "clause_text": "Day care treatment means a procedure done under anaesthesia in less than 24 hours because of technological advancement. Treatment normally taken on an out-patient basis is not included.",
+    "says": "The insurer says you were not in hospital long enough, or that the treatment did not need a hospital stay.",
+    "check": [
+     "the times of admission and discharge",
+     "the list of day care treatments in the policy"
+    ],
+    "documents": "Documents awaited: the original discharge summary and the first consultation note.",
+    "letter_date": "2026-06-10",
+    "safe_date": "2027-06-09"
+   },
+   "alone": {
+    "reason": "The dressing was done in the out-patient department",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "1.6",
+    "safe_date": "2027-06-09"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-004",
+   "kind": "no_reason",
+   "seconds": 4.8,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-08",
+    "safe_date": "2026-08-07"
+   },
+   "alone": {
+    "reason": "Treatment taken outside India",
+    "clause": "Section 3(m)",
+    "last_day": "2026-08-08"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2026-08-07"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-005",
+   "kind": "cited",
+   "seconds": 7.9,
+   "page": {
+    "reason": "The nose correction was done to improve appearance.",
+    "cited": "clause 4.11",
+    "status": "cited",
+    "clause": "4.11",
+    "clause_text": "Expenses for cosmetic or plastic surgery are excluded, unless it is for reconstruction following an accident, burns or cancer.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The nose correction was done to improve appearance",
+    "clause": "4.11",
+    "last_day": "2026-10-07"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "4.11",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-006",
+   "kind": "none",
+   "seconds": 7.8,
+   "page": {
+    "reason": "The patient was admitted only for tests and received no active treatment.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.7",
+    "clause_text": "Expenses related to admission primarily for investigation and evaluation, where no treatment is given, are excluded.",
+    "says": "The insurer says you were admitted for tests and not for treatment.",
+    "check": [
+     "the medicines and treatment written in the hospital papers",
+     "the reason for admission written by the doctor"
+    ],
+    "documents": "Documents awaited: a cancelled cheque and the pre-numbered payment receipt.",
+    "letter_date": "2025-05-15",
+    "safe_date": "2026-05-14"
+   },
+   "alone": {
+    "reason": "admission...only for tests and received no active treatment",
+    "clause": "4.7",
+    "last_day": "2026-05-14"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "4.7",
+    "safe_date": "2026-05-14"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-007",
+   "kind": "not_in_policy",
+   "seconds": 8.4,
+   "page": {
+    "reason": "The bill contains protein powder and multivitamins.",
+    "cited": "clause 9.4",
+    "status": "cited, not in your policy",
+    "clause": "4.15",
+    "clause_text": "Dietary supplements and substances that can be purchased without prescription, including vitamins, minerals and organic substances, are excluded.",
+    "says": "The insurer says some items on the bill are never paid.",
+    "check": [
+     "which items were taken off the bill",
+     "the list of items in the policy"
+    ],
+    "documents": null,
+    "letter_date": "2026-02-06",
+    "safe_date": "2027-02-05"
+   },
+   "alone": {
+    "reason": "The bill contains protein powder and multivitamins.",
+    "clause": "unknown",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "4.15",
+    "safe_date": "2027-02-05"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-008",
+   "kind": "not_in_policy",
+   "seconds": 7.9,
+   "page": {
+    "reason": "The piles operation was done in the first year.",
+    "cited": "clause G.1",
+    "status": "cited, not in your policy",
+    "clause": "C.3",
+    "clause_text": "A waiting period of two years applies to surgery for varicose veins, piles, sinusitis, tonsils and benign prostate enlargement.",
+    "says": "The insurer says this treatment is covered only after you have held the policy for a set time.",
+    "check": [
+     "whether your treatment is really on the list in the policy",
+     "how long you have been insured without a break"
+    ],
+    "documents": null,
+    "letter_date": "2025-09-25",
+    "safe_date": "2026-09-24"
+   },
+   "alone": {
+    "reason": "The piles operation was done in the first year.",
+    "clause": "C.3",
+    "last_day": "2026-09-25"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "C.3",
+    "safe_date": "2026-09-24"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-009",
+   "kind": "cited",
+   "seconds": 9.0,
+   "page": {
+    "reason": "The nursing home where you were treated has only six beds and no operation theatre.",
+    "cited": "clause 2.4",
+    "status": "cited",
+    "clause": "2.4",
+    "clause_text": "Hospital means an institution with at least 10 in-patient beds, qualified nursing staff round the clock and a fully equipped operation theatre where surgical procedures are carried out.",
+    "says": "The insurer says the place where you were treated does not count as a hospital under the policy.",
+    "check": [
+     "the number of beds on the hospital's registration",
+     "whether it had nurses day and night"
+    ],
+    "documents": "Documents awaited: the first consultation note and a cancelled cheque.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The nursing home where you were treated has only six beds and no operation theatre",
+    "clause": "2.4",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "2.4",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-010",
+   "kind": "cited",
+   "seconds": 4.4,
+   "page": {
+    "reason": null,
+    "cited": "Section 5(b)",
+    "status": "cited, reason not found",
+    "clause": "Section 5(b)",
+    "clause_text": "Original bills, the discharge summary and payment receipts are required for reimbursement.",
+    "says": "The insurer says the claim papers were late, missing or not the originals.",
+    "check": [
+     "the date on which you sent the papers, with proof",
+     "the reason for any delay"
+    ],
+    "documents": null,
+    "letter_date": "2025-04-09",
+    "safe_date": "2026-04-08"
+   },
+   "alone": {
+    "reason": "You sent photocopies of the bills.",
+    "clause": "Section 5(b)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 5(b)",
+    "safe_date": "2026-04-08"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-011",
+   "kind": "cited",
+   "seconds": 4.3,
+   "page": {
+    "reason": null,
+    "cited": "Section 2(a)",
+    "status": "cited, reason not found",
+    "clause": "Section 2(a)",
+    "clause_text": "The deductible of 3,00,000 rupees must be exhausted in a policy year before any amount becomes payable under this policy.",
+    "says": "The insurer pays only a part, or nothing, because of a limit on the amount.",
+    "check": [
+     "the limit in your policy schedule",
+     "how the insurer worked out the amount"
+    ],
+    "documents": "Documents awaited: a cancelled cheque.",
+    "letter_date": "2025-01-26",
+    "safe_date": "2026-01-25"
+   },
+   "alone": {
+    "reason": "The bill has not crossed the threshold above which this policy pays. This is as per clause Section 2(a) of the policy.",
+    "clause": "Section 2(a)",
+    "last_day": "2026-01-26"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 2(a)",
+    "safe_date": "2026-01-25"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-012",
+   "kind": "wrong_clause",
+   "seconds": 10.9,
+   "page": {
+    "reason": "The jaundice was contracted in the third week of the policy.",
+    "cited": "Section 2(a)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 4(a)",
+    "clause_text": "Claims for diseases contracted in the first 30 days of the first policy are not payable, unless caused by an accident.",
+    "says": "The insurer says the illness began too soon after your first policy started.",
+    "check": [
+     "the start date of your first policy",
+     "the date of the first symptom in the hospital papers"
+    ],
+    "documents": "Documents awaited: the original discharge summary and the first consultation note.",
+    "letter_date": "2025-12-20",
+    "safe_date": "2026-12-19"
+   },
+   "alone": {
+    "reason": "The jaundice was contracted in the third week of the policy",
+    "clause": "Section 2(a)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Section 4(a)",
+    "safe_date": "2026-12-19"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-013",
+   "kind": "no_reason",
+   "seconds": 4.4,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Documents awaited: the indoor case papers and the first consultation note.",
+    "letter_date": "2025-03-19",
+    "safe_date": "2026-03-18"
+   },
+   "alone": {
+    "reason": "This is as per policy terms.",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2026-03-18"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-014",
+   "kind": "cited",
+   "seconds": 7.7,
+   "page": {
+    "reason": "The IVF cycle is not covered.",
+    "cited": "Section 3(k)",
+    "status": "cited",
+    "clause": "Section 3(k)",
+    "clause_text": "Expenses for sterility and infertility, including assisted reproduction, are excluded.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": null,
+    "letter_date": "2025-11-18",
+    "safe_date": "2026-11-17"
+   },
+   "alone": {
+    "reason": "The IVF cycle is not covered",
+    "clause": "Section 3(k)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 3(k)",
+    "safe_date": "2026-11-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-015",
+   "kind": "wrong_clause",
+   "seconds": 9.2,
+   "page": {
+    "reason": "You informed us about the emergency on the fifth day.",
+    "cited": "clause 4.2",
+    "status": "cited, but it is about something else",
+    "clause": "6.5",
+    "clause_text": "The insured shall give notice of an emergency admission to the company within 24 hours of admission.",
+    "says": "The insurer says it was told too late that you were in hospital.",
+    "check": [
+     "the date and time of the first call or message to the insurer",
+     "whether the hospital told the insurer for you"
+    ],
+    "documents": null,
+    "letter_date": "2026-01-16",
+    "safe_date": "2027-01-15"
+   },
+   "alone": {
+    "reason": "You informed us about the emergency on the fifth day",
+    "clause": "4.2",
+    "last_day": "2027-01-16"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "6.5",
+    "safe_date": "2027-01-15"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-016",
+   "kind": "no_reason",
+   "seconds": 4.2,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-23",
+    "safe_date": "2027-02-22"
+   },
+   "alone": {
+    "reason": "Treatment normally taken on an out-patient basis is not included",
+    "clause": "1.6",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-02-22"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-017",
+   "kind": "cited",
+   "seconds": 7.7,
+   "page": {
+    "reason": "The hospital is on our excluded list.",
+    "cited": "Section 3(p)",
+    "status": "cited",
+    "clause": "Section 3(p)",
+    "clause_text": "Treatment at a provider on the company's list of excluded hospitals is not admissible, except in a life-threatening situation up to the stage of stabilisation.",
+    "says": "The insurer says treatment at this place is not covered.",
+    "check": [
+     "the conditions in the clause",
+     "whether it was an emergency"
+    ],
+    "documents": null,
+    "letter_date": "2025-05-24",
+    "safe_date": "2026-05-23"
+   },
+   "alone": {
+    "reason": "The hospital is on our excluded list",
+    "clause": "Section 3(p)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 3(p)",
+    "safe_date": "2026-05-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-018",
+   "kind": "cited",
+   "seconds": 8.2,
+   "page": {
+    "reason": "You were discharged on the same evening, so the stay was too short.",
+    "cited": "clause 2.9",
+    "status": "cited",
+    "clause": "2.9",
+    "clause_text": "Hospitalisation means admission in a hospital for a minimum period of 24 consecutive in-patient hours, except for the day care treatments listed in Annexure I.",
+    "says": "The insurer says you were not in hospital long enough, or that the treatment did not need a hospital stay.",
+    "check": [
+     "the times of admission and discharge",
+     "the list of day care treatments in the policy"
+    ],
+    "documents": "Documents awaited: the indoor case papers and the first consultation note.",
+    "letter_date": "2025-10-13",
+    "safe_date": "2026-10-12"
+   },
+   "alone": {
+    "reason": "the stay was too short",
+    "clause": "4.2",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "2.9",
+    "safe_date": "2026-10-12"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-019",
+   "kind": "not_in_policy",
+   "seconds": 7.4,
+   "page": {
+    "reason": "You were already being treated for asthma three years before buying the policy.",
+    "cited": "clause G.1",
+    "status": "cited, not in your policy",
+    "clause": "C.1",
+    "clause_text": "A waiting period of 48 months applies to any condition that was diagnosed or treated within the 48 months before the first policy was issued.",
+    "says": "The insurer says the illness, or its cause, was there before you bought the policy, and the waiting time has not passed.",
+    "check": [
+     "how long you have been insured without a break, earlier policies included",
+     "the date on which a doctor first found this illness"
+    ],
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "You were already being treated for asthma three years before buying the policy.",
+    "clause": "C.1",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "C.1",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-020",
+   "kind": "not_in_policy",
+   "seconds": 8.2,
+   "page": {
+    "reason": "You chose a deluxe room above your entitlement, hence proportionate deduction has been applied.",
+    "cited": "clause 9.4",
+    "status": "cited, not in your policy",
+    "clause": "3.1",
+    "clause_text": "Room rent is payable up to 1 percent of the sum insured per day. If a room with a higher rent is chosen, the other charges are reduced in the same proportion.",
+    "says": "The insurer pays only a part, or nothing, because of a limit on the amount.",
+    "check": [
+     "the limit in your policy schedule",
+     "how the insurer worked out the amount"
+    ],
+    "documents": "Documents awaited: the original discharge summary.",
+    "letter_date": "2025-02-22",
+    "safe_date": "2026-02-21"
+   },
+   "alone": {
+    "reason": "You chose a deluxe room above your entitlement",
+    "clause": "none (referenced as clause 9.4, which is not listed in the provided policy clauses)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "3.1",
+    "safe_date": "2026-02-21"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-021",
+   "kind": "none",
+   "seconds": 8.2,
+   "page": {
+    "reason": "Knee replacement was done in the first year of the policy.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2",
+    "clause_text": "Expenses for the treatment of cataract, hernia, kidney stones and joint replacement are excluded until the expiry of 24 months of continuous coverage.",
+    "says": "The insurer says this treatment is covered only after you have held the policy for a set time.",
+    "check": [
+     "whether your treatment is really on the list in the policy",
+     "how long you have been insured without a break"
+    ],
+    "documents": "Documents awaited: the indoor case papers.",
+    "letter_date": "2026-05-03",
+    "safe_date": "2027-05-02"
+   },
+   "alone": {
+    "reason": "Knee replacement was done in the first year of the policy.",
+    "clause": "4.1",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "4.2",
+    "safe_date": "2027-05-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-022",
+   "kind": "none",
+   "seconds": 4.1,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-18",
+    "safe_date": "2026-05-17"
+   },
+   "alone": {
+    "reason": "Your papers reached us 74 days after discharge.",
+    "clause": "6.2",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "6.2",
+    "safe_date": "2026-05-17"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-023",
+   "kind": "cited",
+   "seconds": 8.0,
+   "page": {
+    "reason": "The medical team found that the admission was not needed for this illness.",
+    "cited": "clause 1.12",
+    "status": "cited",
+    "clause": "1.12",
+    "clause_text": "Medically necessary treatment means any treatment which is required for the medical management of the illness, does not exceed the level of care needed, and is prescribed by a medical practitioner.",
+    "says": "The insurer says the treatment, or the hospital stay, was not medically necessary.",
+    "check": [
+     "the doctor's written advice for admission",
+     "whether the insurer sent you its own doctor's opinion"
+    ],
+    "documents": "Documents awaited: the original discharge summary and the indoor case papers.",
+    "letter_date": "2025-12-05",
+    "safe_date": "2026-12-04"
+   },
+   "alone": {
+    "reason": "The medical team found that the admission was not needed for this illness",
+    "clause": "1.12",
+    "last_day": "2026-12-05"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "1.12",
+    "safe_date": "2026-12-04"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-024",
+   "kind": "no_reason",
+   "seconds": 4.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Documents awaited: the original discharge summary and a cancelled cheque.",
+    "letter_date": "2026-04-01",
+    "safe_date": "2027-03-31"
+   },
+   "alone": {
+    "reason": "admission primarily for investigation and evaluation, where no treatment is given",
+    "clause": "4.7",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-025",
+   "kind": "no_reason",
+   "seconds": 4.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Documents awaited: the first consultation note and the original discharge summary.",
+    "letter_date": "2026-05-01",
+    "safe_date": "2027-04-30"
+   },
+   "alone": {
+    "reason": "admission primarily for investigation and evaluation, where no treatment is given",
+    "clause": "4.7",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-04-30"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-026",
+   "kind": "cited",
+   "seconds": 8.6,
+   "page": {
+    "reason": "The stomach stapling was done at a BMI of 33 without other illness.",
+    "cited": "Section 3(g)",
+    "status": "cited",
+    "clause": "Section 3(g)",
+    "clause_text": "Surgical treatment of obesity is excluded unless the body mass index is 40 or more, or 35 or more with severe co-morbidities.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": "Documents awaited: the pre-numbered payment receipt and a cancelled cheque.",
+    "letter_date": "2026-06-24",
+    "safe_date": "2027-06-23"
+   },
+   "alone": {
+    "reason": "Treatment taken for obesity at a BMI of 33 without other illness",
+    "clause": "Section 3(g)",
+    "last_day": "2027-06-24"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Section 3(g)",
+    "safe_date": "2027-06-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-027",
+   "kind": "not_in_policy",
+   "seconds": 7.6,
+   "page": {
+    "reason": "The liver damage is due to regular drinking.",
+    "cited": "clause G.1",
+    "status": "cited, not in your policy",
+    "clause": "C.8",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse and any addictive condition is not covered.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": "Documents awaited: the original discharge summary and the pre-numbered payment receipt.",
+    "letter_date": "2025-07-29",
+    "safe_date": "2026-07-28"
+   },
+   "alone": {
+    "reason": "The liver damage is due to regular drinking",
+    "clause": "C.8",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "C.8",
+    "safe_date": "2026-07-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-028",
+   "kind": "cited",
+   "seconds": 7.9,
+   "page": {
+    "reason": "The fracture happened in a paid paragliding event.",
+    "cited": "clause C.10",
+    "status": "cited",
+    "clause": "C.10",
+    "clause_text": "Treatment of injuries from taking part in hazardous or adventure sports as a professional is not covered.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": "Documents awaited: the indoor case papers and a cancelled cheque.",
+    "letter_date": "2025-06-24",
+    "safe_date": "2026-06-23"
+   },
+   "alone": {
+    "reason": "The fracture happened in a paid paragliding event. This is as per clause C.10 of the policy.",
+    "clause": "C.10",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "C.10",
+    "safe_date": "2026-06-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-029",
+   "kind": "none",
+   "seconds": 7.5,
+   "page": {
+    "reason": "The ambulance bill is above the amount we pay.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "B.2",
+    "clause_text": "Ambulance charges are payable up to 2,000 rupees per hospitalisation.",
+    "says": "The insurer pays only a part, or nothing, because of a limit on the amount.",
+    "check": [
+     "the limit in your policy schedule",
+     "how the insurer worked out the amount"
+    ],
+    "documents": null,
+    "letter_date": "2026-06-26",
+    "safe_date": "2027-06-25"
+   },
+   "alone": {
+    "reason": "The ambulance bill is above the amount we pay",
+    "clause": "B.2",
+    "last_day": "2027-06-26"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "B.2",
+    "safe_date": "2027-06-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-030",
+   "kind": "cited",
+   "seconds": 7.7,
+   "page": {
+    "reason": "The Ayurveda centre is not a recognised one.",
+    "cited": "clause B.5",
+    "status": "cited",
+    "clause": "B.5",
+    "clause_text": "AYUSH treatment is covered only in a government hospital or an institute recognised by the government.",
+    "says": "The insurer says treatment at this place is not covered.",
+    "check": [
+     "the conditions in the clause",
+     "whether it was an emergency"
+    ],
+    "documents": "Documents awaited: a cancelled cheque.",
+    "letter_date": "2025-08-25",
+    "safe_date": "2026-08-24"
+   },
+   "alone": {
+    "reason": "The Ayurveda centre is not a recognised one.",
+    "clause": "B.5",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "B.5",
+    "safe_date": "2026-08-24"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-031",
+   "kind": "no_reason",
+   "seconds": 4.1,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Documents awaited: the pre-numbered payment receipt and a cancelled cheque.",
+    "letter_date": "2025-07-26",
+    "safe_date": "2026-07-25"
+   },
+   "alone": {
+    "reason": "Treatment normally taken on an out-patient basis is not included",
+    "clause": "1.6",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2026-07-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-032",
+   "kind": "none",
+   "seconds": 7.9,
+   "page": {
+    "reason": "You did not tell us about your earlier heart surgery in the proposal form.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.1",
+    "clause_text": "Pre-existing diseases and their direct complications are excluded until the expiry of 36 months of continuous coverage after the date of the first policy.",
+    "says": "The insurer says the illness, or its cause, was there before you bought the policy, and the waiting time has not passed.",
+    "check": [
+     "how long you have been insured without a break, earlier policies included",
+     "the date on which a doctor first found this illness"
+    ],
+    "documents": "Documents awaited: the pre-numbered payment receipt.",
+    "letter_date": "2026-07-14",
+    "safe_date": "2027-07-13"
+   },
+   "alone": {
+    "reason": "You did not tell us about your earlier heart surgery in the proposal form.",
+    "clause": "4.1",
+    "last_day": "2027-07-14"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "7.3",
+    "safe_date": "2027-07-13"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-033",
+   "kind": "none",
+   "seconds": 4.0,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-07",
+    "safe_date": "2026-09-06"
+   },
+   "alone": {
+    "reason": "The policy had lapsed when you were admitted.",
+    "clause": "7.8",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "7.8",
+    "safe_date": "2026-09-06"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-034",
+   "kind": "wrong_clause",
+   "seconds": 8.9,
+   "page": {
+    "reason": "The surgery was done in Singapore.",
+    "cited": "Section 2(f)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(m)",
+    "clause_text": "Treatment taken outside India is excluded.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": "Documents awaited: the original discharge summary.",
+    "letter_date": "2025-01-23",
+    "safe_date": "2026-01-22"
+   },
+   "alone": {
+    "reason": "The surgery was done in Singapore",
+    "clause": "Section 3(m)",
+    "last_day": "2026-01-23"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(m)",
+    "safe_date": "2026-01-22"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-035",
+   "kind": "not_in_policy",
+   "seconds": 8.6,
+   "page": {
+    "reason": "Another insurer has already paid this bill.",
+    "cited": "Section 3(z)",
+    "status": "cited, not in your policy",
+    "clause": "Section 5(e)",
+    "clause_text": "If two or more policies cover the same expense, the insured may choose the policy under which to claim, and the same amount is not paid twice.",
+    "says": "The insurer says another insurer has already paid this bill.",
+    "check": [
+     "the settlement letter of the other insurer",
+     "any part of the bill that was not paid"
+    ],
+    "documents": "Documents awaited: a cancelled cheque and the pre-numbered payment receipt.",
+    "letter_date": "2025-01-29",
+    "safe_date": "2026-01-28"
+   },
+   "alone": {
+    "reason": "Another insurer has already paid this bill. This is as per clause Section 3(z) of the policy.",
+    "clause": "unknown",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Section 5(e)",
+    "safe_date": "2026-01-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "dev-036",
+   "kind": "wrong_clause",
+   "seconds": 10.2,
+   "page": {
+    "reason": "The laser surgery was done to remove spectacles of 4 dioptres.",
+    "cited": "Section 4(a)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(d)",
+    "clause_text": "Correction of eyesight due to refractive error of less than 7.5 dioptres is excluded.",
+    "says": "The insurer says the policy never covers this kind of treatment.",
+    "check": [
+     "the exceptions in the same clause, for example after an accident",
+     "what the doctor wrote as the reason for the treatment"
+    ],
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The laser surgery was done to remove spectacles of 4 dioptres",
+    "clause": "Section 3(d)",
+    "last_day": "2027-07-23"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(d)",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  }
+ ]
+}
