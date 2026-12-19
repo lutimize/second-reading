@@ -6,6 +6,7 @@ from . import rules
 from .cite import find as clause_numbers, in_policy
 from .llm import ask
 from .mask import mask
+from .own_date import letter_date
 from .rules import DATE
 from .topics import TOPICS
 
@@ -57,21 +58,6 @@ def said(text: str) -> set:
     left = re.sub(r"\[[^\]]*\]", " ", re.sub(CLAUSE, " ", re.sub(DATE, " ", text)))
     return {stem(w) for w in re.findall(r"[a-z]{3,}", left.lower())} - STEMS
 
-EVENT = r"(?i)admi(?:ssion|tted)|discharg|hospitali[sz]|treat(?:ment|ed)|stay|birth|\bdob\b|recei[pv]|regist|submi|intimat|lodged|inception|commenc|expir|renew|valid|\bfrom\b|\bto\b|between"
-LATER = r"(?i)\b(?:before|by|until|till|within|latest|expir\w*|valid\w*|renew\w*)\W*(?:\w+\W+){0,2}$"
-
-def letter_date(text: str, chosen: str | None, dates: dict) -> str | None:
-    """The date the model picked must pass two checks in code: the words before it do not name another event, and no past event in the letter is later. Otherwise the page gives no date."""
-    seen = []
-    for m in re.finditer(DATE, text):
-        if day := rules.read_date(m[0]):
-            before = re.split(r"[\n|;]|(?<=[.!?]) ", text[:m.start()])[-1]
-            seen.append((m[0], day, before[-60:]))
-    past = [d for _, d, b in seen if not re.search(LATER, b)]
-    fits = {s for s, d, b in seen if not re.search(EVENT, b) and not re.search(LATER, b) and d == max(past)}
-    picked = dates.get(chosen)
-    return picked if picked in fits else next(iter(fits)) if len(fits) == 1 else None
-
 def point(text: str, ids=()) -> dict:
     lines, dates, cites = pieces(text, ids)
     named = "|".join([*map(re.escape, sorted(cites.values(), key=len, reverse=True)), CLAUSE])
@@ -111,7 +97,7 @@ def point(text: str, ids=()) -> dict:
             backed = [v for v in can if v != reason and agree(v) and strong(v)]
             reason = backed[0] if len(backed) == 1 else None
     reason = reason and body(reason)
-    return {"reason": reason, "cited": cites.get(a.get("clause")), "letter_date": letter_date(text, a.get("letter_date"), dates), "documents": lines.get(a.get("documents"))}
+    return {"reason": reason, "cited": cites.get(a.get("clause")), "letter_date": letter_date(text, a.get("letter_date"), dates, reason), "documents": lines.get(a.get("documents"))}
 
 PICK = "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause."
 TOPIC = "Choose the topic that fits this clause of a health insurance policy."

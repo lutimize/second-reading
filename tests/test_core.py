@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from second_reading import cite, llm, read, rules
+from second_reading import cite, llm, own_date, read, rules
 from second_reading.mask import mask
 from second_reading.quote import find
 
@@ -89,7 +89,8 @@ def test_a_line_that_is_not_a_reason_is_never_shown_as_one(monkeypatch):
     ("Date of admission: 1 May 2025\nDate of discharge: 3 May 2025", "1 May 2025", None),
     ("Pune, 9 June 2025. Claim received on 1 June 2025.", "9 June 2025", "9 June 2025"),
     ("Date: 9 June 2025. Please reply by 30 June 2025.", "9 June 2025", "9 June 2025"),
-    ("Date: 9 June 2025. Claim registered on 11 June 2025.", "9 June 2025", None),  # a letter cannot be older than what it reports
+    ("Date: 9 June 2025. Claim registered on 11 June 2025.", "9 June 2025", "9 June 2025"),  # the date the letter gives as its own stands: the earlier of two days can only make the safe date earlier
+    ("We write on 9 June 2025. Claim registered on 11 June 2025.", "9 June 2025", None),  # not marked as the letter's own: a letter cannot be older than what it reports
     ("No date at all.", None, None)])
 def test_the_letter_date_is_checked_in_code(text, chosen, want):
     dates = read.pieces(text)[1]
@@ -236,3 +237,62 @@ def test_the_clause_numbers_of_the_spent_letters_are_found(split):
         found = read.pieces(mask(letter["text"], (k["private"][0],))[0], clauses)[2]
         assert len(found) == bool(k["cited"]), letter["id"]
         if k["cited"]: assert cite.key(found["C1"], True) == cite.key(k["cited"], True) and read.in_policy(found["C1"], clauses) == (k["cited"] if k["kind"] != "not_in_policy" else None), letter["id"]
+
+# The third blind test: 3 safe dates were too late and 4 were withheld. The letter date is now read by code alone, from how the letter presents it.
+@pytest.mark.parametrize("text, chosen, want", [
+    ("Claims Review Committee\n\n[illegible]\n\nTo: A\nRe: Your request for reconsideration of our decision dated 20/05/2026\nThe committee upholds it.", "20/05/2026", None),  # blind3-028
+    ("Letter No. TG/HLT/1/R2                                    [illegible]\n\nDecision: Your claim has been examined along with the opinion of our medical referee dated Dec 18, 2024.", "Dec 18, 2024", None),  # blind3-064
+    ("[illegible] 18:42 | BMHA-CLM\nDear A, your claim for admission on 3 May 2026 has been rejected. The surgery was done on 5 May 2026.", "5 May 2026", None),
+    ("Msg sent [illegible]. The file was closed on 5 May 2026.", "5 May 2026", None),
+    ("Date of letter: (not legible)\nThe file was closed on 5 May 2026.", "5 May 2026", None),
+    ("Date: 2O/O5/2O26\nThe committee met on 3 May 2026.", "3 May 2026", None),  # a letter typed in or read by a machine: the place of the date holds something else
+    ("Date: 31.02.2026\nThe committee met on 3 May 2026.", "3 May 2026", None),
+    ("Dated at Mumbai\nThe committee met on 3 May 2026.", "3 May 2026", None),
+    ("Date:\n\nDear Sir, the committee met on 3 May 2026.", "3 May 2026", None),
+    ("Date of letter: Mar 19, 2026\nDecision: The policy commenced on 02-09-2026 and the first symptoms of dengue fever were noted on 19-09-2026.", "19-09-2026", "Mar 19, 2026"),  # blind3-048
+    ("Dated: Apr 2, 2026\n3. The date of admission, 21-10-2026, falls within 30 days of commencement of the first policy on 29-09-2026.", "Apr 2, 2026", "Apr 2, 2026"),  # blind3-004 was withheld
+    ("Claims Review Committee\n\n18-06-2026\n\nTo: A\nThe hospitalisation was intimated on 14-11-2026.", "18-06-2026", "18-06-2026"),  # blind3-082 was withheld
+    ("Dear Sir,\nWe refer to our decision dated 20/05/2026, which stands.", "20/05/2026", None),  # no date of its own at all
+    ("Generated on: 4 May 2026\nClaim registered on 1 May 2026.", "none", "4 May 2026"),
+    ("Date of issue : 04.05.2026", "none", "04.05.2026"),
+    ("Sent: Monday, 4 May 2026 10:42\nSubject: Your claim", "none", "4 May 2026"),
+    ("Hyderabad, 4 May 2026\n\nDear Sir,", "none", "4 May 2026"),
+    ("4 May 2026, Hyderabad\n\nDear Sir,", "none", "4 May 2026"),
+    ("| Letter date | 4 May 2026 |\n| Date of admission | 1 May 2026 |", "none", "4 May 2026"),
+    ("Date of letter\n4 May 2026\nDate of discharge\n2 May 2026", "none", "4 May 2026"),
+    ("Statement Date\t04/05/2026\nDate of Admission\t01/05/2026", "none", "04/05/2026"),
+    ("| Request | Date | Amount |\n| Initial pre-authorisation | 15.03.2026 | Rs 85,000 |", "15.03.2026", None),
+    ("| Claim No | DOA | DOD |\n| 771 | 26.05.2026 | 27.05.2026 |", "27.05.2026", None),
+    ("| Claim No | Discharged |\n| 771 | 27.05.2026 |", "27.05.2026", None),  # a cell of a table is not the head of a letter
+    ("CLM771      26.05.2026      27.05.2026      Repudiated", "27.05.2026", None),
+    ("26.05.2026      27.05.2026", "27.05.2026", None),  # two bare dates on a line are a row of a table or a period, not the head of a letter
+    ("Date of discharge\n12-05-2025", "12-05-2025", None),
+    ("Valid until\n31-12-2027", "31-12-2027", None),
+    ("12-05-2025      Pharmacy      1,200", "12-05-2025", None),
+    ("The next premium is due on 1 January 2027.", "1 January 2027", None),
+    ("Date: 1 May 2026\nLetter issued on 3 May 2026", "3 May 2026", None),  # two different dates marked as the letter's own
+    ("Date: 4 May 2026\nDear Sir,\nReceived by: ________   Date: ________", "none", "4 May 2026"),  # a line to fill in on a slip is not an unreadable date
+    ("Date: ________\nThe committee met on 3 May 2026.", "3 May 2026", None),
+    ("Authorised Signatory\n[illegible]\nDate: 4 May 2026", "none", "4 May 2026"),  # what cannot be read is a signature; the date has its label
+    ("Date of discharge: [illegible]\nDate: 4 May 2026", "none", "4 May 2026"),
+    ("We write on 9 June 2025 about your claim.", "9 June 2025", "9 June 2025"),  # in a sentence: only when the model points at it
+    ("We write on 9 June 2025 about your claim.", "none", None)])
+def test_the_letter_date_is_the_one_the_letter_marks_as_its_own(text, chosen, want):
+    dates = read.pieces(text)[1]
+    assert read.letter_date(text, next((k for k, v in dates.items() if v == chosen), "none"), dates) == want
+
+def test_a_date_in_the_reason_sentence_is_never_the_letter_date():  # blind3-048: "noted on 19-09-2026" was taken as the date of the letter
+    text = "Your claim is refused. The file was read again on 19-09-2026."
+    assert read.letter_date(text, "D1", {"D1": "19-09-2026"}) == "19-09-2026"
+    assert read.letter_date(text, "D1", {"D1": "19-09-2026"}, "The file was read again on 19-09-2026.") is None
+
+def test_an_unreadable_letter_date_gives_no_safe_date(monkeypatch):
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "reason"} if system == read.AGAIN else {"reason": "none", "clause": "none", "letter_date": "D1", "documents": "none"})
+    page = read.second_reading("Claims Review Committee\n\n[illegible]\n\nRe: Your request for reconsideration of our decision dated 20/05/2026", {"clauses": {"2.9": "24 hours"}})
+    assert page["letter_date"] is None and page["safe_date"] is None
+
+@pytest.mark.parametrize("split", ["dev", "test", "blind2", "blind3"])
+def test_code_alone_reads_the_letter_date_of_the_spent_letters(split):
+    for letter, k, _ in spent(split):
+        got = rules.read_date(own_date.letter_date(mask(letter["text"], (k["private"][0],))[0], None, {}) or "")
+        assert (got and got.isoformat()) == k["letter_date"], letter["id"]
