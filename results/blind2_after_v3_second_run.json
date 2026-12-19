@@ -1,0 +1,1611 @@
+{
+ "summary": {
+  "split": "blind2",
+  "first_run": "blind2_after_v3.json",
+  "letters": 100,
+  "same_page": "100/100",
+  "differs": []
+ },
+ "rows": [
+  {
+   "id": "blind2-001",
+   "page": {
+    "reason": "On checking the tariff of nearby centres it is seen that the dialysis sessions were billed very much on the higher side, so the extra portion is declined.",
+    "cited": "clause 5.1.2",
+    "status": "cited",
+    "clause": "5.1.2",
+    "clause_text": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-10",
+    "safe_date": "2026-02-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-002",
+   "page": {
+    "reason": "Our medical team could find no recognised study in support of the ozone gas sessions given for the back pain.",
+    "cited": "Section 4(ix)",
+    "status": "cited",
+    "clause": "Section 4(ix)",
+    "clause_text": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-11",
+    "safe_date": "2027-08-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-003",
+   "page": {
+    "reason": "The receipts are for flu and pneumonia shots taken at the clinic, and not for the treatment of any disease.",
+    "cited": "Section 4(vi)",
+    "status": "cited",
+    "clause": "Section 4(vi)",
+    "clause_text": "Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : We are also yet to receive the following from you: the registration certificate of the hospital and the original discharge summary.",
+    "letter_date": "2025-01-18",
+    "safe_date": "2026-01-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-004",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the pharmacy bills with the matching prescriptions and the claim form signed on every page.",
+    "letter_date": "2025-05-13",
+    "safe_date": "2026-05-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-005",
+   "page": {
+    "reason": "His heart blockage had shown up on an angiogram two years ahead of his taking this cover, and he has not yet been with us for three years.",
+    "cited": "clause 4.1.1",
+    "status": "cited",
+    "clause": "4.1.1",
+    "clause_text": "A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the numbered cash receipts for all payments.",
+    "letter_date": "2025-06-15",
+    "safe_date": "2026-06-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-006",
+   "page": {
+    "reason": "The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+    "cited": "Section 2(iv)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(ix)",
+    "clause_text": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-05",
+    "safe_date": "2026-06-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-007",
+   "page": {
+    "reason": "The executive screening package of Rs 6,500 was availed voluntarily at a time when the insured had no complaint at all.",
+    "cited": "Section 2(iv)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(vi)",
+    "clause_text": "Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the PAN card of the proposer and the claim form signed on every page, which may please be submitted at the earliest.",
+    "letter_date": "2025-07-22",
+    "safe_date": "2026-07-21"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-008",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-11",
+    "safe_date": "2026-11-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-009",
+   "page": {
+    "reason": "We cannot reimburse the pair of digital ear devices fitted for the patient's poor hearing.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.3.1",
+    "clause_text": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-10",
+    "safe_date": "2027-06-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-010",
+   "page": {
+    "reason": "On checking the official register, no licence could be traced for the doctor who has treated the patient at the village clinic.",
+    "cited": "Section 1(iii)",
+    "status": "cited",
+    "clause": "Section 1(iii)",
+    "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-18",
+    "safe_date": "2026-02-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-011",
+   "page": {
+    "reason": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+    "cited": "clause 3.1.2",
+    "status": "cited, but it is about something else",
+    "clause": "4.3.4",
+    "clause_text": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-22",
+    "safe_date": "2027-08-21"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-012",
+   "page": {
+    "reason": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+    "cited": "clause 5.1.2",
+    "status": "cited, but it is about something else",
+    "clause": "2.1.3",
+    "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the registration certificate of the hospital and the PAN card of the proposer to the claims office.",
+    "letter_date": "2026-03-15",
+    "safe_date": "2027-03-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-013",
+   "page": {
+    "reason": "The child was operated for a split in the upper lip with which he was born.",
+    "cited": "Section 3(i)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 4(ii)",
+    "clause_text": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-01",
+    "safe_date": "2026-12-31"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-014",
+   "page": {
+    "reason": "She was wheeled in at nine in the morning and went home by six the same evening, and a saline drip for loose motions is not among the listed short procedures.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "2.1.3",
+    "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-12",
+    "safe_date": "2026-08-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-015",
+   "page": {
+    "reason": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+    "cited": "Section 7(iii)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 1(iii)",
+    "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-30",
+    "safe_date": "2027-07-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-016",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach a cancelled cheque with the name of the account holder printed on it.",
+    "letter_date": "2026-06-29",
+    "safe_date": "2027-06-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-017",
+   "page": {
+    "reason": "As the policy is issued on a Nashik address at lower tariff and the patient got operated in Delhi, the sum of Rs 36,000 has been held back as your share.",
+    "cited": "Section 6(v)",
+    "status": "cited",
+    "clause": "Section 6(v)",
+    "clause_text": "If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : Our file is still short of the numbered cash receipts for all payments and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2025-08-21",
+    "safe_date": "2026-08-20"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-018",
+   "page": {
+    "reason": "The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 2(ii)",
+    "clause_text": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-01-19",
+    "safe_date": "2026-01-18"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-019",
+   "page": {
+    "reason": "Surgery was undertaken to separate two fingers of the girl which have been joined from the day of her delivery.",
+    "cited": "Section 6(iii)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(ii)",
+    "clause_text": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-14",
+    "safe_date": "2027-07-13"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-020",
+   "page": {
+    "reason": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+    "cited": "Section 5(iv)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 2(v)",
+    "clause_text": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the registration certificate of the hospital to the claims office.",
+    "letter_date": "2025-11-28",
+    "safe_date": "2026-11-27"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-021",
+   "page": {
+    "reason": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+    "cited": "Section 6(ii)",
+    "status": "cited",
+    "clause": "Section 6(ii)",
+    "clause_text": "If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the PAN card of the proposer and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2026-01-18",
+    "safe_date": "2027-01-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-022",
+   "page": {
+    "reason": "Liver damage of the patient is attributed by the treating doctor to heavy daily drinking over the last twelve years.",
+    "cited": "clause 4.2.6",
+    "status": "cited",
+    "clause": "4.2.6",
+    "clause_text": "Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-15",
+    "safe_date": "2026-05-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-023",
+   "page": {
+    "reason": "Surgeon's fee of Rs 90,000 is found to be nearly thrice the going rate in the locality for draining an abscess.",
+    "cited": "clause 5.1.2",
+    "status": "cited",
+    "clause": "5.1.2",
+    "clause_text": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2026-02-10",
+    "safe_date": "2027-02-09"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-024",
+   "page": {
+    "reason": "Case papers reveal K/C/O diabetes since 2011 whereas the member has joined us last year only, and the foot ulcer is arising out of the same.",
+    "cited": "clause 4.1.1",
+    "status": "cited",
+    "clause": "4.1.1",
+    "clause_text": "A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-04",
+    "safe_date": "2026-07-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-025",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-05",
+    "safe_date": "2026-06-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-026",
+   "page": {
+    "reason": "For the right eye the maximum has already been released to the eye hospital, so the further bill for the costlier multifocal lens stands refused.",
+    "cited": "clause 3.2.5",
+    "status": "cited",
+    "clause": "3.2.5",
+    "clause_text": "The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach the numbered cash receipts for all payments and the registration certificate of the hospital.",
+    "letter_date": "2025-10-15",
+    "safe_date": "2026-10-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-027",
+   "page": {
+    "reason": "The ICU bed was billed at Rs 22,000 per day for six days, against which your plan is permitting a much lower figure.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 2(ii)",
+    "clause_text": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-15",
+    "safe_date": "2027-08-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-028",
+   "page": {
+    "reason": null,
+    "cited": "clause 6.1.4",
+    "status": "cited, reason not found",
+    "clause": "6.1.4",
+    "clause_text": "The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the registration certificate of the hospital to the claims office.",
+    "letter_date": "2026-03-06",
+    "safe_date": "2027-03-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-029",
+   "page": {
+    "reason": "The admission was for cleaning of the womb after she lost the baby in the tenth week, which is outside what your family is insured for.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.2",
+    "clause_text": "Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2026-02-05",
+    "safe_date": "2027-02-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-030",
+   "page": {
+    "reason": "Physiotherapy receipts pertain to the fifth month after the patient went home and hence could not be considered.",
+    "cited": "clause 2.2.1",
+    "status": "cited, not in your policy",
+    "clause": "3.1.2",
+    "clause_text": "Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.",
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the registration certificate of the hospital and the claim form signed on every page.",
+    "letter_date": "2025-03-13",
+    "safe_date": "2026-03-12"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-031",
+   "page": {
+    "reason": "The pharmacy has confirmed in writing that the cash memos for Rs 27,400 were never issued by it.",
+    "cited": "Section 6(ii)",
+    "status": "cited",
+    "clause": "Section 6(ii)",
+    "clause_text": "If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach the registration certificate of the hospital.",
+    "letter_date": "2026-01-29",
+    "safe_date": "2027-01-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-032",
+   "page": {
+    "reason": "The yearly payment had not been made even forty days after it fell due, and the patient was hospitalised when no insurance was in force.",
+    "cited": "Section 3(i)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 7(iii)",
+    "clause_text": "If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-08",
+    "safe_date": "2027-04-07"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-033",
+   "page": {
+    "reason": "The stay at the nature cure resort consisted of mud baths, oil massage and a fruit diet for general wellness.",
+    "cited": "Section 3(iv)",
+    "status": "cited",
+    "clause": "Section 3(iv)",
+    "clause_text": "Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the original discharge summary and the registration certificate of the hospital to the claims office.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-034",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the pharmacy bills with the matching prescriptions and a self-attested copy of the Aadhaar card to the claims office.",
+    "letter_date": "2025-06-02",
+    "safe_date": "2026-06-01"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-035",
+   "page": {
+    "reason": "Urine screen on arrival was positive for cannabis and the physician has put down the seizure to it.",
+    "cited": "clause 4.2.6",
+    "status": "cited",
+    "clause": "4.2.6",
+    "clause_text": "Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the PAN card of the proposer and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2025-08-01",
+    "safe_date": "2026-07-31"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-036",
+   "page": {
+    "reason": "Medicines purchased for the mother following the taking out of her kidney for her son are not within the scope of the cover.",
+    "cited": "Section 6(iii)",
+    "status": "cited, not in your policy",
+    "clause": "Section 2(v)",
+    "clause_text": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-27",
+    "safe_date": "2027-04-26"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-037",
+   "page": {
+    "reason": "The elderly lady was kept in the facility for four weeks only since nobody at home could bathe and feed her.",
+    "cited": "Section 2(v)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 3(iv)",
+    "clause_text": "Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-23",
+    "safe_date": "2026-05-22"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-038",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: a self-attested copy of the Aadhaar card and the claim form signed on every page.",
+    "letter_date": "2025-08-05",
+    "safe_date": "2026-08-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-039",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Further papers         | Our file is still short of the original discharge summary and the pharmacy bills with the matching prescriptions, which may please be submitted at the earliest.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-040",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the pharmacy bills with the matching prescriptions and the registration certificate of the hospital to the claims office.",
+    "letter_date": "2025-01-08",
+    "safe_date": "2026-01-07"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-041",
+   "page": {
+    "reason": "The discharge card records that the patient has been taking tablets for high blood pressure for nine years, while the insurance was first bought only fourteen months ago.",
+    "cited": "clause 4.2.6",
+    "status": "cited, but it is about something else",
+    "clause": "4.1.1",
+    "clause_text": "A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-15",
+    "safe_date": "2026-08-14"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-042",
+   "page": {
+    "reason": "Cost of the cervical cancer jab given to your daughter is not reimbursable.",
+    "cited": "Section 4(vi)",
+    "status": "cited",
+    "clause": "Section 4(vi)",
+    "clause_text": "Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send a self-attested copy of the Aadhaar card to the claims office.",
+    "letter_date": "2025-09-29",
+    "safe_date": "2026-09-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-043",
+   "page": {
+    "reason": "Your daughter got married last winter, so she can no longer be treated as one of the lives covered in her father's floater.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "2.3.1",
+    "clause_text": "Dependent child means a son or daughter of the policyholder who is aged between 91 days and 25 years, is unmarried and has no income. No other child is an insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-05",
+    "safe_date": "2027-01-04"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-044",
+   "page": {
+    "reason": "As per the paediatric surgeon the club foot is not due to any injury but is there from the beginning of life only.",
+    "cited": "Section 6(iii)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(ii)",
+    "clause_text": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-12",
+    "safe_date": "2027-05-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-045",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach the registration certificate of the hospital.",
+    "letter_date": "2026-02-21",
+    "safe_date": "2027-02-20"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-046",
+   "page": {
+    "reason": "The bill of Rs 74,000 is for the delivery of a baby boy by operation, and this plan does not pay for that.",
+    "cited": "clause 4.2.2",
+    "status": "cited",
+    "clause": "4.2.2",
+    "clause_text": "Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the numbered cash receipts for all payments and the PAN card of the proposer, which may please be submitted at the earliest.",
+    "letter_date": "2026-01-18",
+    "safe_date": "2027-01-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-047",
+   "page": {
+    "reason": "The casualty register notes a strong smell of liquor and slurred speech at the time he was brought in after falling from the staircase.",
+    "cited": "clause 4.2.6",
+    "status": "cited",
+    "clause": "4.2.6",
+    "clause_text": "Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-048",
+   "page": {
+    "reason": "As per FIR copy the fracture was sustained by the insured when he attacked his neighbour with an iron rod and was pushed back.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.3.4",
+    "clause_text": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : Kindly arrange to send the claim form signed on every page and the original discharge summary to the claims office.",
+    "letter_date": "2026-03-04",
+    "safe_date": "2027-03-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-049",
+   "page": {
+    "reason": "The hospital charged Rs 92,000 for replacing the clouded lens in the left eye, and the part over our fixed ceiling for this operation has to be met by you.",
+    "cited": "clause 4.1.1",
+    "status": "cited, but it is about something else",
+    "clause": "3.2.5",
+    "clause_text": "The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the original discharge summary to the claims office.",
+    "letter_date": "2025-09-01",
+    "safe_date": "2026-08-31"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-050",
+   "page": {
+    "reason": "Bills were couriered to us on the sixty-fourth day from leaving the hospital, which is far too late.",
+    "cited": "Section 6(ii)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 5(i)",
+    "clause_text": "All documents for a reimbursement claim must be submitted within 21 days from the date of discharge, unless the insured person shows a good cause for the delay.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-20",
+    "safe_date": "2026-07-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-051",
+   "page": {
+    "reason": "Four other nursing homes in the same town do the appendix operation for about Rs 45,000 whereas your hospital has billed Rs 1,60,000, and we will not bear the difference.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "5.1.2",
+    "clause_text": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-16",
+    "safe_date": "2026-08-15"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-052",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-17",
+    "safe_date": "2027-08-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-053",
+   "page": {
+    "reason": "The walker and the folding commode chair purchased from the surgical shop near the hospital gate have been struck off the bill.",
+    "cited": "clause 4.3.1",
+    "status": "cited",
+    "clause": "4.3.1",
+    "clause_text": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-30",
+    "safe_date": "2027-07-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-054",
+   "page": {
+    "reason": "The dengue fever was detected on the twelfth day after the cover was issued for the first time.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 3(i)",
+    "clause_text": "An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.",
+    "says": null,
+    "check": null,
+    "documents": "Further papers         | We are also yet to receive the following from you: a cancelled cheque with the name of the account holder printed on it.",
+    "letter_date": "2025-01-09",
+    "safe_date": "2026-01-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-055",
+   "page": {
+    "reason": "During the nine days in the ward no active treatment was given and the patient was merely made to lie in bed and recover her strength.",
+    "cited": "Section 6(iii)",
+    "status": "cited, not in your policy",
+    "clause": "Section 3(iv)",
+    "clause_text": "Admission mainly for rest cure, convalescence, rehabilitation, custodial care or a stay at a spa or naturopathy centre is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-01-06",
+    "safe_date": "2026-01-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-056",
+   "page": {
+    "reason": "Only Rs 12,300 was left in the floater after the two earlier hospital stays of your father, and the rest of the present bill cannot be paid.",
+    "cited": "clause 4.1.2",
+    "status": "cited, not in your policy",
+    "clause": "6.1.4",
+    "clause_text": "The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-04",
+    "safe_date": "2026-11-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-057",
+   "page": {
+    "reason": "Our field officer visited your house twice to verify the facts and was turned away both times without a statement being given.",
+    "cited": "Section 5(iv)",
+    "status": "cited",
+    "clause": "Section 5(iv)",
+    "clause_text": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of a self-attested copy of the Aadhaar card and a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2025-06-18",
+    "safe_date": "2026-06-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-058",
+   "page": {
+    "reason": "The bone setter who put the plaster has no recognised degree and is not on any roll of doctors.",
+    "cited": "Section 1(iii)",
+    "status": "cited",
+    "clause": "Section 1(iii)",
+    "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-12",
+    "safe_date": "2026-09-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-059",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach the registration certificate of the hospital.",
+    "letter_date": "2026-04-24",
+    "safe_date": "2027-04-23"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-060",
+   "page": {
+    "reason": "Patient has fallen ill with typhoid when the policy was hardly three weeks old.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 3(i)",
+    "clause_text": "An illness that begins within the first 30 days of the first policy is not covered. This waiting period does not apply to an accident.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card and the original discharge summary.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-061",
+   "page": {
+    "reason": "The request for the scheduled thyroid removal reached our help desk on the very morning on which the patient checked in, which is too late for a non-emergency case.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "5.2.3",
+    "clause_text": "The company must be given notice of a planned admission at least 72 hours beforehand.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of a cancelled cheque with the name of the account holder printed on it, which may please be submitted at the earliest.",
+    "letter_date": "2025-06-14",
+    "safe_date": "2026-06-13"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-062",
+   "page": {
+    "reason": "On the day the stroke occurred last year's cover had already run out and the next year's amount had not been deposited.",
+    "cited": "Section 7(iii)",
+    "status": "cited",
+    "clause": "Section 7(iii)",
+    "clause_text": "If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-18",
+    "safe_date": "2027-04-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-063",
+   "page": {
+    "reason": "The cheque given for continuing the insurance was returned unpaid by the bank and no fresh payment had come till the patient was admitted.",
+    "cited": "Section 6(v)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 7(iii)",
+    "clause_text": "If the renewal premium is not received within the grace period of 30 days, the policy lapses. Treatment during any period for which no premium was received is not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-20",
+    "safe_date": "2027-07-19"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-064",
+   "page": {
+    "reason": "The matter was placed before the Claims Review Committee at its sitting held on 01-06-2025.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "2.1.3",
+    "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the claim form signed on every page to the claims office.",
+    "letter_date": "2025-06-07",
+    "safe_date": "2026-06-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-065",
+   "page": {
+    "reason": "The whole of the Rs 5,00,000 available to your family this year was already used up by your wife's cancer treatment in an earlier claim.",
+    "cited": "clause 6.1.4",
+    "status": "cited",
+    "clause": "6.1.4",
+    "clause_text": "The sum insured shown in the schedule is the most that the company will pay for all claims of all insured persons together in one policy year.",
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the pharmacy bills with the matching prescriptions.",
+    "letter_date": "2025-04-21",
+    "safe_date": "2026-04-20"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-066",
+   "page": {
+    "reason": "Kindly note that phaco operation is having a fixed cap in your plan and the extra Rs 31,000 now demanded for the imported lens is beyond it.",
+    "cited": "clause 3.2.5",
+    "status": "cited",
+    "clause": "3.2.5",
+    "clause_text": "The liability of the company for cataract surgery is limited to 40,000 rupees for each eye, including the cost of the lens.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-24",
+    "safe_date": "2026-03-23"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-067",
+   "page": {
+    "reason": "The kidney stone operation had been fixed three weeks in advance, yet our office came to know of it only when the patient was already on the table.",
+    "cited": "clause 2.2.1",
+    "status": "cited, not in your policy",
+    "clause": "5.2.3",
+    "clause_text": "The company must be given notice of a planned admission at least 72 hours beforehand.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-12",
+    "safe_date": "2027-02-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-068",
+   "page": {
+    "reason": "We have disallowed the skin ointment and the thyroid test bought in the weeks following the appendix operation, since they have nothing to do with the appendix.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "3.1.2",
+    "clause_text": "Medicines, tests and consultations outside the hospital are payable if they relate to the same illness and fall within 30 days before admission or 60 days after discharge.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-12",
+    "safe_date": "2026-03-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-069",
+   "page": {
+    "reason": "The bullet wound was received during a bank robbery in which, going by the charge sheet, the patient himself took part.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.3.4",
+    "clause_text": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-07",
+    "safe_date": "2027-04-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-070",
+   "page": {
+    "reason": "The bulge in the groin was repaired with mesh in the seventh month of cover, and although it is a fresh complaint, this operation is on the list that has to wait for two years.",
+    "cited": "clause 4.1.3",
+    "status": "cited",
+    "clause": "4.1.3",
+    "clause_text": "Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-10-04",
+    "safe_date": "2026-10-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-071",
+   "page": {
+    "reason": "The family has refused to sign the consent which would let us look at the hospital's case file.",
+    "cited": "Section 4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Section 5(iv)",
+    "clause_text": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-04",
+    "safe_date": "2026-07-03"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-072",
+   "page": {
+    "reason": "You opted for a deluxe suite at Rs 14,000 a day, and the amount over our daily ceiling is to be paid from your own pocket.",
+    "cited": "Section 2(ii)",
+    "status": "cited",
+    "clause": "Section 2(ii)",
+    "clause_text": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the PAN card of the proposer.",
+    "letter_date": "2025-09-02",
+    "safe_date": "2026-09-01"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-073",
+   "page": {
+    "reason": "The patient was requested on three occasions to appear before our panel doctor and has not turned up.",
+    "cited": "Section 5(iv)",
+    "status": "cited",
+    "clause": "Section 5(iv)",
+    "clause_text": "The insured person must cooperate with any investigation, allow the company to inspect medical records and undergo a medical examination by a doctor named by the company. No claim is payable if this is not done.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly arrange to send the registration certificate of the hospital and the pharmacy bills with the matching prescriptions to the claims office.",
+    "letter_date": "2026-05-17",
+    "safe_date": "2027-05-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-074",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the registration certificate of the hospital and the numbered cash receipts for all payments.",
+    "letter_date": "2025-02-18",
+    "safe_date": "2026-02-17"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-075",
+   "page": {
+    "reason": "No call, mail or form was received from your side before the elective sinus surgery was taken up.",
+    "cited": "clause 5.2.3",
+    "status": "cited",
+    "clause": "5.2.3",
+    "clause_text": "The company must be given notice of a planned admission at least 72 hours beforehand.",
+    "says": null,
+    "check": null,
+    "documents": "If you wish the matter to be looked at again, please attach the claim form signed on every page and a cancelled cheque with the name of the account holder printed on it.",
+    "letter_date": "2025-07-16",
+    "safe_date": "2026-07-15"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-076",
+   "page": {
+    "reason": "The drug infused on five occasions is yet to be approved anywhere for this type of tumour and was given under a research protocol.",
+    "cited": "Section 1(iii)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 4(ix)",
+    "clause_text": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-03",
+    "safe_date": "2026-07-02"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-077",
+   "page": {
+    "reason": "The keyhole removal of the gall bladder full of calculi was carried out when the cover was only eleven months old.",
+    "cited": "clause 4.1.3",
+    "status": "cited",
+    "clause": "4.1.3",
+    "clause_text": "Surgery for hernia, gall bladder stones, piles, slipped disc and replacement of the knee or hip is covered only after 24 months of continuous insurance, even if the condition first appears after the policy begins.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-27",
+    "safe_date": "2027-05-26"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-078",
+   "page": {
+    "reason": "The claim of Rs 38,000 is for the blood and tissue matching of three relatives who had offered a kidney, and such tests are not payable.",
+    "cited": "Section 6(ii)",
+    "status": "cited, but it is about something else",
+    "clause": "Section 2(v)",
+    "clause_text": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-11",
+    "safe_date": "2026-11-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-079",
+   "page": {
+    "reason": "On checking the tariff of nearby centres it is seen that the dialysis sessions were billed very much on the higher side, so the extra portion is declined.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "5.1.2",
+    "clause_text": "Hospital charges are payable only to the extent that they are reasonable and customary, that is, similar to what comparable hospitals in the same area ask for the same service.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-29",
+    "safe_date": "2026-09-28"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-080",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of a self-attested copy of the Aadhaar card, which may please be submitted at the earliest.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-081",
+   "page": {
+    "reason": "The receipts are for flu and pneumonia shots taken at the clinic, and not for the treatment of any disease.",
+    "cited": "Section 4(vi)",
+    "status": "cited",
+    "clause": "Section 4(vi)",
+    "clause_text": "Vaccination and routine preventive health check-ups are excluded, except vaccination after an animal bite.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-25",
+    "safe_date": "2027-02-24"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-082",
+   "page": {
+    "reason": "Patient was admitted with labour pains at 38 weeks and the entire hospital stay was connected with the birth.",
+    "cited": "clause 4.1.2",
+    "status": "cited, not in your policy",
+    "clause": "4.2.2",
+    "clause_text": "Maternity expenses are excluded. This includes normal and caesarean childbirth, miscarriage and termination of pregnancy, but not ectopic pregnancy.",
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the registration certificate of the hospital.",
+    "letter_date": "2026-08-07",
+    "safe_date": "2027-08-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-083",
+   "page": {
+    "reason": "His heart blockage had shown up on an angiogram two years ahead of his taking this cover, and he has not yet been with us for three years.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.1.1",
+    "clause_text": "A pre-existing disease, meaning any condition diagnosed or treated before the first policy began, and its complications are covered only after 36 months of continuous insurance.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-22",
+    "safe_date": "2026-03-21"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-084",
+   "page": {
+    "reason": "The stem cell injections given for the boy's autism are still at the trial stage and are not backed by published results.",
+    "cited": "Section 4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(ix)",
+    "clause_text": "Experimental or unproven treatment, meaning treatment whose effectiveness is not established by accepted medical evidence, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-08",
+    "safe_date": "2026-06-07"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-085",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Papers                : We are also yet to receive the following from you: the numbered cash receipts for all payments.",
+    "letter_date": "2025-06-28",
+    "safe_date": "2026-06-27"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-086",
+   "page": {
+    "reason": "Rs 19,200 was cut from the settlement because a cover priced for a smaller place was used at a Bengaluru hospital.",
+    "cited": "Section 2(iv)",
+    "status": "cited, not in your policy",
+    "clause": "Section 6(v)",
+    "clause_text": "If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : Our file is still short of the claim form signed on every page and the pharmacy bills with the matching prescriptions, which may please be submitted at the earliest.",
+    "letter_date": "2025-04-06",
+    "safe_date": "2026-04-05"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-087",
+   "page": {
+    "reason": "We cannot reimburse the pair of digital ear devices fitted for the patient's poor hearing.",
+    "cited": "clause 4.3.1",
+    "status": "cited",
+    "clause": "4.3.1",
+    "clause_text": "The cost of external medical equipment for personal use, such as spectacles, hearing aids, crutches, wheelchairs and breathing machines, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": "Further papers         | We are also yet to receive the following from you: the registration certificate of the hospital and the original discharge summary.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-088",
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-01-12",
+    "safe_date": "2026-01-11"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-089",
+   "page": {
+    "reason": "The police report says that he was hurt while breaking into a closed jewellery shop at night.",
+    "cited": "clause 2.1.3",
+    "status": "cited, but it is about something else",
+    "clause": "4.3.4",
+    "clause_text": "Treatment of an injury that the insured person suffers while committing or attempting a criminal act is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-09",
+    "safe_date": "2027-04-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-090",
+   "page": {
+    "reason": "As per nursing chart the patient has occupied the ward for 14 hours only, which is not amounting to a proper admission.",
+    "cited": "clause 2.1.3",
+    "status": "cited",
+    "clause": "2.1.3",
+    "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-30",
+    "safe_date": "2027-05-29"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-091",
+   "page": {
+    "reason": "The child was operated for a split in the upper lip with which he was born.",
+    "cited": "Section 4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Section 4(ii)",
+    "clause_text": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-07",
+    "safe_date": "2026-04-06"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-092",
+   "page": {
+    "reason": "She was wheeled in at nine in the morning and went home by six the same evening, and a saline drip for loose motions is not among the listed short procedures.",
+    "cited": "clause 3.2.5",
+    "status": "cited, but it is about something else",
+    "clause": "2.1.3",
+    "clause_text": "In-patient care means a stay of at least 24 hours in a row in a hospital bed on the written advice of a doctor. A shorter stay is payable only for a procedure named in the day care list.",
+    "says": null,
+    "check": null,
+    "documents": "Papers                : If you wish the matter to be looked at again, please attach a self-attested copy of the Aadhaar card.",
+    "letter_date": "2025-02-11",
+    "safe_date": "2026-02-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-093",
+   "page": {
+    "reason": "The person who signed all the prescriptions is the patient's own brother, and treatment given by one's own family cannot be taken into account.",
+    "cited": "Section 1(iii)",
+    "status": "cited",
+    "clause": "Section 1(iii)",
+    "clause_text": "Medical practitioner means a person who holds a valid registration with a state or national medical council. It does not include the insured person or a close relative of the insured person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-09",
+    "safe_date": "2027-07-08"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-094",
+   "page": {
+    "reason": "You pay the small-town rate of premium but the bypass was performed in Mumbai, so one fifth of the bill stays with you.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 6(v)",
+    "clause_text": "If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the original discharge summary and the registration certificate of the hospital, which may please be submitted at the earliest.",
+    "letter_date": "2025-11-25",
+    "safe_date": "2026-11-24"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-095",
+   "page": {
+    "reason": "As the policy is issued on a Nashik address at lower tariff and the patient got operated in Delhi, the sum of Rs 36,000 has been held back as your share.",
+    "cited": "Section 6(v)",
+    "status": "cited",
+    "clause": "Section 6(v)",
+    "clause_text": "If the premium was paid for Zone 2 and treatment is taken in a Zone 1 city, namely Delhi, Mumbai, Bengaluru, Chennai or Kolkata, a co-payment of 20 percent applies.",
+    "says": null,
+    "check": null,
+    "documents": "Our file is still short of the pharmacy bills with the matching prescriptions, which may please be submitted at the earliest.",
+    "letter_date": "2025-12-17",
+    "safe_date": "2026-12-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-096",
+   "page": {
+    "reason": "The difference between the single AC accommodation taken and the daily bed allowance comes to Rs 18,000 and the same stands deducted.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 2(ii)",
+    "clause_text": "Room rent is payable up to 5,000 rupees per day and intensive care charges up to 10,000 rupees per day. Anything above these limits is borne by the insured person.",
+    "says": null,
+    "check": null,
+    "documents": "We are also yet to receive the following from you: the claim form signed on every page.",
+    "letter_date": "2025-10-25",
+    "safe_date": "2026-10-24"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-097",
+   "page": {
+    "reason": "Surgery was undertaken to separate two fingers of the girl which have been joined from the day of her delivery.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Section 4(ii)",
+    "clause_text": "Treatment of an external congenital anomaly, meaning a visible abnormality present since birth, is excluded. Internal congenital anomalies are covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-12-17",
+    "safe_date": "2026-12-16"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-098",
+   "page": {
+    "reason": "The bills relate to the patient's sister, who had given part of her liver to him and was treated for wound infection two weeks later.",
+    "cited": "Section 4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Section 2(v)",
+    "clause_text": "When the insured person receives a transplant, the cost of the operation to remove the organ from the donor is covered. Screening of possible donors and care of the donor after the operation are not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-099",
+   "page": {
+    "reason": "The hospital has informed us that this patient was never treated there and that the discharge card carries a made-up stamp.",
+    "cited": "Section 6(ii)",
+    "status": "cited",
+    "clause": "Section 6(ii)",
+    "clause_text": "If a claim is fraudulent, or is supported by a false statement or a forged document, all benefits under the policy are forfeited.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-11",
+    "safe_date": "2027-05-10"
+   },
+   "same": true
+  },
+  {
+   "id": "blind2-100",
+   "page": {
+    "reason": "Liver damage of the patient is attributed by the treating doctor to heavy daily drinking over the last twelve years.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "4.2.6",
+    "clause_text": "Treatment of any illness or injury caused by the use of alcohol, narcotic drugs or other intoxicating substances is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-04",
+    "safe_date": "2027-06-03"
+   },
+   "same": true
+  }
+ ]
+}

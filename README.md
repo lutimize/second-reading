@@ -29,6 +29,8 @@ In the second test the same model without the checks found the right clause in 6
 
 Known failures: letters laid out as a table (reason right in 2 of 9), letters that give no reason (a general sentence shown in 5 of 15), and 6 of 35 correctly cited letters where the tool could not match the reason.
 
+The code was changed after the second test to fix these, with its letters (and those of the earlier sets) in view, so its numbers on those letters prove nothing. On the second test's letters the reason sentence is now right in 97 of 100 (`results/blind2_after_v3.json`, a development run). Only new letters can measure the change.
+
 ## Files
 
 - `second_reading/read.py`: one letter and one policy in, one checked page out
@@ -36,6 +38,7 @@ Known failures: letters laid out as a table (reason right in 2 of 9), letters th
 - `second_reading/topics.py`: the 17 explanations, written for people to review
 - `data/`: the invented policies and letters, with answer keys. All names, numbers and insurers are made up.
 - `results/`: every run, including the bad ones. `test.json` is the first blind test, `blind2.json` the second. The `rerun` files are the first test's letters after the code had been changed with them in view, so they prove nothing.
+- `results/dev_v3.json`, `results/blind2_after_v3.json`, `results/test_after_v3.json`: the code as changed after the second test, on letters it was changed with in view (development runs). `rerun.py` runs the same code a second time and lists the letters whose page differs (`*_second_run.json`).
 
 ## Run it
 
