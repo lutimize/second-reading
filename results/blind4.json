@@ -1,0 +1,3739 @@
+{
+ "summary": {
+  "split": "blind4",
+  "letters": 100,
+  "reason_ok": "69/100",
+  "status_ok": "91/100",
+  "clause_ok": "81/100",
+  "kw_clause_ok": "65/100",
+  "alone_clause_ok": "66/100",
+  "date_ok": "57/100",
+  "alone_date_ok": "38/100",
+  "alone_quote_ok": "80/100",
+  "docs_ok": "80/100",
+  "shown_without_quote": 0,
+  "status_by_kind": {
+   "cited": "29/35",
+   "none": "19/20",
+   "not_in_policy": "15/15",
+   "wrong_clause": "14/15",
+   "no_reason": "14/15"
+  },
+  "clause_by_kind": {
+   "cited": "33/35",
+   "none": "14/20",
+   "not_in_policy": "11/15",
+   "wrong_clause": "11/15",
+   "no_reason": "12/15"
+  },
+  "gaps_caught": "64/65",
+  "false_alarms": "2/35",
+  "reason_not_found": 4,
+  "date_too_late": 0,
+  "date_too_early": 0,
+  "date_withheld": 43,
+  "median_seconds": 12.0
+ },
+ "rows": [
+  {
+   "id": "blind4-001",
+   "kind": "no_reason",
+   "seconds": 7.1,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the claim has been found inadmissible",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-002",
+   "kind": "none",
+   "seconds": 12.0,
+   "page": {
+    "reason": "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-03",
+    "clause_text": "Any illness contracted or treated during the first 30 days from the policy start date is not covered. This does not apply to injury caused by an Accident or to renewals without a break.",
+    "says": null,
+    "check": null,
+    "documents": "Should you wish to have the decision reviewed, please send indoor case papers with nursing charts to the address given above.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22. Only accidental injuries are payable in this period.",
+    "clause": "Exclusion E-03",
+    "last_day": "2027-06-10"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-03",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-003",
+   "kind": "cited",
+   "seconds": 12.5,
+   "page": {
+    "reason": "The echo report dated 3 May 2022 already showed severe mitral stenosis.",
+    "cited": "Exclusion E-01",
+    "status": "cited",
+    "clause": "Exclusion E-01",
+    "clause_text": "Any condition, ailment or injury that was diagnosed, or for which medical advice or treatment was recommended or received, within 36 months before the first policy start date is not covered until the Insured Person has completed three continuous policy years with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The echo report dated 3 May 2022 already showed severe mitral stenosis. That is before the cover started, and the valve replacement now claimed is treatment of the same condition.",
+    "clause": "Exclusion E-01",
+    "last_day": "2026-11-14"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-01",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-004",
+   "kind": "not_in_policy",
+   "seconds": 11.9,
+   "page": {
+    "reason": "The discharge summary gives the diagnosis as alcohol withdrawal syndrome with a history of daily alcohol intake for 12 years.",
+    "cited": "Article 16",
+    "status": "cited, not in your policy",
+    "clause": "Article 3(2)(b)",
+    "clause_text": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-13",
+    "safe_date": "2026-11-12"
+   },
+   "alone": {
+    "reason": "alcohol withdrawal syndrome with a history of daily alcohol intake for 12 years",
+    "clause": "Article 7(14)(a)(ii)",
+    "last_day": "2026-02-13"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 7(14)(a)(ii)",
+    "safe_date": "2026-11-12"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-005",
+   "kind": "not_in_policy",
+   "seconds": 11.6,
+   "page": {
+    "reason": "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost.",
+    "cited": "Article 16",
+    "status": "cited, not in your policy",
+    "clause": "Article 14(1)(d)",
+    "clause_text": "The items listed in Annexure I (List of Non-Medical Expenses), including consumables, toiletries, administrative and documentation charges, are not payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-10-15",
+    "safe_date": "2026-10-14"
+   },
+   "alone": {
+    "reason": "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost. The balance has been processed. Article 16 of the policy is attracted in this case and the claim is therefore not payable.",
+    "clause": "Article 14(1)(d) (List of Non-Medical Expenses, including consumables and service charges)",
+    "last_day": "2026-07-14"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 14(1)(d)",
+    "safe_date": "2026-10-14"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-006",
+   "kind": "cited",
+   "seconds": 11.3,
+   "page": {
+    "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+    "cited": "Exclusion E-17",
+    "status": "cited",
+    "clause": "Exclusion E-17",
+    "clause_text": "Expenses related to any unproven treatment, service or supply are not covered. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+    "clause": "Exclusion E-17",
+    "last_day": "2025-11-28"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-17",
+    "safe_date": "2026-01-27"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-007",
+   "kind": "cited",
+   "seconds": 11.8,
+   "page": {
+    "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+    "cited": "Exclusion E-09",
+    "status": "cited",
+    "clause": "Exclusion E-09",
+    "clause_text": "Expenses for admission primarily for enforced bed rest and not for receiving treatment, and for custodial care, rehabilitation, convalescence or respite care, whether at home or in a nursing facility, are not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+    "clause": "Exclusion E-09",
+    "last_day": "2027-09-22"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-09",
+    "safe_date": "2027-08-21"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-008",
+   "kind": "wrong_clause",
+   "seconds": 15.3,
+   "page": {
+    "reason": "The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission.",
+    "cited": "Definition D-11",
+    "status": "cited, but it is about something else",
+    "clause": "Benefit B-1.1",
+    "clause_text": "In-patient Hospitalisation expenses are payable only where the admission is Medically Necessary and on the written advice of a Medical Practitioner. Treatment that can be given safely on an out-patient basis does not qualify.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the insurer's decision on the above claim (Policy P/204205/20; admission 22/03/2026, discharge 25/03/2026) has now been received and is being communicated to you. **The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission. Accordingly, we regret that the claim stands repudiated in terms of Definition D-11.**",
+    "clause": "Definition D-11",
+    "last_day": "2027-08-30"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Benefit B-1.1",
+    "safe_date": "2027-04-29"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-009",
+   "kind": "no_reason",
+   "seconds": 7.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit the first consultation paper and the original discharge summary within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": "2025-11-06",
+    "safe_date": "2026-11-05"
+   },
+   "alone": {
+    "reason": "The claim was rejected because the treatment was for a **listed condition (cataract)** and did not meet the 24-month continuous coverage requirement under the policy's exclusions.",
+    "clause": "Article 3(2)(b)",
+    "last_day": "2026-12-06"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2026-11-05"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-010",
+   "kind": "none",
+   "seconds": 12.6,
+   "page": {
+    "reason": "The nursing home has only 6 in-patient beds and no operation theatre of its own, as confirmed during our visit.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-24",
+    "safe_date": "2026-07-23"
+   },
+   "alone": {
+    "reason": "The claim is not payable as per policy terms and conditions.",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Definition D-11",
+    "safe_date": "2026-07-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-011",
+   "kind": "none",
+   "seconds": 11.2,
+   "page": {
+    "reason": "Claim is for ureteric calculus removal (URSL) costing Rs. 86,400; the policy has run for 11 months only, which is short of the waiting period for stone disease.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(2)(b)",
+    "clause_text": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the policy has run for 11 months only, which is short of the waiting period for stone disease",
+    "clause": "Article 3(2)(b)",
+    "last_day": "2027-03-26"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 3(2)(b)",
+    "safe_date": "2027-03-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-012",
+   "kind": "cited",
+   "seconds": 13.0,
+   "page": {
+    "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+    "cited": "Article 7(6)(c)",
+    "status": "cited",
+    "clause": "Article 7(6)(c)",
+    "clause_text": "Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burn or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+    "clause": "Article 7(6)(c)",
+    "last_day": "2025-01-15"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 7(6)(c)",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-013",
+   "kind": "wrong_clause",
+   "seconds": 14.7,
+   "page": {
+    "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+    "cited": "Benefit B-5(c)",
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-14",
+    "clause_text": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-18",
+    "safe_date": "2026-08-17"
+   },
+   "alone": {
+    "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated. This falls squarely within the scope of Benefit B-5(c); we are unable to honour the claim.",
+    "clause": "Benefit B-1.1",
+    "last_day": "2025-09-17"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-14",
+    "safe_date": "2026-08-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-014",
+   "kind": "not_in_policy",
+   "seconds": 12.1,
+   "page": {
+    "reason": "We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge.",
+    "cited": "Article 5(4)(c)",
+    "status": "cited, not in your policy",
+    "clause": "Article 9(2)(c)",
+    "clause_text": "In an emergency Hospitalisation the Company shall be notified within 48 hours of admission or before discharge, whichever is earlier. Reimbursement claim documents shall be submitted within 30 days of the date of discharge; delay may be condoned only where it is proved to be for reasons beyond the control of the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: the first consultation paper and the original discharge summary.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the insurer's decision on the above claim (Policy P/411275/43; admission 29 November 2024, discharge 3 December 2024) has now been received and is being communicated to you. **We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge. This falls squarely within the scope of Article 5(4)(c)**; we are unable to honour the claim.",
+    "clause": "Article 5(4)(c)",
+    "last_day": "2025-03-14"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 9(2)(c)",
+    "safe_date": "2026-02-13"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-015",
+   "kind": "cited",
+   "seconds": 14.3,
+   "page": {
+    "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+    "cited": "Article 5(4)(a)",
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "clause_text": "Room rent including nursing is payable up to 1% of the Sum Insured per day. If the Insured Person occupies a room of a higher category than the eligible one, all associated medical expenses other than pharmacy and implants shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-29",
+    "safe_date": "2026-08-28"
+   },
+   "alone": {
+    "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio. Article 5(4)(a) of the policy is attracted in this case and the claim is therefore not payable.",
+    "clause": "Article 5(4)(a)",
+    "last_day": "2026-09-28"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "safe_date": "2026-08-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-016",
+   "kind": "wrong_clause",
+   "seconds": 15.0,
+   "page": {
+    "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+    "cited": "Benefit B-1.1",
+    "status": "cited, but it is about something else",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-01-12",
+    "safe_date": "2027-01-11"
+   },
+   "alone": {
+    "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+    "clause": "Condition D-11",
+    "last_day": "2026-02-26"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Definition D-11",
+    "safe_date": "2027-01-11"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-017",
+   "kind": "no_reason",
+   "seconds": 6.1,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "After careful scrutiny by our medical panel, the claim has been found inadmissible.",
+    "clause": "Exclusion E-02(b)",
+    "last_day": "2027-04-10"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-04-09"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-018",
+   "kind": "no_reason",
+   "seconds": 12.6,
+   "page": {
+    "reason": "Registration / file charges",
+    "cited": "conditions\n3",
+    "status": "cited, not in your policy",
+    "clause": "Exclusion E-14",
+    "clause_text": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-29",
+    "safe_date": "2027-06-28"
+   },
+   "alone": {
+    "reason": "Not payable as per policy",
+    "clause": "Exclusion E-01",
+    "last_day": "2027-08-29"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-06-28"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-019",
+   "kind": "no_reason",
+   "seconds": 5.7,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The file has accordingly been closed as 'No Claim' in our records",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-020",
+   "kind": "cited",
+   "seconds": 12.8,
+   "page": {
+    "reason": "Policy was not in force on the date of admission.",
+    "cited": "Article 12(5)",
+    "status": "cited",
+    "clause": "Article 12(5)",
+    "clause_text": "The policy may be renewed within a Grace Period of 30 days from the due date to maintain continuity of benefits. Coverage is not available for the period for which no premium is received, and no claim arising in that period shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Policy was not in force on the date of admission. Renewal was done only after the patient had been admitted.",
+    "clause": "Article 12(5)",
+    "last_day": "2025-03-11"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 12(5)",
+    "safe_date": "2026-02-25"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-021",
+   "kind": "not_in_policy",
+   "seconds": 12.4,
+   "page": {
+    "reason": "The pre-authorisation form does not give the duration of the present complaint or the past history, and the hospital has not answered our query raised on the portal.",
+    "cited": "Condition C-4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4(ii)",
+    "clause_text": "A pre-authorisation request shall reach the TPA at least 72 hours before a planned admission and within 24 hours of an emergency admission. Where the information furnished is insufficient to establish admissibility, cashless authorisation may be declined without prejudice to a reimbursement claim.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: indoor case papers with nursing charts and a cancelled cheque of the proposer.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The pre-authorisation form does not give the duration of the present complaint or the past history, and the hospital has not answered our query raised on the portal.",
+    "clause": "Condition C-4(v) [not explicitly listed in the provided policy clauses; inferred from the letter’s reference]",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4(ii)",
+    "safe_date": "2027-08-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-022",
+   "kind": "cited",
+   "seconds": 7.3,
+   "page": {
+    "reason": null,
+    "cited": "Exclusion E-02(b)",
+    "status": "cited, reason not found",
+    "clause": "Exclusion E-02(b)",
+    "clause_text": "Treatment of benign prostatic hypertrophy, uterine fibroids, piles, fistula, fissure, chronic sinusitis, varicose veins and stones of the gall bladder or bile duct is not covered during the first 24 months of continuous cover.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Since the cover began less than two years ago, the Rs. 1,12,000 claimed is not payable. This falls squarely within the scope of Exclusion E-02(b); we are unable to honour the claim.",
+    "clause": "Exclusion E-02(b)",
+    "last_day": "2027-04-07"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-02(b)",
+    "safe_date": "2027-04-06"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-023",
+   "kind": "none",
+   "seconds": 8.9,
+   "page": {
+    "reason": null,
+    "cited": "conditions\n3",
+    "status": "cited, not in your policy",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Not payable as per policy",
+    "clause": "Article 3(1) and Article 7(2)",
+    "last_day": "2026-10-12"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 14(1)(d)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-024",
+   "kind": "not_in_policy",
+   "seconds": 12.2,
+   "page": {
+    "reason": "The reimbursement claim documents were received 74 days after discharge, with no explanation for the delay.",
+    "cited": "Article 3(2)(e)",
+    "status": "cited, not in your policy",
+    "clause": "Article 9(2)(c)",
+    "clause_text": "In an emergency Hospitalisation the Company shall be notified within 48 hours of admission or before discharge, whichever is earlier. Reimbursement claim documents shall be submitted within 30 days of the date of discharge; delay may be condoned only where it is proved to be for reasons beyond the control of the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: KYC documents of the insured (PAN and address proof) and past treatment records for the last three years.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Article 3(2)(e) of the policy is attracted in this case and the claim is therefore not payable",
+    "clause": "none (the letter references a non-existent clause 3(2)(e), but the closest exclusion is **Article 3(2)(b)** for listed conditions like calculus diseases of the urinary tract)",
+    "last_day": "2026-02-01"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 9(2)(c)",
+    "safe_date": "2026-01-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-025",
+   "kind": "none",
+   "seconds": 10.4,
+   "page": {
+    "reason": "The platelet-rich plasma therapy given for tendon pain is experimental in nature as per our medical panel.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-17",
+    "clause_text": "Expenses related to any unproven treatment, service or supply are not covered. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+    "says": null,
+    "check": null,
+    "documents": "Should you wish to have the decision reviewed, please send all investigation reports in original to the address given above.",
+    "letter_date": "2026-04-26",
+    "safe_date": "2027-04-25"
+   },
+   "alone": {
+    "reason": "The platelet-rich plasma therapy given for tendon pain is experimental in nature as per our medical panel.",
+    "clause": "E-17",
+    "last_day": "2027-04-26"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-17",
+    "safe_date": "2027-04-25"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-026",
+   "kind": "cited",
+   "seconds": 15.2,
+   "page": {
+    "reason": "Eligible room category is twin sharing; the patient stayed in a single private room, and Rs. 41,280 has been deducted proportionately from the hospital bill.",
+    "cited": "Article 5(4)(a)",
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "clause_text": "Room rent including nursing is payable up to 1% of the Sum Insured per day. If the Insured Person occupies a room of a higher category than the eligible one, all associated medical expenses other than pharmacy and implants shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the patient stayed in a single private room, and Rs. 41,280 has been deducted proportionately from the hospital bill. This falls squarely within the scope of Article 5(4)(a)",
+    "clause": "Article 5(4)(a)",
+    "last_day": "2026-07-17"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "safe_date": "2026-07-16"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-027",
+   "kind": "cited",
+   "seconds": 13.0,
+   "page": {
+    "reason": "Room rent entitlement is 1% of the sum insured (Rs. 3,000 per day) but the room billed was Rs. 6,000 per day.",
+    "cited": "Article 5(4)(a)",
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "clause_text": "Room rent including nursing is payable up to 1% of the Sum Insured per day. If the Insured Person occupies a room of a higher category than the eligible one, all associated medical expenses other than pharmacy and implants shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Room rent entitlement is 1% of the sum insured (Rs. 3,000 per day) but the room billed was Rs. 6,000 per day",
+    "clause": "Article 5(4)(a)",
+    "last_day": "2027-01-31"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-028",
+   "kind": "wrong_clause",
+   "seconds": 15.6,
+   "page": {
+    "reason": "The claim relates to haemorrhoidectomy for grade III piles, while the policy is only in its second year of continuous cover.",
+    "cited": "Exclusion E-17",
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-02(b)",
+    "clause_text": "Treatment of benign prostatic hypertrophy, uterine fibroids, piles, fistula, fissure, chronic sinusitis, varicose veins and stones of the gall bladder or bile duct is not covered during the first 24 months of continuous cover.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The claim relates to haemorrhoidectomy for grade III piles, while the policy is only in its second year of continuous cover. The claim is not admissible under Exclusion E-02(b).",
+    "clause": "Exclusion E-02(b)",
+    "last_day": "2025-05-16"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-02(b)",
+    "safe_date": "2026-04-15"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-029",
+   "kind": "not_in_policy",
+   "seconds": 12.9,
+   "page": {
+    "reason": "Total stay in hospital was under 24 hours and the treatment given was oral medication and observation only.",
+    "cited": "Article 4(2)",
+    "status": "cited, not in your policy",
+    "clause": "Article 5",
+    "clause_text": "Hospitalisation means admission in a Hospital for a minimum period of 24 consecutive in-patient care hours. This time limit shall not apply to the Day Care Treatments listed in Annexure II.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Total stay in hospital was under 24 hours and the treatment given was oral medication and observation only.",
+    "clause": "Article 7(2)",
+    "last_day": "2026-07-26"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 5",
+    "safe_date": "2027-06-11"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-030",
+   "kind": "cited",
+   "seconds": 11.7,
+   "page": {
+    "reason": "The bills are for consultation, dressing and oral medicines taken without any admission to a ward.",
+    "cited": "Exclusion E-14",
+    "status": "cited",
+    "clause": "Exclusion E-14",
+    "clause_text": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The bills are for consultation, dressing and oral medicines taken without any admission to a ward.",
+    "clause": "Exclusion E-14",
+    "last_day": "2026-06-09"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-14",
+    "safe_date": "2026-06-08"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-031",
+   "kind": "none",
+   "seconds": 11.4,
+   "page": {
+    "reason": "The proposal form signed on 12 January 2024 answered 'No' to the question on heart disease, although the insured had undergone coronary angioplasty in 2020.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(3)",
+    "clause_text": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-03-18",
+    "safe_date": "2026-03-17"
+   },
+   "alone": {
+    "reason": "The proposal form signed on 12 January 2024 answered 'No' to the question on heart disease, although the insured had undergone coronary angioplasty in 2020.",
+    "clause": "Article 11 (Misrepresentation, Mis-description, or Non-disclosure of material facts)",
+    "last_day": "2025-04-04"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 11",
+    "safe_date": "2026-03-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-032",
+   "kind": "wrong_clause",
+   "seconds": 15.2,
+   "page": {
+    "reason": "Papers were lodged 3 months late and the delay has not been satisfactorily explained.",
+    "cited": "Article 3(3)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 9(2)(c)",
+    "clause_text": "In an emergency Hospitalisation the Company shall be notified within 48 hours of admission or before discharge, whichever is earlier. Reimbursement claim documents shall be submitted within 30 days of the date of discharge; delay may be condoned only where it is proved to be for reasons beyond the control of the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit all investigation reports in original within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": "2025-05-23",
+    "safe_date": "2026-05-22"
+   },
+   "alone": {
+    "reason": "This falls squarely within the scope of Article 3(3); we are unable to honour the claim.",
+    "clause": "Article 3(3)",
+    "last_day": "2026-08-25"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 9(2)(c)",
+    "safe_date": "2026-05-22"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-033",
+   "kind": "not_in_policy",
+   "seconds": 11.7,
+   "page": {
+    "reason": "The treating hospital has been on the excluded providers list since 1 April 2023 and the admission was planned, not a life-threatening emergency.",
+    "cited": "Exclusion E-12(c)",
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The treating hospital has been on the excluded providers list since 1 April 2023 and the admission was planned, not a life-threatening emergency.",
+    "clause": "Exclusion E-12(c)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4",
+    "safe_date": "2026-02-12"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-034",
+   "kind": "cited",
+   "seconds": 11.5,
+   "page": {
+    "reason": "The limit for robotic surgery in the policy year has already been used up by the payment made for the earlier claim.",
+    "cited": "Benefit B-2.3",
+    "status": "cited",
+    "clause": "Benefit B-2.3",
+    "clause_text": "Cataract surgery is payable up to Rs. 40,000 per eye. Each of the listed modern treatments, including robotic surgery and intra-vitreal injections, is payable up to 25% of the Sum Insured in a policy year.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The limit for robotic surgery in the policy year has already been used up by the payment made for the earlier claim.",
+    "clause": "Benefit B-2.3",
+    "last_day": "2027-04-10"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Benefit B-2.3",
+    "safe_date": "2027-04-09"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-035",
+   "kind": "cited",
+   "seconds": 9.4,
+   "page": {
+    "reason": null,
+    "cited": "Condition C-4(ii)",
+    "status": "cited, reason not found",
+    "clause": "Condition C-4(ii)",
+    "clause_text": "A pre-authorisation request shall reach the TPA at least 72 hours before a planned admission and within 24 hours of an emergency admission. Where the information furnished is insufficient to establish admissibility, cashless authorisation may be declined without prejudice to a reimbursement claim.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-10",
+    "safe_date": "2026-09-09"
+   },
+   "alone": {
+    "reason": "your papers were examined by our panel doctor. Request for cashless was received after the patient had already been discharged.",
+    "clause": "Condition C-4(ii)",
+    "last_day": "2026-09-09"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Condition C-4(ii)",
+    "safe_date": "2026-09-09"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-036",
+   "kind": "cited",
+   "seconds": 14.2,
+   "page": {
+    "reason": "Admission and discharge are recorded within seven hours of each other.",
+    "cited": "Article 5",
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-06-20",
+    "safe_date": "2027-06-19"
+   },
+   "alone": {
+    "reason": "Admission and discharge are recorded within seven hours of each other. Dressing of a superficial wound is not a listed day care procedure. This falls squarely within the scope of Article 5; we are unable to honour the claim.",
+    "clause": "Article 5",
+    "last_day": "2027-07-20"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5",
+    "safe_date": "2027-06-19"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-037",
+   "kind": "no_reason",
+   "seconds": 6.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: the original discharge summary.",
+    "letter_date": "2026-04-07",
+    "safe_date": "2027-04-06"
+   },
+   "alone": {
+    "reason": "We regret our inability to admit liability under the above policy.",
+    "clause": "Article 3(1) and Article 7(2)",
+    "last_day": "2027-04-07"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-04-06"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-038",
+   "kind": "wrong_clause",
+   "seconds": 14.5,
+   "page": {
+    "reason": "The records do not show that it was required to restore function after an accident, burn or cancer.",
+    "cited": "Article 12(5)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(6)(c)",
+    "clause_text": "Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burn or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Revision of an old healed forearm scar is intended to improve appearance.",
+    "clause": "Article 7(6)(c)",
+    "last_day": "2026-08-17"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(6)(c)",
+    "safe_date": "2026-08-16"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-039",
+   "kind": "cited",
+   "seconds": 11.9,
+   "page": {
+    "reason": "The history sheet shows chronic kidney disease on treatment for 4 years prior to policy inception; the present dialysis-related admission arises out of the same ailment.",
+    "cited": "Article 3(3)",
+    "status": "cited",
+    "clause": "Article 3(3)",
+    "clause_text": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-03",
+    "safe_date": "2026-04-02"
+   },
+   "alone": {
+    "reason": "The history sheet shows chronic kidney disease on treatment for 4 years prior to policy inception; the present dialysis-related admission arises out of the same ailment. The competent authority has, after applying Article 3(3) to the facts on record, held that the amount claimed is not payable.",
+    "clause": "Article 3(3)",
+    "last_day": "2025-05-03"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 3(3)",
+    "safe_date": "2026-04-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-040",
+   "kind": "cited",
+   "seconds": 16.8,
+   "page": {
+    "reason": "The competent authority has, after applying Benefit B-5(c) to the facts on record, held that the amount claimed is not payable.",
+    "cited": "Benefit B-5(c)",
+    "status": "cited",
+    "clause": "Benefit B-5(c)",
+    "clause_text": "A co-payment of 20% applies to every admissible claim where the Insured Person was aged 61 years or above at entry. A further co-payment of 10% applies where treatment is taken in a zone higher than the zone for which premium was paid.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the amount claimed is not payable",
+    "clause": "Benefit B-5(c)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Benefit B-5(c)",
+    "safe_date": "2026-06-09"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-041",
+   "kind": "not_in_policy",
+   "seconds": 10.9,
+   "page": {
+    "reason": "Past history of bronchial asthma on regular inhalers for 8 years was not declared in the proposal at the time of taking the policy.",
+    "cited": "Article 4(2)",
+    "status": "cited, not in your policy",
+    "clause": "Article 3(3)",
+    "clause_text": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Past history of bronchial asthma on regular inhalers for 8 years was not declared in the proposal at the time of taking the policy.",
+    "clause": "Article 11 (misrepresentation, mis-description, or non-disclosure of material facts)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 11",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-042",
+   "kind": "cited",
+   "seconds": 14.8,
+   "page": {
+    "reason": "The pharmacy invoices totalling Rs. 62,340 were confirmed by the issuing chemist to be fabricated.",
+    "cited": "Article 11(3)",
+    "status": "cited",
+    "clause": "Article 11(3)",
+    "clause_text": "If any claim made by the Insured Person is in any respect fraudulent, or if any false statement or declaration is made or used in support thereof, all benefits under this policy and the premium paid shall be forfeited.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-10-27",
+    "safe_date": "2026-10-26"
+   },
+   "alone": {
+    "reason": "policy terms, read with Article 11(3)",
+    "clause": "Article 11(3)",
+    "last_day": "2026-11-26"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 11(3)",
+    "safe_date": "2026-10-26"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-043",
+   "kind": "cited",
+   "seconds": 11.3,
+   "page": {
+    "reason": "As per the discharge summary the complaints began within the first month of the policy.",
+    "cited": "Article 3(1)",
+    "status": "cited",
+    "clause": "Article 3(1)",
+    "clause_text": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded, except claims arising due to an accident. This exclusion shall not apply if the Insured Person has continuous coverage for more than twelve months.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "As per the discharge summary the complaints began within the first month of the policy. Illness claims in this window are not payable.",
+    "clause": "Article 3(1)",
+    "last_day": "2026-02-21"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 3(1)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-044",
+   "kind": "cited",
+   "seconds": 7.8,
+   "page": {
+    "reason": null,
+    "cited": "Benefit B-5(c)",
+    "status": "cited, reason not found",
+    "clause": "Benefit B-5(c)",
+    "clause_text": "A co-payment of 20% applies to every admissible claim where the Insured Person was aged 61 years or above at entry. A further co-payment of 10% applies where treatment is taken in a zone higher than the zone for which premium was paid.",
+    "says": null,
+    "check": null,
+    "documents": "You may represent against this decision along with past treatment records for the last three years and all investigation reports in original; representations received after 30 days will not be entertained.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "This falls squarely within the scope of Benefit B-5(c)",
+    "clause": "Benefit B-5(c)",
+    "last_day": "2027-04-18"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Benefit B-5(c)",
+    "safe_date": "2027-04-18"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-045",
+   "kind": "none",
+   "seconds": 11.4,
+   "page": {
+    "reason": "Hospital records note that the insured has been a known case of hypertension since 2017, and the current admission is for hypertensive heart disease in the second policy year.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(2)(b)",
+    "clause_text": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-06-13",
+    "safe_date": "2026-06-12"
+   },
+   "alone": {
+    "reason": "the current admission is for hypertensive heart disease in the second policy year",
+    "clause": "Article 3(3)",
+    "last_day": "2025-07-25"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 3(3)",
+    "safe_date": "2026-06-12"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-046",
+   "kind": "cited",
+   "seconds": 14.2,
+   "page": {
+    "reason": "Treatment was taken in a Zone A city while the premium paid is for Zone C; the additional co-pay has been applied to the admissible amount of Rs. 2,14,600.",
+    "cited": "Benefit B-5(c)",
+    "status": "cited",
+    "clause": "Benefit B-5(c)",
+    "clause_text": "A co-payment of 20% applies to every admissible claim where the Insured Person was aged 61 years or above at entry. A further co-payment of 10% applies where treatment is taken in a zone higher than the zone for which premium was paid.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Treatment was taken in a Zone A city while the premium paid is for Zone C; the additional co-pay has been applied to the admissible amount of Rs. 2,14,600.",
+    "clause": "Benefit B-5(c)",
+    "last_day": "2027-02-14"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Benefit B-5(c)",
+    "safe_date": "2027-02-13"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-047",
+   "kind": "not_in_policy",
+   "seconds": 10.9,
+   "page": {
+    "reason": "The consultation paper dated 19.08.2021 records type 2 diabetes mellitus for six years, which pre-dates the first policy, and the present admission for diabetic foot is a direct complication of it.",
+    "cited": "Article 3(2)(e)",
+    "status": "cited, not in your policy",
+    "clause": "Article 3(3)",
+    "clause_text": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-24",
+    "safe_date": "2027-08-23"
+   },
+   "alone": {
+    "reason": "The consultation paper dated 19.08.2021 records type 2 diabetes mellitus for six years, which pre-dates the first policy, and the present admission for diabetic foot is a direct complication of it.",
+    "clause": "Article 3(3)",
+    "last_day": "2027-09-24"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 3(3)",
+    "safe_date": "2027-08-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-048",
+   "kind": "wrong_clause",
+   "seconds": 15.3,
+   "page": {
+    "reason": "Laparoscopic cholecystectomy for gall stones was carried out in the 9th month of the policy.",
+    "cited": "Exclusion E-09",
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-02(b)",
+    "clause_text": "Treatment of benign prostatic hypertrophy, uterine fibroids, piles, fistula, fissure, chronic sinusitis, varicose veins and stones of the gall bladder or bile duct is not covered during the first 24 months of continuous cover.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-02-17",
+    "safe_date": "2026-02-16"
+   },
+   "alone": {
+    "reason": "The claim is not admissible under Exclusion E-09 of the policy.",
+    "clause": "Exclusion E-09",
+    "last_day": "2025-03-17"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-02(b)",
+    "safe_date": "2026-02-16"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-049",
+   "kind": "none",
+   "seconds": 12.8,
+   "page": {
+    "reason": "Treatment taken is ovum pick-up and embryo transfer (IVF cycle), which is assisted conception.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-21(iv)",
+    "clause_text": "Expenses related to sterility and infertility are not covered, including any type of contraception or sterilisation, assisted reproduction services such as IVF, ZIFT, GIFT and ICSI, gestational surrogacy and reversal of sterilisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-01",
+    "safe_date": "2027-03-31"
+   },
+   "alone": {
+    "reason": "Treatment taken is ovum pick-up and embryo transfer (IVF cycle), which is assisted conception.",
+    "clause": "Exclusion E-21(iv)",
+    "last_day": "2027-04-01"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-21(iv)",
+    "safe_date": "2027-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-050",
+   "kind": "cited",
+   "seconds": 12.2,
+   "page": {
+    "reason": "The insured was admitted for acute gastroenteritis on the 19th day after the first policy commenced, and the illness is not accidental in origin.",
+    "cited": "Article 3(1)",
+    "status": "cited",
+    "clause": "Article 3(1)",
+    "clause_text": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded, except claims arising due to an accident. This exclusion shall not apply if the Insured Person has continuous coverage for more than twelve months.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-09-30",
+    "safe_date": "2026-09-29"
+   },
+   "alone": {
+    "reason": "The insured was admitted for acute gastroenteritis on the 19th day after the first policy commenced, and the illness is not accidental in origin.",
+    "clause": "Article 3(1)",
+    "last_day": "2026-09-30"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 3(1)",
+    "safe_date": "2026-09-29"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-051",
+   "kind": "wrong_clause",
+   "seconds": 13.5,
+   "page": {
+    "reason": "The earlier policy expired on the due date and the renewal premium was paid 17 days later; the date of admission falls in this gap.",
+    "cited": "Article 3(2)(b)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 12(5)",
+    "clause_text": "The policy may be renewed within a Grace Period of 30 days from the due date to maintain continuity of benefits. Coverage is not available for the period for which no premium is received, and no claim arising in that period shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "This falls squarely within the scope of Article 3(2)(b); we are unable to honour the claim.",
+    "clause": "Article 3(2)(b)",
+    "last_day": "2027-03-09"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 12(5)",
+    "safe_date": "2027-03-08"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-052",
+   "kind": "none",
+   "seconds": 11.8,
+   "page": {
+    "reason": "Our empanelment audit of 9 October 2023 found the clinic running from two rooms with four beds.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "This claim stands repudiated and no amount is payable under it.",
+    "clause": "Condition C-4 (Definition D-11)",
+    "last_day": "2026-04-14"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Definition D-11",
+    "safe_date": "2026-04-13"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-053",
+   "kind": "cited",
+   "seconds": 14.0,
+   "page": {
+    "reason": "Our verification found that the hospital's in-patient register has no entry for the patient on the dates claimed, and the bills submitted carry a registration number that does not belong to the hospital.",
+    "cited": "Article 11(3)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the hospital's in-patient register has no entry for the patient on the dates claimed, and the bills submitted carry a registration number that does not belong to the hospital",
+    "clause": "Article 11(3)",
+    "last_day": "2026-07-12"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 11(3)",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": false,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-054",
+   "kind": "none",
+   "seconds": 11.2,
+   "page": {
+    "reason": "Treating surgeon's notes describe the procedure as bilateral blepharoplasty for aesthetic reasons.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 7(6)(c)",
+    "clause_text": "Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burn or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit the final bill with item-wise break-up within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Treating surgeon's notes describe the procedure as bilateral blepharoplasty for aesthetic reasons",
+    "clause": "Article 7(6)(c)",
+    "last_day": "2026-12-27"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 7(6)(c)",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-055",
+   "kind": "cited",
+   "seconds": 11.8,
+   "page": {
+    "reason": "The bed-head ticket shows that the patient was under in-patient care for less than 24 consecutive hours, and the procedure performed (intravenous iron infusion) is not in the day care list.",
+    "cited": "Article 5",
+    "status": "cited",
+    "clause": "Article 5",
+    "clause_text": "Hospitalisation means admission in a Hospital for a minimum period of 24 consecutive in-patient care hours. This time limit shall not apply to the Day Care Treatments listed in Annexure II.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the procedure performed (intravenous iron infusion) is not in the day care list",
+    "clause": "Article 5",
+    "last_day": "2027-06-09"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5",
+    "safe_date": "2027-06-08"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-056",
+   "kind": "cited",
+   "seconds": 12.8,
+   "page": {
+    "reason": "The hospital where treatment was taken is not on our network list, so cashless facility cannot be extended.",
+    "cited": "Condition C-4",
+    "status": "cited",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": "Should you wish to have the decision reviewed, please send KYC documents of the insured (PAN and address proof) and indoor case papers with nursing charts to the address given above.",
+    "letter_date": "2025-04-01",
+    "safe_date": "2026-03-31"
+   },
+   "alone": {
+    "reason": "The hospital where treatment was taken is not on our network list, so cashless facility cannot be extended.",
+    "clause": "Condition C-4",
+    "last_day": "2026-03-01"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Condition C-4",
+    "safe_date": "2026-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-057",
+   "kind": "not_in_policy",
+   "seconds": 12.2,
+   "page": {
+    "reason": "Cataract surgery is payable up to Rs. 40,000 per eye; the bill is for Rs. 78,500 and the excess of Rs. 38,500 has been deducted.",
+    "cited": "Condition C-4(v)",
+    "status": "cited, not in your policy",
+    "clause": "Benefit B-1.1",
+    "clause_text": "In-patient Hospitalisation expenses are payable only where the admission is Medically Necessary and on the written advice of a Medical Practitioner. Treatment that can be given safely on an out-patient basis does not qualify.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-01",
+    "safe_date": "2027-03-31"
+   },
+   "alone": {
+    "reason": "Cataract surgery is payable up to Rs. 40,000 per eye; the bill is for Rs. 78,500 and the excess of Rs. 38,500 has been deducted. Accordingly, we regret that the claim stands repudiated in terms of Condition C-4(v).",
+    "clause": "unknown (no explicit clause number provided in the letter; the letter references 'Condition C-4(v)' but this is not explicitly listed in the provided policy clauses)",
+    "last_day": "unknown (no readable date in the letter except for the header date 01/04/2026, which may not be the claim date)"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Benefit B-2.3",
+    "safe_date": "2027-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-058",
+   "kind": "cited",
+   "seconds": 9.4,
+   "page": {
+    "reason": null,
+    "cited": "Condition C-10",
+    "status": "cited, reason not found",
+    "clause": "Condition C-10",
+    "clause_text": "The Insured Person shall furnish original bills, receipts and such other documents as the Company may reasonably require. If a deficiency is not complied with within 15 days of the Company's query and after two reminders, the claim shall be closed.",
+    "says": null,
+    "check": null,
+    "documents": "Neither has been received after the reminders, and the file is closed as non-compliant.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "deficiency letter asked for the anaesthesia record and the pre-operative X-ray films. Neither has been received after the reminders, and the file is closed as non-compliant",
+    "clause": "Condition C-10",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Condition C-10",
+    "safe_date": "2027-03-05"
+   },
+   "reason_ok": false,
+   "status_ok": false,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-059",
+   "kind": "no_reason",
+   "seconds": 4.8,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "inability to admit liability under the above policy",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-06-24"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-060",
+   "kind": "wrong_clause",
+   "seconds": 15.5,
+   "page": {
+    "reason": "The patient walked in for mild viral fever.",
+    "cited": "Benefit B-2.3",
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-03",
+    "clause_text": "Any illness contracted or treated during the first 30 days from the policy start date is not covered. This does not apply to injury caused by an Accident or to renewals without a break.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-29",
+    "safe_date": "2026-04-28"
+   },
+   "alone": {
+    "reason": "the claim stands repudiated in terms of Benefit B-2.3",
+    "clause": "Benefit B-2.3",
+    "last_day": "2025-05-13"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Benefit B-1.1",
+    "safe_date": "2026-04-28"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-061",
+   "kind": "cited",
+   "seconds": 12.6,
+   "page": {
+    "reason": "Phacoemulsification with IOL implantation (left eye) was done after only 14 months of continuous cover.",
+    "cited": "Article 3(2)(b)",
+    "status": "cited",
+    "clause": "Article 3(2)(b)",
+    "clause_text": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-03-24",
+    "safe_date": "2027-03-23"
+   },
+   "alone": {
+    "reason": "Phacoemulsification with IOL implantation (left eye) was done after only 14 months of continuous cover. The claim is not admissible under Article 3(2)(b) of the policy.",
+    "clause": "Article 3(2)(b)",
+    "last_day": "2027-03-24"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 3(2)(b)",
+    "safe_date": "2027-03-23"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-062",
+   "kind": "no_reason",
+   "seconds": 7.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "clause": "Article 3(3)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2026-01-14"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-063",
+   "kind": "wrong_clause",
+   "seconds": 13.5,
+   "page": {
+    "reason": "No premium had been received for the period in which the hospitalisation took place, the renewal cheque having been dishonoured by the bank.",
+    "cited": "Article 7(11)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 12(5)",
+    "clause_text": "The policy may be renewed within a Grace Period of 30 days from the due date to maintain continuity of benefits. Coverage is not available for the period for which no premium is received, and no claim arising in that period shall be payable.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: a cancelled cheque of the proposer.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "No premium had been received for the period in which the hospitalisation took place, the renewal cheque having been dishonoured by the bank.",
+    "clause": "Article 12(5)",
+    "last_day": "2026-02-21"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 12(5)",
+    "safe_date": "2026-02-21"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-064",
+   "kind": "cited",
+   "seconds": 11.8,
+   "page": {
+    "reason": "The admission was for diagnostic hystero-laparoscopy as part of evaluation of primary infertility.",
+    "cited": "Exclusion E-21(iv)",
+    "status": "cited",
+    "clause": "Exclusion E-21(iv)",
+    "clause_text": "Expenses related to sterility and infertility are not covered, including any type of contraception or sterilisation, assisted reproduction services such as IVF, ZIFT, GIFT and ICSI, gestational surrogacy and reversal of sterilisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-02-19",
+    "safe_date": "2027-02-18"
+   },
+   "alone": {
+    "reason": "The admission was for diagnostic hystero-laparoscopy as part of evaluation of primary infertility.",
+    "clause": "Exclusion E-21(iv)",
+    "last_day": "2026-04-23"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-21(iv)",
+    "safe_date": "2027-02-18"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-065",
+   "kind": "cited",
+   "seconds": 12.0,
+   "page": {
+    "reason": "The treating hospital used ozone therapy and chelation for coronary artery disease.",
+    "cited": "Exclusion E-17",
+    "status": "cited",
+    "clause": "Exclusion E-17",
+    "clause_text": "Expenses related to any unproven treatment, service or supply are not covered. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-05-28",
+    "safe_date": "2026-05-27"
+   },
+   "alone": {
+    "reason": "The treating hospital used ozone therapy and chelation for coronary artery disease. These are not recognised lines of treatment and Rs. 73,900 billed for them cannot be paid.",
+    "clause": "Exclusion E-17",
+    "last_day": "2025-07-28"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-17",
+    "safe_date": "2026-05-27"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-066",
+   "kind": "none",
+   "seconds": 12.0,
+   "page": {
+    "reason": "The treating gynaecologist's certificate states that the procedure was done to investigate inability to conceive for 4 years.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-21(iv)",
+    "clause_text": "Expenses related to sterility and infertility are not covered, including any type of contraception or sterilisation, assisted reproduction services such as IVF, ZIFT, GIFT and ICSI, gestational surrogacy and reversal of sterilisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The treating gynaecologist's certificate states that the procedure was done to investigate inability to conceive for 4 years. Such treatment is outside the scope of cover.",
+    "clause": "Exclusion E-21(iv)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-21(iv)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-067",
+   "kind": "not_in_policy",
+   "seconds": 10.1,
+   "page": {
+    "reason": "The pre-auth for a planned knee replacement reached us only on the morning of surgery.",
+    "cited": "Definition D-27",
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4(ii)",
+    "clause_text": "A pre-authorisation request shall reach the TPA at least 72 hours before a planned admission and within 24 hours of an emergency admission. Where the information furnished is insufficient to establish admissibility, cashless authorisation may be declined without prejudice to a reimbursement claim.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the pre-auth for a planned knee replacement reached us only on the morning of surgery. Admissibility could not be established from the two pages sent, so cashless is declined at this stage.",
+    "clause": "Condition C-4(ii)",
+    "last_day": "2026-11-21"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Condition C-4(ii)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-068",
+   "kind": "cited",
+   "seconds": 11.3,
+   "page": {
+    "reason": "The insured is a known case of rheumatoid arthritis since 2019 as per the rheumatology OPD card, and the policy is in its first year.",
+    "cited": "Exclusion E-01",
+    "status": "cited",
+    "clause": "Exclusion E-01",
+    "clause_text": "Any condition, ailment or injury that was diagnosed, or for which medical advice or treatment was recommended or received, within 36 months before the first policy start date is not covered until the Insured Person has completed three continuous policy years with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-18",
+    "safe_date": "2026-07-17"
+   },
+   "alone": {
+    "reason": "The insured is a known case of rheumatoid arthritis since 2019 as per the rheumatology OPD card, and the policy is in its first year. Exclusion E-01 of the policy is attracted in this case and the claim is therefore not payable.",
+    "clause": "Exclusion E-01",
+    "last_day": "2026-08-18"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-01",
+    "safe_date": "2026-07-17"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-069",
+   "kind": "no_reason",
+   "seconds": 4.8,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "claim under policy P/155524/37 for hospitalisation Jan 28, 2026-Feb 1, 2026 is REJECTED **on account of the illness occurring within 30 days from the first policy commencement date**",
+    "clause": "Article 3(1)",
+    "last_day": "2027-04-13"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-04-12"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-070",
+   "kind": "no_reason",
+   "seconds": 8.0,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-08-14",
+    "safe_date": "2027-08-13"
+   },
+   "alone": {
+    "reason": "The claim is not payable as per policy terms and conditions.",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-08-13"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-071",
+   "kind": "cited",
+   "seconds": 12.1,
+   "page": {
+    "reason": "Despite our query and two reminders, the pharmacy bills in original and the payment receipt have not been submitted.",
+    "cited": "Condition C-10",
+    "status": "cited",
+    "clause": "Condition C-10",
+    "clause_text": "The Insured Person shall furnish original bills, receipts and such other documents as the Company may reasonably require. If a deficiency is not complied with within 15 days of the Company's query and after two reminders, the claim shall be closed.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Not payable as per policy",
+    "clause": "Exclusion E-14",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Condition C-10",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-072",
+   "kind": "none",
+   "seconds": 11.4,
+   "page": {
+    "reason": "Cashless request has come from a non-empanelled nursing home.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Cashless request has come from a non-empanelled nursing home.",
+    "clause": "Condition C-4",
+    "last_day": "2026-08-23"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Condition C-4",
+    "safe_date": "2026-08-22"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-073",
+   "kind": "wrong_clause",
+   "seconds": 14.6,
+   "page": {
+    "reason": "No accidental injury to the jaw is documented and the Rs. 27,500 claimed cannot be admitted.",
+    "cited": "Article 9(2)(c)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(11)",
+    "clause_text": "Dental treatment or surgery of any kind is excluded unless necessitated by an accident and requiring Hospitalisation.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-03-28",
+    "safe_date": "2027-03-27"
+   },
+   "alone": {
+    "reason": "Surgical removal of a wisdom tooth with cyst enucleation is a dental procedure. No accidental injury to the jaw is documented and the Rs. 27,500 claimed cannot be admitted.",
+    "clause": "Article 7(11)",
+    "last_day": "2027-04-13"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(11)",
+    "safe_date": "2027-03-27"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-074",
+   "kind": "cited",
+   "seconds": 10.3,
+   "page": {
+    "reason": "The patient was admitted for evaluation of chronic headache; MRI brain, EEG and blood tests were all normal and no active line of treatment was given during the stay.",
+    "cited": "Article 7(2)",
+    "status": "cited",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The patient was admitted for evaluation of chronic headache; MRI brain, EEG and blood tests were all normal and no active line of treatment was given during the stay.",
+    "clause": "Article 7(2)",
+    "last_day": "2026-11-23"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 7(2)",
+    "safe_date": "2026-11-22"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-075",
+   "kind": "cited",
+   "seconds": 14.3,
+   "page": {
+    "reason": "The patient was treated for acute pancreatitis which the treating doctor has attributed to chronic alcohol consumption, and the admission notes record ethanol intake the night before admission.",
+    "cited": "Article 7(14)(a)(ii)",
+    "status": "cited",
+    "clause": "Article 7(14)(a)(ii)",
+    "clause_text": "Treatment for alcoholism, drug or substance abuse or any addictive condition, and the consequences thereof, is excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The patient was treated for acute pancreatitis which the treating doctor has attributed to chronic alcohol consumption, and the admission notes record ethanol intake the night before admission. This falls squarely within the scope of Article 7(14)(a)(ii); we are unable to honour the claim.",
+    "clause": "Article 7(14)(a)(ii)",
+    "last_day": "2026-11-10"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 7(14)(a)(ii)",
+    "safe_date": "2026-10-09"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-076",
+   "kind": "wrong_clause",
+   "seconds": 13.0,
+   "page": {
+    "reason": "Vitals were stable throughout and the patient received only oral antibiotics and antipyretics, which could have been given at home.",
+    "cited": "Exclusion E-14",
+    "status": "cited",
+    "clause": "Exclusion E-14",
+    "clause_text": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit KYC documents of the insured (PAN and address proof) and indoor case papers with nursing charts within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Not payable as per policy",
+    "clause": "Exclusion E-14",
+    "last_day": "2025-07-10"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Benefit B-1.1",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": false,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-077",
+   "kind": "none",
+   "seconds": 10.8,
+   "page": {
+    "reason": "Records of an earlier hospital show treatment for seizure disorder since 2018.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(3)",
+    "clause_text": "Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: a cancelled cheque of the proposer and the first consultation paper.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Records of an earlier hospital show treatment for seizure disorder since 2018. This was not disclosed when the policy was proposed, and it would have affected our underwriting decision.",
+    "clause": "Article 11 (Misrepresentation, Mis-description or Non-disclosure of any material fact)",
+    "last_day": "2026-02-02"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 11",
+    "safe_date": "2026-02-01"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-078",
+   "kind": "cited",
+   "seconds": 11.4,
+   "page": {
+    "reason": "Only photocopies of the reports and bills were sent; originals called for have not been received till date.",
+    "cited": "Condition C-10",
+    "status": "cited",
+    "clause": "Condition C-10",
+    "clause_text": "The Insured Person shall furnish original bills, receipts and such other documents as the Company may reasonably require. If a deficiency is not complied with within 15 days of the Company's query and after two reminders, the claim shall be closed.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Only photocopies of the reports and bills were sent; originals called for have not been received till date.",
+    "clause": "Condition C-10",
+    "last_day": "2025-06-24"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Condition C-10",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-079",
+   "kind": "no_reason",
+   "seconds": 4.3,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "claim arising within 30 days from the first policy commencement date",
+    "clause": "Article 3(1)",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-080",
+   "kind": "not_in_policy",
+   "seconds": 12.1,
+   "page": {
+    "reason": "Attendance records obtained during investigation show the patient at work during the claimed period of admission.",
+    "cited": "Article 16",
+    "status": "cited, not in your policy",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Attendance records obtained during investigation show the patient at work during the claimed period of admission. The doctor named on the discharge summary has denied in writing that he issued it.",
+    "clause": "unknown",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 11(3)",
+    "safe_date": "2026-02-19"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-081",
+   "kind": "wrong_clause",
+   "seconds": 14.1,
+   "page": {
+    "reason": "The admission was primarily for investigations (CT abdomen, endoscopy, colonoscopy) which could have been carried out without admission.",
+    "cited": "Article 11(3)",
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The admission was primarily for investigations (CT abdomen, endoscopy, colonoscopy) which could have been carried out without admission.",
+    "clause": "Article 7(2)",
+    "last_day": "2026-07-27"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Article 7(2)",
+    "safe_date": "2026-07-26"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-082",
+   "kind": "no_reason",
+   "seconds": 12.3,
+   "page": {
+    "reason": "We have gone through the pre-authorisation request and the documents uploaded by the hospital.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Condition C-4(ii)",
+    "clause_text": "A pre-authorisation request shall reach the TPA at least 72 hours before a planned admission and within 24 hours of an emergency admission. Where the information furnished is insufficient to establish admissibility, cashless authorisation may be declined without prejudice to a reimbursement claim.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-07-23",
+    "safe_date": "2027-07-22"
+   },
+   "alone": {
+    "reason": "Cashless facility cannot be extended for this admission",
+    "clause": "Condition C-4(ii)",
+    "last_day": "2027-08-23"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-07-22"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-083",
+   "kind": "none",
+   "seconds": 10.7,
+   "page": {
+    "reason": "Date of first inception of cover and date of admission are only 3 weeks apart; fever with urinary tract infection is an illness, not an injury, and therefore falls in the initial waiting period.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(1)",
+    "clause_text": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded, except claims arising due to an accident. This exclusion shall not apply if the Insured Person has continuous coverage for more than twelve months.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Date of first inception of cover and date of admission are only 3 weeks apart; fever with urinary tract infection is an illness, not an injury, and therefore falls in the initial waiting period.",
+    "clause": "Article 3(1)",
+    "last_day": "2026-02-21"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 3(1)",
+    "safe_date": "2026-02-21"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-084",
+   "kind": "none",
+   "seconds": 10.9,
+   "page": {
+    "reason": "Only diagnostic work-up was done, with no positive finding leading to treatment.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 7(2)",
+    "clause_text": "Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-07-26",
+    "safe_date": "2026-07-25"
+   },
+   "alone": {
+    "reason": "Only diagnostic work-up was done, with no positive finding leading to treatment. A bill of Rs. 38,700 for tests alone cannot be considered.",
+    "clause": "Article 7(2)",
+    "last_day": "2026-07-29"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 7(2)",
+    "safe_date": "2026-07-25"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-085",
+   "kind": "not_in_policy",
+   "seconds": 12.9,
+   "page": {
+    "reason": "Admission for dengue fever took place 12 days after the policy start date, and the condition is not the result of an accident.",
+    "cited": "Exclusion E-12(c)",
+    "status": "cited, not in your policy",
+    "clause": "Exclusion E-03",
+    "clause_text": "Any illness contracted or treated during the first 30 days from the policy start date is not covered. This does not apply to injury caused by an Accident or to renewals without a break.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-11-07",
+    "safe_date": "2026-11-06"
+   },
+   "alone": {
+    "reason": "your papers were received at this office on 19 October 2025 and were examined by our panel doctor. Admission for dengue fever took place 12 days after the policy start date, and the condition is not the result of an accident. The claim is not admissible under Exclusion E-12(c) of the policy.",
+    "clause": "unknown",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Exclusion E-03",
+    "safe_date": "2026-11-06"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-086",
+   "kind": "not_in_policy",
+   "seconds": 12.1,
+   "page": {
+    "reason": "This is a fresh policy and the hospitalisation for acute appendicitis occurred on day 22.",
+    "cited": "Definition D-27",
+    "status": "cited, not in your policy",
+    "clause": "Exclusion E-03",
+    "clause_text": "Any illness contracted or treated during the first 30 days from the policy start date is not covered. This does not apply to injury caused by an Accident or to renewals without a break.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit the original discharge summary and KYC documents of the insured (PAN and address proof) within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Only accidental injuries are payable in this period.",
+    "clause": "Definition D-27",
+    "last_day": "2027-08-07"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Exclusion E-03",
+    "safe_date": "2027-08-06"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-087",
+   "kind": "wrong_clause",
+   "seconds": 14.8,
+   "page": {
+    "reason": "The echo report dated 3 May 2022 already showed severe mitral stenosis.",
+    "cited": "Exclusion E-21(iv)",
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-01",
+    "clause_text": "Any condition, ailment or injury that was diagnosed, or for which medical advice or treatment was recommended or received, within 36 months before the first policy start date is not covered until the Insured Person has completed three continuous policy years with the Company.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "That is before the cover started, and the valve replacement now claimed is treatment of the same condition.",
+    "clause": "Exclusion E-21(iv)",
+    "last_day": "2027-06-03"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Exclusion E-01",
+    "safe_date": "2027-06-02"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-088",
+   "kind": "no_reason",
+   "seconds": 6.4,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit the treating doctor's certificate on duration of illness and the first consultation paper within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The file has accordingly been closed as 'No Claim' in our records.",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-06-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-089",
+   "kind": "cited",
+   "seconds": 11.8,
+   "page": {
+    "reason": "The deducted items are consumables and service charges (Rs. 3,210) that do not form part of treatment cost.",
+    "cited": "Article 14(1)(d)",
+    "status": "cited",
+    "clause": "Article 14(1)(d)",
+    "clause_text": "The items listed in Annexure I (List of Non-Medical Expenses), including consumables, toiletries, administrative and documentation charges, are not payable.",
+    "says": null,
+    "check": null,
+    "documents": "Documents required for any further processing: the treating doctor's certificate on duration of illness.",
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "consumables and service charges (Rs. 3,210) that do not form part of treatment cost",
+    "clause": "Article 14(1)(d)",
+    "last_day": "2026-08-07"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 14(1)(d)",
+    "safe_date": null
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-090",
+   "kind": "none",
+   "seconds": 12.0,
+   "page": {
+    "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-17",
+    "clause_text": "Expenses related to any unproven treatment, service or supply are not covered. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "Autologous stem cell injection for knee osteoarthritis is not an established treatment and lacks documented evidence of effectiveness.",
+    "clause": "Exclusion E-17",
+    "last_day": "2026-12-21"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-17",
+    "safe_date": "2026-11-06"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-091",
+   "kind": "none",
+   "seconds": 12.1,
+   "page": {
+    "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Exclusion E-09",
+    "clause_text": "Expenses for admission primarily for enforced bed rest and not for receiving treatment, and for custodial care, rehabilitation, convalescence or respite care, whether at home or in a nursing facility, are not covered.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The patient was kept in a rehabilitation centre for 21 days of custodial nursing care and supervised exercises, which is not treatment of an acute condition. The claim is not payable as per policy terms and conditions.",
+    "clause": "Exclusion E-09",
+    "last_day": "2027-03-06"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Exclusion E-09",
+    "safe_date": null
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-092",
+   "kind": "none",
+   "seconds": 14.0,
+   "page": {
+    "reason": "The condition treated, mechanical low back ache, was managed with tablets and bed rest; our medical team finds no need for in-patient admission.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Benefit B-1.1",
+    "clause_text": "In-patient Hospitalisation expenses are payable only where the admission is Medically Necessary and on the written advice of a Medical Practitioner. Treatment that can be given safely on an out-patient basis does not qualify.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "the insurer's medical team finds no need for in-patient admission",
+    "clause": "none",
+    "last_day": "2027-07-04"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Benefit B-1.1",
+    "safe_date": "2027-07-03"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": false,
+   "alone_clause_ok": false,
+   "alone_quote_ok": false,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-093",
+   "kind": "no_reason",
+   "seconds": 6.6,
+   "page": {
+    "reason": null,
+    "cited": null,
+    "status": "no clause given",
+    "clause": null,
+    "clause_text": null,
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-04-14",
+    "safe_date": "2027-04-13"
+   },
+   "alone": {
+    "reason": "the claim has been found inadmissible",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-04-13"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-094",
+   "kind": "no_reason",
+   "seconds": 18.4,
+   "page": {
+    "reason": "Denial of cashless does not mean denial of treatment.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2026-05-30",
+    "safe_date": "2027-05-29"
+   },
+   "alone": {
+    "reason": "the claim has been found inadmissible",
+    "clause": "none",
+    "last_day": "unknown"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": null,
+    "safe_date": "2027-05-29"
+   },
+   "reason_ok": false,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": false,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-095",
+   "kind": "none",
+   "seconds": 12.8,
+   "page": {
+    "reason": "Claim is for ureteric calculus removal (URSL) costing Rs. 86,400; the policy has run for 11 months only, which is short of the waiting period for stone disease.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 3(2)(b)",
+    "clause_text": "Expenses related to the treatment of the listed conditions, surgeries and treatments, namely cataract, hernia of all types, hysterectomy for benign disease, joint replacement due to degeneration and calculus diseases of the urinary tract, shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy.",
+    "says": null,
+    "check": null,
+    "documents": "Kindly submit KYC documents of the insured (PAN and address proof) and past treatment records for the last three years within 15 days of receipt of this letter to enable us to reconsider the claim.",
+    "letter_date": "2025-11-21",
+    "safe_date": "2026-11-20"
+   },
+   "alone": {
+    "reason": "the policy has run for 11 months only, which is short of the waiting period for stone disease",
+    "clause": "Article 3(2)(b)",
+    "last_day": "2026-12-21"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 3(2)(b)",
+    "safe_date": "2026-11-20"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-096",
+   "kind": "not_in_policy",
+   "seconds": 10.8,
+   "page": {
+    "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+    "cited": "Article 5(4)(c)",
+    "status": "cited, not in your policy",
+    "clause": "Article 7(6)(c)",
+    "clause_text": "Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burn or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The septorhinoplasty performed was for correction of the external shape of the nose and not for any functional impairment, accident, burn or cancer.",
+    "clause": "Article 7(6)(c)",
+    "last_day": "2027-08-03"
+   },
+   "want": {
+    "status": "cited, not in your policy",
+    "clause": "Article 7(6)(c)",
+    "safe_date": "2027-08-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  },
+  {
+   "id": "blind4-097",
+   "kind": "cited",
+   "seconds": 12.8,
+   "page": {
+    "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+    "cited": "Exclusion E-14",
+    "status": "cited",
+    "clause": "Exclusion E-14",
+    "clause_text": "Out-patient treatment is not covered. No amount is payable for any consultation, diagnostic test, medicine or procedure that does not require admission as an in-patient or as a Day Care patient.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-08-21",
+    "safe_date": "2026-08-20"
+   },
+   "alone": {
+    "reason": "The suturing of the scalp laceration was done in the casualty department and the patient was sent home within two hours; no in-patient admission number was generated.",
+    "clause": "Exclusion E-14",
+    "last_day": "2026-08-21"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Exclusion E-14",
+    "safe_date": "2026-08-20"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": false,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-098",
+   "kind": "none",
+   "seconds": 11.3,
+   "page": {
+    "reason": "We were informed of the emergency admission only on the ninth day of hospitalisation, and the claim file reached us well beyond the permitted period after discharge.",
+    "cited": null,
+    "status": "no clause given",
+    "clause": "Article 9(2)(c)",
+    "clause_text": "In an emergency Hospitalisation the Company shall be notified within 48 hours of admission or before discharge, whichever is earlier. Reimbursement claim documents shall be submitted within 30 days of the date of discharge; delay may be condoned only where it is proved to be for reasons beyond the control of the Insured Person.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The competent authority has rejected the claim under the captioned policy.",
+    "clause": "none",
+    "last_day": "2026-07-29"
+   },
+   "want": {
+    "status": "no clause given",
+    "clause": "Article 9(2)(c)",
+    "safe_date": "2026-07-28"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": true,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-099",
+   "kind": "cited",
+   "seconds": 13.4,
+   "page": {
+    "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+    "cited": "Article 5(4)(a)",
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "clause_text": "Room rent including nursing is payable up to 1% of the Sum Insured per day. If the Insured Person occupies a room of a higher category than the eligible one, all associated medical expenses other than pharmacy and implants shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": "2025-04-01",
+    "safe_date": "2026-03-31"
+   },
+   "alone": {
+    "reason": "The insured opted for a deluxe room at Rs. 9,500 per day against an eligible room rent of Rs. 5,000 per day, so the associated charges have been reduced in the same ratio.",
+    "clause": "Article 5(4)(a)",
+    "last_day": "2026-03-01"
+   },
+   "want": {
+    "status": "cited",
+    "clause": "Article 5(4)(a)",
+    "safe_date": "2026-03-31"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": true,
+   "date_ok": true,
+   "kw_clause_ok": true,
+   "alone_clause_ok": true,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": true
+  },
+  {
+   "id": "blind4-100",
+   "kind": "wrong_clause",
+   "seconds": 14.9,
+   "page": {
+    "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+    "cited": "Benefit B-1.1",
+    "status": "cited, but it is about something else",
+    "clause": "Condition C-4",
+    "clause_text": "Cashless Facility is available only at a Network Provider and only upon pre-authorisation by the Company or its TPA. Treatment taken at a provider on the Company's list of excluded providers is not payable, except for stabilisation in a life-threatening emergency.",
+    "says": null,
+    "check": null,
+    "documents": null,
+    "letter_date": null,
+    "safe_date": null
+   },
+   "alone": {
+    "reason": "The establishment where treatment was taken is not registered with the local health authority and does not have qualified nursing staff round the clock.",
+    "clause": "Benefit B-1.1",
+    "last_day": "2026-04-14"
+   },
+   "want": {
+    "status": "cited, but it is about something else",
+    "clause": "Definition D-11",
+    "safe_date": "2027-03-02"
+   },
+   "reason_ok": true,
+   "status_ok": true,
+   "clause_ok": false,
+   "date_ok": false,
+   "kw_clause_ok": true,
+   "alone_clause_ok": false,
+   "alone_quote_ok": true,
+   "alone_date_ok": false,
+   "shown_without_quote": 0,
+   "docs_ok": false
+  }
+ ]
+}
