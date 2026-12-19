@@ -12,8 +12,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
-from second_reading import llm, read  # noqa: E402
+sys.path.insert(0, str(ROOT / "demo"))
+from blind2_code import llm, read  # noqa: E402  the code as it ran in the second blind test
 
 def key(system: str, user: str, schema: dict, max_tokens: int) -> str:
     """The same function runs in the browser (demo/replay.py)."""

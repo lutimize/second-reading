@@ -8,7 +8,7 @@ import hashlib
 import json
 import re
 
-from second_reading import read, rules
+from blind2_code import read, rules  # the code as it ran in the second blind test; second_reading/ has been changed since
 
 class NotRecorded(Exception):
     """The code asked the model a question that was never recorded, so the page has no answer to show."""
@@ -56,7 +56,7 @@ def live(letter: str, policy: dict, names, url: str) -> dict:
     llm.ask is used as it is; only the network call under it goes through the browser, because Pyodide has no sockets."""
     import io
     from js import XMLHttpRequest
-    from second_reading import llm
+    from blind2_code import llm
     def urlopen(request, timeout=None):
         xhr = XMLHttpRequest.new()
         xhr.open("POST", request.full_url, False)  # a synchronous request is allowed in a worker
