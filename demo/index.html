@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Reading: a second look at a refused health claim (demo)</title>
+<meta name="description" content="A demo of Second Reading. It reads a refused health insurance letter, quotes the reason word for word, checks the clause against the policy and counts the last safe day to complain. All letters are invented.">
+<link rel="preload" href="fonts/hind-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3b47'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h9' stroke='%23f4f1ea' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#result">Skip to the reading</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <p class="mark">Second Reading</p>
+    <nav aria-label="Project">
+      <a href="https://github.com/lutimize/second-reading">Code and results</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap">
+    <div>
+    <h1>A refused health claim comes with a letter. This page reads it a second time.</h1>
+    <p class="lede">It shows what the letter says, what it leaves out, and the last safe day to complain. Every sentence it shows is copied from the letter, and you can see which line it came from.</p>
+    </div>
+    <div class="honest" role="note" aria-label="What this demo is">
+      <p><strong>This is a demo of a proof of concept.</strong> Every letter, policy, insurer and name on this page is invented. It is not legal advice, no insurance specialist has reviewed it, and it has never been used on a real letter.</p>
+      <p>The tool uses a small language model. This page does not run that model: its answers to these test letters were recorded on <span data-recorded>19 December 2026</span> and are played back. The tool's own code runs again in your browser and must ask the model exactly the recorded questions, or it stops.</p>
+    </div>
+  </section>
+
+  <div class="wrap modes" role="tablist" aria-label="Choose a letter">
+    <button role="tab" id="tab-test" aria-selected="true" aria-controls="panel-test">Test letters</button>
+    <button role="tab" id="tab-own" aria-selected="false" aria-controls="panel-own" tabindex="-1">Your own letter</button>
+  </div>
+
+  <section id="panel-test" role="tabpanel" aria-labelledby="tab-test" class="wrap">
+    <div class="picker">
+      <p class="picker-label" id="pick-label">Letters from the second blind test (100 letters the tool had never seen):</p>
+      <div class="chips" role="group" aria-labelledby="pick-label" data-chips></div>
+      <label class="all">
+        <span>All 100 letters</span>
+        <select data-all></select>
+      </label>
+    </div>
+
+    <div class="stage">
+      <article class="reading" id="result" aria-live="polite" tabindex="-1" data-reading></article>
+      <aside class="letter-col">
+        <div class="letter-head">
+          <h2>The letter, as the code cut it</h2>
+          <label class="switch"><input type="checkbox" data-masked> Show what the model saw</label>
+        </div>
+        <ol class="letter" data-letter aria-label="Lines of the letter"></ol>
+      </aside>
+    </div>
+
+    <section class="proof" aria-labelledby="proof-h">
+      <h2 id="proof-h">How this page was made</h2>
+      <p class="check" data-check><span class="dot" aria-hidden="true"></span><span data-check-text>Loading Python in your browser to run the tool's code again (about 10 MB, once).</span></p>
+      <div data-key></div>
+      <details class="calls">
+        <summary>Every question the model was asked for this letter, and its answer</summary>
+        <div data-calls></div>
+      </details>
+    </section>
+  </section>
+
+  <section id="panel-own" role="tabpanel" aria-labelledby="tab-own" class="wrap" hidden>
+    <div class="own">
+      <div class="own-input">
+        <label for="own-text" class="field-label">The letter</label>
+        <textarea id="own-text" rows="14" spellcheck="false" placeholder="Paste the text of the letter here"></textarea>
+        <div class="own-row">
+          <label class="file">
+            <input type="file" accept="image/*" data-photo>
+            <span>Read a photo of the letter</span>
+          </label>
+          <button type="button" class="ghost" data-example>Use an invented example</button>
+        </div>
+        <p class="hint" data-photo-status>Text from a photo is read in this browser by Tesseract OCR. This has not been tested on real photos: check every word before you go on.</p>
+        <label for="own-names" class="field-label">Names on the letter <span class="opt">(optional)</span></label>
+        <input id="own-names" type="text" autocomplete="off" placeholder="For example: Savitri Hembram">
+        <p class="hint">Names, policy and claim numbers are hidden before any model reads the letter. Patterns miss names in unusual places, so type them here.</p>
+        <label for="own-policy" class="field-label">Your policy</label>
+        <select id="own-policy" data-policy></select>
+        <p class="hint">Only the two invented test policies are here. A real policy would have to be typed in clause by clause.</p>
+        <button type="button" class="primary" data-run>Read the letter</button>
+      </div>
+      <div class="own-out" data-own aria-live="polite">
+        <p class="empty">Nothing you paste or photograph leaves this browser tab. The page loads its code from GitHub and jsDelivr, and sends nothing back.</p>
+      </div>
+    </div>
+
+    <details class="local" data-local>
+      <summary>Advanced: run the whole tool with a model on your own computer</summary>
+      <div class="local-body">
+        <p>Finding the reason and matching it to a clause needs the language model. In a browser, the 3-billion-parameter model would be a 2 GB download and take minutes for each letter, so this page does not try. If you run it yourself, this page sends the questions to it and nothing else:</p>
+        <pre><code>llama-server -m Ministral-3-3B-Instruct-2512-Q4_K_M.gguf --port 8096 -c 8192 -np 1 --jinja</code></pre>
+        <label for="local-url" class="field-label">Address of the model server</label>
+        <input id="local-url" type="url" value="http://127.0.0.1:8096" spellcheck="false">
+        <button type="button" class="primary" data-live>Read the letter with this model</button>
+        <p class="hint">Your browser may ask whether this page may talk to devices on your network. Each letter takes about 10 to 20 seconds on a desktop processor.</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="numbers wrap" aria-labelledby="num-h">
+    <h2 id="num-h">How well it did on letters it had never seen</h2>
+    <p>Two blind tests of 100 invented letters each. The targets were written down before the second one, which was run once. The figures below are read from the result files in the repository as this page loads.</p>
+    <div class="table-wrap"><table data-numbers>
+      <thead><tr><th scope="col"></th><th scope="col">Target</th><th scope="col">First test</th><th scope="col">Second test</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p data-compare></p>
+    <p data-rerun></p>
+    <h3>Where it still fails</h3>
+    <ul class="fails">
+      <li>Letters laid out as a table: the reason sentence was right in 2 of 9.</li>
+      <li>Letters that give no reason: a general sentence was shown as the reason in 5 of 15.</li>
+      <li>In 6 of 35 letters that cite the right clause, the tool could not match the reason and said so.</li>
+      <li>All test letters are invented and typed. Real letters, scans, handwriting and languages other than English are untested.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Second Reading, by Jiin Jeon, for the NeuraViz AI Challenge 2026-27. Claude (Anthropic) wrote the code, the test letters and this page. MIT licence.</p>
+    <p><a href="https://github.com/lutimize/second-reading">Repository</a> · <a href="https://github.com/lutimize/second-reading/blob/main/PREREGISTRATION.md">What was written down before the second test</a> · <a href="https://github.com/lutimize/second-reading/blob/main/second_reading/rules.py">Where the dates come from</a></p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

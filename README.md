@@ -6,6 +6,12 @@ A refused health insurance claim comes with a letter. This tool shows a family i
 
 This is a proof of concept. It is not legal advice, no insurance specialist has reviewed it, and it has never been used on a real letter.
 
+## Demo
+
+**https://lutimize.github.io/second-reading/** opens in any browser, with nothing to install.
+
+It shows all 100 letters of the second blind test. The page does not run the language model: its answers were recorded (`demo/record.py`) and are played back. The tool's own Python code runs again in the browser (Pyodide) with those answers. It must ask the model exactly the recorded questions, or it stops, and the page says whether the result equals `results/blind2.json`. For 96 of the 100 letters it does. For 4 the model, run again with the same settings, answered differently, each time worse; the page shows the difference, and `results/stage4_rerun_blind2.json` scores the run again (the four targets still hold). A letter you paste gets only the parts that are code (lines, dates, clause numbers, hidden names, the safe date when code alone can tell), unless you connect a model running on your own computer. `python -m pytest` checks the recordings without a model.
+
 ## Results
 
 Two blind tests of 100 letters each. The second one was written down before the run ([PREREGISTRATION.md](PREREGISTRATION.md)) and run once.
