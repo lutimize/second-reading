@@ -276,7 +276,15 @@ def test_the_clause_numbers_of_the_spent_letters_are_found(split):
     ("Authorised Signatory\n[illegible]\nDate: 4 May 2026", "none", "4 May 2026"),  # what cannot be read is a signature; the date has its label
     ("Date of discharge: [illegible]\nDate: 4 May 2026", "none", "4 May 2026"),
     ("We write on 9 June 2025 about your claim.", "9 June 2025", "9 June 2025"),  # in a sentence: only when the model points at it
-    ("We write on 9 June 2025 about your claim.", "none", None)])
+    ("We write on 9 June 2025 about your claim.", "none", None),
+    ("[date illegible]\n\nDear Sir,\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),  # a part of the letter cannot be read, in whatever words: no date from a sentence
+    ("(date not legible)\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),
+    ("Date illegible\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),
+    ("__/__/2026\n\nDear Sir,\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),
+    ("1_ March 2027\n\nDear Sir,\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),
+    ("?? June 2026\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", None),
+    ("Dear Sir,\nThe committee met on 3 May 2026 and looked at the file again.", "3 May 2026", "3 May 2026"),
+    ("Date: 4 May 2026\nThe discharge summary sent to us is illegible.", "none", "4 May 2026")])  # the date has its label: what else cannot be read does not matter
 def test_the_letter_date_is_the_one_the_letter_marks_as_its_own(text, chosen, want):
     dates = read.pieces(text)[1]
     assert read.letter_date(text, next((k for k, v in dates.items() if v == chosen), "none"), dates) == want

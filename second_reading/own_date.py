@@ -4,7 +4,8 @@ A date is the letter's own only when the letter marks it: a label in front ("Dat
 standing by itself, as in the head of a letter. When that place holds something that cannot be read, the page gives no date, whatever
 other dates the letter has: an earlier decision or a doctor's opinion has a date too. A date that the letter marks as its own stands even when
 a sentence names a later day, because the earlier of two days can only make the safe date earlier. A date inside a sentence is taken only
-when nothing in the letter is marked, the model points at it, no past event in the letter is later, and it is not in the reason sentence."""
+when nothing in the letter is marked, no part of the letter is said to be unreadable, the model points at it, no past event in the letter is later,
+and it is not in the reason sentence."""
 import re
 
 from . import rules
@@ -16,6 +17,7 @@ OWN = set(f"date dated dt dtd of the this on at letter notice memo memorandum co
 MARK = set("date dated dt dtd issued sent generated printed written dispatched despatched posted timestamp".split())  # one of these must be there: "Decision:" alone is no date label
 EVENT = r"(?i)admi(?:ssion|tted)|discharg|hospitali[sz]|treat(?:ment|ed)|stay|birth|\bdo[abd]\b|recei[pv]|regist|submi|intimat|lodged|inception|commenc|expir|renew|valid|diagnos|symptom|operat|surger|consult|opinion|earlier|previous|\byour\b|\bour\b|\bfrom\b|\bto\b|between"
 LATER = r"(?i)\b(?:before|by|until|till|within|latest|due|next|expir\w*|valid\w*|renew\w*)\W*(?:\w+\W+){0,2}$"
+DOUBT = r"(?i:illegible|unreadable|not (?:legible|readable|clear|visible)|smudge|blurr|faded|\btorn\b|cut off)|[?_#*\u2588]{2}\s*[./-]|[./-]\s*[?_#*\u2588]{2}|[?_#*\u2588]+ (?:of )?[A-Z][a-z]{2,8},? \d{4}"  # the letter says somewhere, in any words, that a part cannot be read, or shows a gap where a date would be: "[date not legible]", "__/__/2026", "1_ March 2026"
 CELL = r"\s*\|\s*|\t+| {3,}"  # the bar of a table, a tab, or the wide gap of a form
 TIME = r"^[\s,]*(?:at\s+)?\d{1,2}[:.]\d{2}(?::\d{2})?\s*(?i:hrs?|hours|am|pm|ist)?"
 words = lambda s: re.findall(r"[a-z]+", s.lower())
@@ -68,6 +70,7 @@ def letter_date(text: str, chosen: str | None, dates: dict, reason: str | None =
         days = {day: s for s, day, how in reversed(seen) if how == rank}
         if None in days or rank == "own" and (gap == "bad" or gap and not days): return None  # what stands in the place of the date cannot be read: no date, never another one
         if days and rank != "plain": return next(iter(days.values())) if len(days) == 1 else None  # two different dates marked as the letter's own: no date
+    if re.search(DOUBT, text): return None  # nothing is marked as the letter's own date and a part of the letter cannot be read: a date from a sentence could stand in for the one that is lost
     past = [day for _, day, how in seen if day and how != "later"]
     fits = {s for s, day, how in seen if how == "plain" and day == max(past) and s not in (reason or "")}
     return dates.get(chosen) if dates.get(chosen) in fits else None
