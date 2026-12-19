@@ -3,8 +3,10 @@ import re
 from datetime import date
 
 from . import rules
+from .cite import find as clause_numbers, in_policy
 from .llm import ask
 from .mask import mask
+from .rules import DATE
 from .topics import TOPICS
 
 S = {"type": "string"}
@@ -19,14 +21,14 @@ KINDS = {"stay": "says from when to when the patient was in hospital, or that th
          "terms": "only says that policy terms, conditions or a clause apply", "papers_wanted": "asks for papers that are still missing", "papers_fault": "says that the papers sent were late, copies or wrong", "contact": "greeting, help, signature, contact",
          "reason": "says what is the matter with this patient, illness, treatment, bill, hospital, policy or with the papers sent"}
 AGAIN = "Sort one line of a letter from a health insurer into one kind.\n" + "\n".join(f"{k}: {v}" for k, v in KINDS.items())
-DATE = r"\d{1,2}[./-]\d{1,2}[./-]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+,? \d{4}|[A-Z][a-z]+ \d{1,2},? \d{4}"
-CLAUSE = r"(?i:\b(?:clause|section|condition|exclusion)s?\.? )(?:no\.? )?[A-Z]?\.?\d+(?:\.\d+)*(?:\([a-z]+\))?"
+CLAUSE = r"(?i:\b(?:clause|section|condition|exclusion)s?\.? )(?:no\.? )?[A-Z]?\.?\d+(?:\.\d+)*(?:\([a-z]+\))?"  # the plain forms, for a line read without its letter; cite.py finds the clause numbers of a letter
 
-def pieces(text: str) -> tuple[dict, dict, dict]:
-    """Lines, dates and clause numbers of the letter, each with a label. The model points at a label. Code copies the words, so a quote cannot be invented."""
+def pieces(text: str, ids=()) -> tuple[dict, dict, dict]:
+    """Lines, dates and clause numbers of the letter, each with a label. The model points at a label. Code copies the words, so a quote cannot be invented.
+    ids: the clause numbers of the policy, so that a number is found however the policy writes it."""
     lines = [s.strip() for s in re.split(r"\n+|(?<=[.!?]) +(?=[A-Z(])|(?<=[.!?]\)) +(?=[A-Z])", text) if len(s.strip()) > 2]
     label = lambda tag, xs: {f"{tag}{i + 1}": x for i, x in enumerate(dict.fromkeys(xs))}
-    return label("L", lines), label("D", re.findall(DATE, text)), label("C", re.findall(CLAUSE, text))
+    return label("L", lines), label("D", re.findall(DATE, text)), label("C", clause_numbers(text, ids))
 
 COMMON = set("""a about accordance according accordingly admissible admission admit admitted advise after against all am an and any apply approve approved are as assess assessed assuring at attention basis
 be been below best between by can cannot careful carefully case claim claims close closed company concerned condition conditions consider consideration considered contact could cover coverage customer date dated dear decision decline declined deny denied department desk detail details did
@@ -70,21 +72,23 @@ def letter_date(text: str, chosen: str | None, dates: dict) -> str | None:
     picked = dates.get(chosen)
     return picked if picked in fits else next(iter(fits)) if len(fits) == 1 else None
 
-def point(text: str) -> dict:
-    lines, dates, cites = pieces(text)
-    reasons = {k: v for k, v in lines.items() if not re.search(CLAUSE, v) or len(re.findall(r"[A-Za-z]{4,}", re.sub(CLAUSE, "", v))) > 3}  # "Please refer to clause 4.1." is not a reason
+def point(text: str, ids=()) -> dict:
+    lines, dates, cites = pieces(text, ids)
+    named = "|".join([*map(re.escape, sorted(cites.values(), key=len, reverse=True)), CLAUSE])
+    plain = lambda v: re.sub(named, " ", v)  # without the clause numbers of this letter, however its policy writes them: "Part II(b)" is not a word of the reason
+    reasons = {k: v for k, v in lines.items() if plain(v) == v or len(re.findall(r"[A-Za-z]{4,}", plain(v))) > 3}  # "Please refer to clause 4.1." is not a reason
     show = lambda title, d: f"{title}\n" + ("\n".join(f"{k}: {v}" for k, v in d.items()) or "(nothing)")
     around = {k: f"{v}   in: \"{next((s for s in text.splitlines() if v in s), '')[:140]}\"" for k, v in dates.items()}
     choose = lambda d: {"type": "string", "enum": [*d, "none"]}
     request = lambda d: ask(READ, "\n\n".join([show("LINES", d), show("DATES", around), show("CLAUSE NUMBERS", cites)]), obj(why={"type": "string", "maxLength": 160}, reason=choose([k for k in d if k in reasons]), clause=choose(cites), letter_date=choose(dates), documents=choose(d)), 200)
     a = request(lines)
-    bare = lambda v: re.sub(rf"\([^()]*{CLAUSE}[^()]*\) *", "", v)
+    bare = lambda v: re.sub(rf"\([^()]*(?:{named})[^()]*\) *", "", v)
     kinds = {}
     def kind(v):
         if v not in kinds: kinds[v] = ask(AGAIN, bare(v), obj(kind={"type": "string", "enum": list(KINDS)}), 30).get("kind")
         return kinds[v]
     def is_reason(v):
-        own = own_words(body(v))
+        own = own_words(plain(body(v)))
         if not own or len(body(v).split()) < 4: return False
         return kind(v) in ("reason", "papers_fault") or own > 1 and kind(v) in ("refusal", "terms", None)  # with words of its own, a refusing sentence also says why
     docs = lines.get(a.get("documents"))
@@ -94,9 +98,9 @@ def point(text: str) -> dict:
             left = {k: v for k, v in reasons.items() if v not in (reason, docs) and is_reason(v)}
             reason = next(iter(left.values())) if len(left) == 1 else left.get(request(left).get("reason")) if left else None
     else:
-        can = [v for k, v in lines.items() if k in reasons and (v != docs or v == reason) and own_words(body(v)) and len(body(v).split()) >= 4]  # the line asking for papers only when the model calls it the reason too
-        why = said(a["why"])  # the model's own words are never shown; code only compares them with the lines
-        agree = lambda v: len(why & said(body(v)))
+        can = [v for k, v in lines.items() if k in reasons and (v != docs or v == reason) and own_words(plain(body(v))) and len(body(v).split()) >= 4]  # the line asking for papers only when the model calls it the reason too
+        why = said(plain(a["why"]))  # the model's own words are never shown; code only compares them with the lines
+        agree = lambda v: len(why & said(plain(body(v))))
         strong = lambda v: kind(v) in ("reason", "papers_fault")
         best = max(map(agree, can), default=0)
         top = [v for v in can if agree(v) == best]
@@ -112,13 +116,6 @@ def point(text: str) -> dict:
 PICK = "You match the reason for a refused health claim to the one clause of the policy that deals with it. Read every clause. First write in a few words what the reason is about, then the number of the clause. There is always a closest clause."
 TOPIC = "Choose the topic that fits this clause of a health insurance policy."
 
-def same(a: str, b: str) -> bool:
-    key = lambda s: re.sub(r"(?i)\b(clause|section|no|number|of the policy)\b|[\s.:]+$|\s", "", s.replace("Section", "")).strip(".").lower()
-    return key(a) == key(b)
-
-def in_policy(cited: str, clauses: dict) -> str | None:
-    return next((c for c in clauses if same(c, cited)), None)
-
 def pick(reason: str, clauses: dict) -> str | None:
     listing = "\n".join(f"[{c}] {t}" for c, t in clauses.items())
     a = ask(PICK, f"POLICY\n{listing}\n\nREASON\n{reason}", obj(about={"type": "string", "maxLength": 160}, clause={"type": "string", "enum": list(clauses)}), 160)
@@ -131,7 +128,7 @@ def topic(clause: str) -> str | None:
 def second_reading(letter: str, policy: dict, names: tuple = ()) -> dict:
     text, secret = mask(letter, names)
     clauses = policy["clauses"]
-    facts = point(text)
+    facts = point(text, list(clauses))
     reason, cited = facts["reason"], facts["cited"]
     match = pick(reason, clauses) if reason else None
     real = in_policy(cited, clauses) if cited else None

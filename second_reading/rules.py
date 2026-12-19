@@ -11,6 +11,7 @@ import re
 from datetime import date, timedelta
 
 VERSION = {"country": "India", "source": "Insurance Ombudsman Rules 2017, rule 14(3); cioins.co.in/Procedure", "read_on": "2026-12-14", "reviewer": None}
+DATE = r"\d{1,2}[./-]\d{1,2}[./-]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+,? \d{4}|[A-Z][a-z]+ \d{1,2},? \d{4}"  # what the code takes for a date; read_date says which day, or None
 MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m} | {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m}
 
 def add_months(d: date, n: int) -> date:

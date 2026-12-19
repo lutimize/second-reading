@@ -1,15 +1,24 @@
 import io
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
 import pytest
 
-from second_reading import llm, read, rules
+from second_reading import cite, llm, read, rules
 from second_reading.mask import mask
 from second_reading.quote import find
 
 DATA = Path(__file__).parent.parent / "data"
+sys.path.insert(0, str(DATA))
+from policies import POLICIES  # noqa: E402
+
+def spent(split):
+    """Letters, key and policies of a set that has been used up. The code was changed with them in view: they guard against going back, they prove nothing."""
+    policies = json.loads((DATA / "blind2_source.json").read_text("utf-8"))["policies"] if split == "blind2" else POLICIES
+    letters, key = (json.loads((DATA / f"{split}_{w}.json").read_text("utf-8")) for w in ("letters", "key"))
+    return [(L, k, policies[L["policy"]]["clauses"]) for L, k in zip(letters, key)]
 
 @pytest.mark.parametrize("text, want", [("04/02/2026", date(2026, 2, 4)), ("4 February 2026", date(2026, 2, 4)), ("Feb 4, 2026", date(2026, 2, 4)), ("31.02.2026", None), ("[illegible]", None), ("2026", None)])
 def test_dates_are_day_first_and_never_guessed(text, want):
@@ -140,3 +149,90 @@ def test_a_sentence_in_brackets_ends_a_line():  # first blind test layout: the r
 def test_a_line_the_model_calls_both_the_reason_and_the_papers_is_kept(monkeypatch):  # test-004: "Only scanned bills were submitted" is both
     monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "papers_fault"} if system == read.AGAIN else {"why": "Missing original documents", "reason": "L2", "clause": "none", "letter_date": "none", "documents": "L2"})
     assert read.point("Your documents were scrutinised.\nOnly scanned bills were submitted and originals were not produced.")["reason"] == "Only scanned bills were submitted and originals were not produced."
+
+# The third blind test: a policy that numbers its clauses "Part II(b)" was read as "no clause given" in all 34 letters that cite one. A clause number is now read against the policy.
+@pytest.mark.parametrize("ids, sentence, cited, clause", [
+    (["4.2", "4.2.11"], "Hence the claim is denied under clause 4.2.11.", "clause 4.2.11", "4.2.11"),
+    (["Part II(b)", "Part III(a)"], "This decision has been taken as per Part II(b) of the policy issued to you.", "Part II(b)", "Part II(b)"),
+    (["Part II(b)", "Part III(a)"], "Applicable condition: Part III(a) (refer policy wording).", "Part III(a)", "Part III(a)"),
+    (["Part II(b)"], "CLAIM REPUDIATED UNDER PART II (B) OF THE POLICY.", "PART II (B)", "Part II(b)"),
+    (["Part II(b)"], "The claim is not payable under Section II(b).", "Section II(b)", "Part II(b)"),
+    (["Article 9(2)(c)"], "We are unable to pay in terms of Article 9 (2) (c) of the policy wording.", "Article 9 (2) (c)", "Article 9(2)(c)"),
+    (["Exclusion E-14", "Exclusion E-4"], "The treatment falls under Exclusion E-14.", "Exclusion E-14", "Exclusion E-14"),
+    (["Exclusion E-14"], "The treatment falls under exclusion no. E-14 of the policy.", "exclusion no. E-14", "Exclusion E-14"),
+    (["§ 12(a)(ii)"], "Kindly refer §12(a)(ii) of the policy.", "§12(a)(ii)", "§ 12(a)(ii)"),
+    (["§ 12(a)(ii)"], "Kindly refer Section 12(a)(ii) of the policy.", "Section 12(a)(ii)", "§ 12(a)(ii)"),
+    (["Schedule 2, para 4", "Schedule 2, para 5"], "This is as per Schedule 2, para 4 of your policy.", "Schedule 2, para 4", "Schedule 2, para 4"),
+    (["Benefit B3.1"], "Hence the claim is denied under clause Benefit B3.1.", "Benefit B3.1", "Benefit B3.1"),
+    (["Code Excl07"], "Exclusion Code Excl07 applies to this claim.", "Code Excl07", "Code Excl07"),
+    (["Condition C-5(iii)"], "The claim stands repudiated vide Condition C-5 (iii).", "Condition C-5 (iii)", "Condition C-5(iii)"),
+    (["Rule 14A"], "The claim is rejected under Rule 14A of the policy.", "Rule 14A", "Rule 14A"),
+    (["B.2", "C.14"], "Please refer to Cl. C.14.", "Cl. C.14", "C.14"),
+    (["IV.3", "IV.4"], "Your attention is drawn to clause IV.3.", "clause IV.3", "IV.3"),
+    (["7", "12"], "The claim falls under exclusion 12 of the policy.", "exclusion 12", "12"),
+    (["2.3(a)(iv)"], "Not payable as per clause 2.3[a][iv].", "clause 2.3[a][iv]", "2.3(a)(iv)"),
+    (["4.1"], "The claim is repudiated under 4.1 of the policy.", "4.1", "4.1"),
+    (["3.1.2"], "As per 3.1.2 the waiting period has not passed.", "3.1.2", "3.1.2"),
+    (["4.1", "4.2"], "Clauses 4.1 and 4.3 apply to this claim.", "Clauses 4.1", "4.1"),
+    (["Section 3(b)"], "Dental treatment is excluded under clause 3(b).", "clause 3(b)", "Section 3(b)")])
+def test_a_clause_number_is_read_however_the_policy_writes_it(ids, sentence, cited, clause):
+    assert read.pieces("Dear Sir, your claim is refused. " + sentence, ids)[2] == {"C1": cited}
+    assert read.in_policy(cited, dict.fromkeys(ids)) == clause
+
+@pytest.mark.parametrize("ids, sentence, cited", [
+    (["Part II(b)", "Part III(a)"], "This decision has been taken as per Part IV(c) of the policy issued to you.", "Part IV(c)"),
+    (["Part II(b)"], "Reference: Policy terms and conditions, Part VII.", "Part VII"),
+    (["4.2.11"], "Hence the claim is denied under clause 4.2.9.", "clause 4.2.9"),
+    (["4.2.11"], "The treatment falls under 4.2.9 and is not payable.", "4.2.9"),
+    (["4.1"], "The claim is not payable under Section 12(c).", "Section 12(c)"),
+    (["4.1"], "The claim is not payable under clause 4.1(a).", "clause 4.1(a)"),  # a sub-item that the policy does not have is not clause 4.1
+    (["Exclusion E-14"], "The treatment falls under Exclusion E-22.", "Exclusion E-22"),
+    (["Article 9(2)(c)"], "We are unable to pay in terms of Article 11(4)(a).", "Article 11(4)(a)"),
+    (["Rule 14A"], "The claim is rejected under Rule 22B of the policy.", "Rule 22B"),
+    (["Schedule 2, para 4"], "This is as per Schedule 3, para 9 of your policy.", "Schedule 3, para 9"),
+    (["§ 12(a)(ii)"], "Kindly refer § 15(c)(i).", "§ 15(c)(i)"),
+    (["Benefit B3.1"], "Hence the claim is denied under Benefit B9.2.", "Benefit B9.2"),
+    (["Code Excl07"], "Exclusion Code Excl18 applies to this claim.", "Code Excl18")])
+def test_a_clause_that_the_policy_does_not_have_is_still_seen(ids, sentence, cited):
+    assert cite.find("Dear Sir, your claim is refused. " + sentence, ids) == [cited]
+    assert read.in_policy(cited, dict.fromkeys(ids)) is None
+
+@pytest.mark.parametrize("ids, sentence", [
+    (["4.1"], "The claim has been scrutinised in accordance with Regulation 17 of the IRDAI (Protection of Policyholders' Interests) Regulations, 2017 and the policy contract."),
+    (["Rule 14A"], "You may approach the Insurance Ombudsman under Rule 13 of the Insurance Ombudsman Rules, 2017, within one year."),
+    (["Rule 14A"], "You may approach the Ombudsman as per the Insurance Ombudsman Rules, 2017 (Rule 14)."),
+    (["Section 3(b)"], "Non-disclosure makes the contract void under Section 45 of the Insurance Act, 1938."),
+    (["4.1"], "As stated in para 3 above, the papers were examined."),
+    (["3", "4"], "The insured was treated for the same condition 3 years before the policy started."),
+    (["Part II(b)"], "Part A of the claim form was not signed."),
+    (["4.1"], "An amount of Rs 4.1 lakh was claimed and the room rent was 4.1 percent of the sum insured."),
+    (["4.2.11", "4.2.2"], "The patient was admitted on 4.2.2026 and discharged on 11.2.2026."),
+    (["11", "22"], "Health Claims Hub, 4th Floor, Sector 11, Navi Mumbai 400614, and 22 Residency Road."),
+    ([], "The policy is void in this condition and no part of the premium is refunded.")])
+def test_a_number_of_a_law_or_an_amount_is_not_a_clause_of_the_policy(ids, sentence):
+    assert cite.find(sentence, ids) == []
+    assert cite.find(sentence + " Hence the claim is denied under clause 9.9.", ids) == ["clause 9.9"]
+
+@pytest.mark.parametrize("cited, want", [("Part II(b)", "Part II(b)"), ("part ii (b)", "Part II(b)"), ("clause Part II(b)", "Part II(b)"), ("Part II[b]", "Part II(b)"), ("Part II(b) of the policy", "Part II(b)"),
+    ("Part II(c)", None), ("Part III(b)", None), ("Part II", None), ("Section 2", None), ("exclusion 14A", "Rule 14A"), ("14", None)])  # "Section 2" could be Part 2 or Schedule 2: no guess
+def test_clause_lookup_does_not_depend_on_the_style_and_never_guesses(cited, want):
+    assert read.in_policy(cited, dict.fromkeys(["Part II(b)", "Part 2", "Schedule 2", "Rule 14A"])) == want
+
+@pytest.mark.parametrize("basis, status", [("This decision has been taken as per Part II(b) of the policy issued to you.", "cited"), ("Hence the claim is denied under Part V(b).", "cited, not in your policy"),
+    ("Applicable condition: Part IV(a) (refer policy wording).", "cited, but it is about something else")])
+def test_a_policy_numbered_in_parts_gets_the_same_page(monkeypatch, basis, status):
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"clause": "Part II(b)"} if system == read.PICK else {"kind": "reason"} if system == read.AGAIN else {"why": "cataract cost above the limit", "reason": "L2", "clause": "C1", "letter_date": "none", "documents": "none"})
+    page = read.second_reading("Dated: 4 May 2026\nThe amount claimed for the cataract operation is above the limit for one eye.\n" + basis, {"clauses": {"Part II(b)": "Cataract up to Rs 40,000 per eye.", "Part IV(a)": "Excluded providers."}})
+    assert page["status"] == status and page["cited"] in basis and page["clause"] == "Part II(b)"
+
+def test_a_clause_number_is_not_a_word_of_the_reason(monkeypatch):  # "Part II(b)" has letters; the old pattern left "part" and "ii" in the line as words of its own
+    monkeypatch.setattr(read, "ask", lambda system, *a, **k: {"kind": "refusal"} if system == read.AGAIN else {"reason": "L2", "clause": "C1", "letter_date": "none", "documents": "none"})
+    text = "We regret that the claim is not payable.\nHence the claim is denied under Part II(b)."
+    assert read.point(text, ["Part II(b)"])["reason"] is None
+
+@pytest.mark.parametrize("split", ["dev", "test", "blind2", "blind3"])
+def test_the_clause_numbers_of_the_spent_letters_are_found(split):
+    for letter, k, clauses in spent(split):
+        found = read.pieces(mask(letter["text"], (k["private"][0],))[0], clauses)[2]
+        assert len(found) == bool(k["cited"]), letter["id"]
+        if k["cited"]: assert cite.key(found["C1"], True) == cite.key(k["cited"], True) and read.in_policy(found["C1"], clauses) == (k["cited"] if k["kind"] != "not_in_policy" else None), letter["id"]
