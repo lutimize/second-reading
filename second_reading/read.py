@@ -124,6 +124,7 @@ def second_reading(letter: str, policy: dict, names: tuple = ()) -> dict:
     reason, cited = facts["reason"], facts["cited"]
     match = pick(reason, clauses) if reason else None
     real = in_policy(cited, clauses) if cited else None
+    if match and real and match != real: match = pick(reason, {c: t for c, t in clauses.items() if c in (match, real)}) or match  # before the page says "about something else", the two clauses side by side: among all clauses a near one can win by a hair
     status = "no clause given" if not cited else "cited, not in your policy" if not real else "cited, reason not found" if match is None else "cited" if match == real else "cited, but it is about something else"
     refused = rules.read_date(facts["letter_date"] or "")
     shown = match or real

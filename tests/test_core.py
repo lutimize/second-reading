@@ -313,3 +313,24 @@ def test_the_reason_in_a_cell_of_a_table_row_is_shown_without_the_row(monkeypatc
     text = "Documents received : 22-06-2026\n| Claim No | DOA | DOD | Amount Claimed (Rs) | Status | Remarks |\n| CLM1 | 18-06-2026 | 19-06-2026 | 1,46,250 | Repudiated | Co-payment for insured persons above 60 years of age has been deducted and the balance is not payable. |"
     page = read.point(text)
     assert page["reason"] == "Co-payment for insured persons above 60 years of age has been deducted and the balance is not payable." and find(page["reason"], text)
+
+# Development after the third blind test: on the spent sets 4 correctly cited letters were called "about something else" because, among all clauses, a near one won. Asked again with just the two, the model kept 46 of 47 true alarms and dropped 3 of the 4 false ones (spent letters: this proves nothing).
+@pytest.mark.parametrize("among_two, status, clause", [("6.5", "cited", "6.5"), ("7.3", "cited, but it is about something else", "7.3"), (None, "cited, but it is about something else", "7.3")])
+def test_about_something_else_is_said_only_after_the_two_clauses_are_compared(monkeypatch, among_two, status, clause):
+    asked = []
+    def ask(system, user, *a, **k):
+        if system == read.PICK:
+            asked.append(user)
+            return {"clause": "7.3"} if "[4.1]" in user else {"clause": among_two} if among_two else {}
+        return {"kind": "reason"} if system == read.AGAIN else {"why": "told too late about the admission", "reason": "L1", "clause": "C1", "letter_date": "none", "documents": "none"}
+    monkeypatch.setattr(read, "ask", ask)
+    page = read.second_reading("No intimation of the urgent hospitalisation was received by our desk until after discharge.\nHence the claim is denied under clause 6.5.",
+                               {"clauses": {"4.1": "Room rent up to 1% of the sum insured.", "6.5": "Emergency admissions must be notified within 24 hours.", "7.3": "Claim papers must reach us within 30 days of discharge."}})
+    assert page["status"] == status and page["clause"] == clause
+    assert "[6.5]" in asked[-1] and "[7.3]" in asked[-1] and "[4.1]" not in asked[-1] and len(asked) == (2 if among_two else 3)
+
+def test_a_right_pick_is_not_asked_again(monkeypatch):
+    asked = []
+    monkeypatch.setattr(read, "ask", lambda system, user, *a, **k: (asked.append(user), {"clause": "6.5"})[1] if system == read.PICK else {"kind": "reason"} if system == read.AGAIN else {"why": "told too late about the admission", "reason": "L1", "clause": "C1", "letter_date": "none", "documents": "none"})
+    page = read.second_reading("No intimation of the urgent hospitalisation was received by our desk until after discharge.\nHence the claim is denied under clause 6.5.", {"clauses": {"6.5": "Emergency admissions must be notified within 24 hours.", "7.3": "Claim papers must reach us within 30 days of discharge."}})
+    assert page["status"] == "cited" and len(asked) == 1
