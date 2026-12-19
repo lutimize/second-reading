@@ -41,3 +41,34 @@ POLICIES = {
 "Section 4(c)": "Pre-existing illness is covered after 24 months of unbroken insurance with us.",
 "Section 5(b)": "Original bills, the discharge summary and payment receipts are required for reimbursement.",
 "Section 5(e)": "If two or more policies cover the same expense, the insured may choose the policy under which to claim, and the same amount is not paid twice."}}}
+# The two policies of the third blind test, copied unchanged from data/blind3_source.json so that evaluate.py finds them.
+POLICIES.update({
+"SFF-27-SILVERPLUS": {"name": "Sampoorna Family Floater Health Insurance Policy - Silver Plus Variant 2027", "clauses": {
+"2.3.1": "Room rent, boarding and nursing expenses are payable up to 1% of the Sum Insured per day for a normal room and 2% per day for ICU. Where a higher room is occupied, associated expenses are paid proportionately.",
+"2.5.4": "Day care procedures listed in Annexure III are covered even if hospitalisation is less than 24 hours. Procedures not listed in Annexure III are payable only on completion of 24 hours of inpatient stay.",
+"3.1.1": "Expenses for any illness contracted within 30 days from the first policy commencement date are excluded, except claims arising from an accident. This exclusion does not apply on continuous renewals.",
+"3.1.2": "Expenses related to treatment of a pre-existing disease and its direct complications are excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy.",
+"3.1.3": "Listed conditions such as cataract, hernia, hydrocele, benign prostatic hypertrophy, joint replacement and varicose veins are excluded until 24 months of continuous coverage have elapsed.",
+"4.2.3": "Expenses for admission primarily for diagnostics and evaluation purposes only are excluded, as are diagnostic expenses not related or incidental to the current diagnosis and treatment.",
+"4.2.7": "Surgical treatment of obesity is excluded unless BMI is 40 or more, or 35 or more with severe co-morbidities. Cosmetic or plastic surgery is excluded unless needed for reconstruction after accident, burns or cancer.",
+"4.2.11": "Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences, including injuries sustained under the influence of alcohol or drugs, is excluded.",
+"4.2.14": "Dental treatment or surgery of any kind is excluded unless necessitated due to an accident and requiring hospitalisation. Dentures, implants and orthodontic treatment are excluded in all cases.",
+"5.1.2": "The insured shall notify the Company or its TPA within 48 hours of an emergency admission and at least 72 hours before a planned admission. Delay may be condoned if reasons beyond control are shown.",
+"5.1.4": "All claim documents for reimbursement must be submitted within 30 days of the date of discharge. The Company may condone delay on merits where it is proved to be for reasons beyond the insured's control.",
+"5.3.1": "Where the insured person is aged 61 years or above on the date of admission, a co-payment of 20% shall apply on each admissible claim, and the Company's liability is restricted to the balance.",
+"6.2.5": "If any material fact is misrepresented, misdescribed or not disclosed in the proposal form, the policy shall be void, all premium forfeited, and no claim under the policy shall be payable."}},
+"VIG-ZR-2027": {"name": "Vistaar Individual Health Guard Policy - Zone Rated Premium Plan (2027)", "clauses": {
+"Part II(b)": "Expenses for cataract surgery are payable up to Rs 40,000 per eye per policy year, inclusive of lens, surgeon and hospital charges. Any amount above this sub-limit shall be borne by the insured person.",
+"Part II(d)": "Modern treatment methods including robotic surgery, intravitreal injections, oral chemotherapy, immunotherapy and stem cell therapy are covered up to 50% of the Sum Insured in a policy year.",
+"Part II(e)": "Inpatient AYUSH treatment is payable only in a government recognised AYUSH hospital or teaching hospital with at least five inpatient beds and qualified practitioners in charge round the clock.",
+"Part III(a)": "No claim is payable for any illness first diagnosed or treated within 30 days of commencement of the first policy, except hospitalisation following an accident. Not applicable on continuous renewal.",
+"Part III(c)": "Pre-existing diseases declared in the proposal and accepted are covered only after 48 months of continuous coverage from the first policy. Undeclared pre-existing conditions are not covered at any time.",
+"Part III(g)": "Expenses for hospitalisation primarily for investigation and evaluation are excluded where no active treatment is given and the tests do not lead to a positive diagnosis requiring inpatient care.",
+"Part IV(a)": "No claim is payable for treatment at an excluded provider notified on the Company website, except for stabilisation in a life-threatening emergency, up to the point of stabilisation only.",
+"Part IV(b)": "Hospitalisation means admission for a minimum of 24 consecutive inpatient care hours, except for listed day care procedures. Admission for observation only shall not be treated as hospitalisation.",
+"Part IV(d)": "Treatment for intentional self-inflicted injury or attempted suicide, and for injuries arising from participation in hazardous or adventure sports or any professional sport, is excluded.",
+"Part V(a)": "The insured or hospital must intimate the claim within 24 hours of an emergency admission or 48 hours before a planned admission. Claims intimated late may be rejected unless the delay is justified.",
+"Part V(c)": "Documents called for must be submitted within 15 days of the query. If not received, three reminders shall be sent at 10-day intervals, after which the claim shall be closed with a final notice.",
+"Part VI(b)": "The policy is issued on the basis of the proposal and declarations. Any non-disclosure, misrepresentation or fraud, including inflated or altered bills, shall make the claim and the policy void.",
+"Part VI(d)": "Premium is charged by residence zone. If treatment is taken in a higher-cost zone than the zone opted, a co-payment of 15% (Zone B) or 25% (Zone C) shall apply to each admissible claim."}}
+})
